@@ -6,6 +6,8 @@ category: "Guides"
 publishDate: 2026-11-13
 author: "YONO JEETO editorial team"
 relatedApps: []
+coverImage: "/images/blog/teen-patti-rules-1200x675.webp"
+coverImageAlt: "Illustration of three playing cards fanned out dynamically, representing Teen Patti card rankings."
 seoTitle: "Teen Patti Rules: Hand Rankings & Basics | YONO JEETO"
 seoDescription: "A plain-language explainer of Teen Patti rules, card rankings from Trail to High Card, and common betting terms, based on general published game rules."
 ---

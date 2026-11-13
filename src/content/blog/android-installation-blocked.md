@@ -6,6 +6,8 @@ category: "Troubleshooting"
 publishDate: 2026-11-13
 author: "YONO JEETO editorial team"
 relatedApps: []
+coverImage: "/images/blog/android-installation-blocked-1200x675.webp"
+coverImageAlt: "Illustration of a smartphone with a glowing warning triangle on its screen, representing a blocked Android app installation."
 seoTitle: "Android App Install Blocked — Causes Explained | YONO JEETO"
 seoDescription: "Understand the real reasons Android blocks an APK install (Play Protect, unknown sources, corrupted file, signature mismatch) and how to fix each one."
 ---

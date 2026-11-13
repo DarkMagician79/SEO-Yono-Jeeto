@@ -14,9 +14,24 @@ interface Props {
   updatedDate?: Date;
   seoTitle: string;
   seoDescription: string;
+  coverImage?: string;
+  coverImageAlt?: string;
 }
 
-const { slug, title, description, status, category, author, publishDate, updatedDate, seoTitle, seoDescription } = Astro.props;
+const {
+  slug,
+  title,
+  description,
+  status,
+  category,
+  author,
+  publishDate,
+  updatedDate,
+  seoTitle,
+  seoDescription,
+  coverImage,
+  coverImageAlt,
+} = Astro.props;
 
 const path = `/blog/${slug}/`;
 const isPublished = status === 'published';
@@ -50,7 +65,7 @@ if (isPublished) {
 }
 ---
 
-<BaseLayout title={seoTitle} description={seoDescription} path={path} noindex={noindex} type="article" jsonLd={jsonLd}>
+<BaseLayout title={seoTitle} description={seoDescription} path={path} noindex={noindex} type="article" jsonLd={jsonLd} ogImage={coverImage}>
   {!isPublished && (
     <div class="border-b border-gold/40 bg-gold/15 py-2 text-center text-sm font-medium text-green-900">
       Preview only — this article is {status === 'draft' ? 'a draft editorial assignment' : 'pending final review'} and is not indexed or linked for public search.
@@ -66,6 +81,20 @@ if (isPublished) {
       <li aria-current="page" class="text-ink">{title}</li>
     </ol>
   </nav>
+
+  {coverImage && (
+    <div class="container-page mt-4">
+      <img
+        src={coverImage}
+        alt={coverImageAlt ?? ''}
+        width="1200"
+        height="675"
+        loading="eager"
+        fetchpriority="high"
+        class="aspect-video w-full rounded-card object-cover"
+      />
+    </div>
+  )}
 
   <article class="container-page py-6 sm:py-10">
     <header class="max-w-prose">

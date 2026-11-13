@@ -13,7 +13,7 @@ interface Props {
 
 const { title, description, path, noindex = false, type = 'website', ogImage, jsonLd = [] } = Astro.props;
 const canonical = canonicalUrl(path);
-const resolvedOgImage = ogImage ? canonicalUrl(ogImage) : canonicalUrl('/images/brand/yono-jeeto-mark-512.webp');
+const resolvedOgImage = ogImage ? canonicalUrl(ogImage) : canonicalUrl('/images/brand/og-default-1200x675.webp');
 ---
 
 <title>{pageTitle(title)}</title>

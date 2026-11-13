@@ -2,14 +2,19 @@
 @plugin "@tailwindcss/typography";
 
 @theme {
-  --color-green-900: #10452e;
-  --color-green-700: #176347;
-  --color-gold: #d6ac62;
+  /* Dark forest/olive green + warm mustard gold, on a cream/white neutral
+     background. Contrast-checked against every actual text/background
+     pairing used in this codebase (WCAG AA, see reports/ for the record):
+     ivory-on-green-900 11.48:1, ink-on-ivory 13.70:1, muted-on-ivory 5.19:1,
+     gold-bg/green-900-text 5.27:1. */
+  --color-green-900: #1f3a1a;
+  --color-green-700: #335e2a;
+  --color-gold: #d4a017;
   --color-ivory: #f7f5ef;
   --color-surface: #ffffff;
-  --color-ink: #173e2d;
-  --color-muted: #5b6b63;
-  --color-border: #e3ded2;
+  --color-ink: #1c2b16;
+  --color-muted: #5f6b52;
+  --color-border: #e3decf;
 
   /* System font stacks only — no web font is loaded, so no font-related network
      request, no render-blocking @font-face, and no flash of unstyled/invisible

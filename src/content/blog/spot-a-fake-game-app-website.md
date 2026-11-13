@@ -7,6 +7,8 @@ publishDate: 2026-11-13
 updatedDate: 2026-11-13
 author: "YONO JEETO editorial team"
 relatedApps: []
+coverImage: "/images/blog/spot-a-fake-game-app-website-1200x675.webp"
+coverImageAlt: "Illustration of oversized warning icons bursting from a browser window, representing red flags on a fake game-app download page."
 seoTitle: "9 Warning Signs on a Game-App Download Page | YONO JEETO"
 seoDescription: "Concrete, observable red flags for spotting a low-quality or fraudulent game-app download page, drawn from real research — not vague general advice."
 ---

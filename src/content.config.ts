@@ -70,6 +70,9 @@ const blog = defineCollection({
     updatedDate: z.date().optional(),
     author: z.string().default('YONO JEETO editorial team'),
     relatedApps: z.array(z.string()).default([]),
+    /** Path under /images/blog/, e.g. "/images/blog/<slug>-1200x675.webp". 1200x675 WebP master. */
+    coverImage: z.string().optional(),
+    coverImageAlt: z.string().optional(),
     seoTitle: z.string(),
     seoDescription: z.string(),
   }),

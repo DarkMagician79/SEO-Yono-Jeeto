@@ -6,6 +6,8 @@ category: "Guides"
 publishDate: 2026-11-13
 author: "YONO JEETO editorial team"
 relatedApps: []
+coverImage: "/images/blog/what-are-yono-games-1200x675.webp"
+coverImageAlt: "Illustration of a cluster of abstract app icon shapes overlapping, representing the many similarly branded Yono games apps."
 seoTitle: "What Are Yono Games? App Category Explained | YONO JEETO"
 seoDescription: "An independent explainer on what people mean by \"Yono games\" — a loosely branded family of rummy, slots, Teen Patti, and arcade Android apps."
 ---
