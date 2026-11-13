@@ -1,0 +1,28 @@
+---
+interface Props {
+  categories: string[];
+}
+
+const { categories } = Astro.props;
+---
+
+<div class="flex flex-wrap gap-2" role="group" aria-label="Filter by category">
+  <button
+    type="button"
+    data-category-filter="all"
+    aria-pressed="true"
+    class="touch-target rounded-full border border-border bg-surface px-3 py-1.5 text-sm font-medium text-ink aria-pressed:border-green-900 aria-pressed:bg-green-900 aria-pressed:text-ivory"
+  >
+    All categories
+  </button>
+  {categories.map((category) => (
+    <button
+      type="button"
+      data-category-filter={category.toLowerCase()}
+      aria-pressed="false"
+      class="touch-target rounded-full border border-border bg-surface px-3 py-1.5 text-sm font-medium text-ink aria-pressed:border-green-900 aria-pressed:bg-green-900 aria-pressed:text-ivory"
+    >
+      {category}
+    </button>
+  ))}
+</div>

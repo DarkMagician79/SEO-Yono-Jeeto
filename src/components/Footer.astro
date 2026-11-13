@@ -1,0 +1,63 @@
+---
+const year = new Date().getFullYear();
+
+const columns = [
+  {
+    heading: 'Directory',
+    links: [
+      { label: 'All apps', href: '/#directory' },
+      { label: 'Blog', href: '/blog/' },
+      { label: 'FAQ', href: '/faq/' },
+    ],
+  },
+  {
+    heading: 'About',
+    links: [
+      { label: 'About this directory', href: '/about/' },
+      { label: 'Support', href: '/support/' },
+    ],
+  },
+  {
+    heading: 'Policies',
+    links: [
+      { label: 'Privacy policy', href: '/privacy-policy/' },
+      { label: 'Terms of use', href: '/terms/' },
+      { label: 'Disclaimer', href: '/disclaimer/' },
+    ],
+  },
+];
+---
+
+<footer class="mt-16 border-t border-border bg-green-900 text-ivory">
+  <div class="container-page grid grid-cols-2 gap-8 py-12 sm:grid-cols-4">
+    <div class="col-span-2 sm:col-span-1">
+      <a href="/" class="flex items-center gap-2" aria-label="YONO JEETO home">
+        <img src="/images/brand/yono-jeeto-mark-96.webp" width="36" height="36" alt="" loading="lazy" class="rounded-control" />
+        <span class="font-display text-lg font-semibold">YONO JEETO</span>
+      </a>
+      <p class="mt-3 max-w-xs text-sm text-ivory/75">
+        An independent, informational directory. Not the developer, publisher, or operator of the apps listed here.
+      </p>
+    </div>
+    {columns.map((col) => (
+      <nav aria-label={col.heading}>
+        <h2 class="text-sm font-semibold uppercase tracking-wide text-gold">{col.heading}</h2>
+        <ul class="mt-3 space-y-2 text-sm">
+          {col.links.map((link) => (
+            <li>
+              <a href={link.href} class="text-ivory/85 hover:text-gold">
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    ))}
+  </div>
+  <div class="border-t border-ivory/15">
+    <div class="container-page flex flex-col gap-2 py-6 text-xs text-ivory/65 sm:flex-row sm:items-center sm:justify-between">
+      <p>&copy; {year} YONO JEETO. All third-party trademarks and app names belong to their respective owners.</p>
+      <p>This site does not host, distribute, or guarantee any APK file. Always verify a source independently before installing.</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,39 @@
+{
+  "name": "yono-jeeto",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "check": "astro check",
+    "images:optimize": "node scripts/optimize-logos.mjs",
+    "registry:build": "node scripts/build-registry.mjs",
+    "content:generate": "node scripts/generate-app-content.mjs",
+    "validate:content": "node scripts/validate-content.mjs",
+    "audit:routes": "node scripts/audit-routes.mjs",
+    "llms:generate": "node scripts/generate-llms-txt.mjs",
+    "reports:generate": "node scripts/generate-reports.mjs",
+    "downloads:template": "node scripts/generate-download-template.mjs",
+    "downloads:import": "node scripts/import-download-urls.mjs",
+    "pipeline": "npm run downloads:import && npm run registry:build && npm run images:optimize && npm run content:generate && node scripts/generate-blog-drafts.mjs && npm run llms:generate && npm run reports:generate"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.6.0",
+    "astro": "7.4.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@tailwindcss/typography": "^0.5.19",
+    "@tailwindcss/vite": "^4.1.16",
+    "sharp": "^0.35.5",
+    "tailwindcss": "^4.1.16",
+    "typescript": "^5.9.3",
+    "xlsx": "^0.18.5"
+  }
+}

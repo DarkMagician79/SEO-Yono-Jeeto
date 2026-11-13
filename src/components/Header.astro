@@ -1,0 +1,44 @@
+---
+import MobileMenu from './MobileMenu.astro';
+
+const navItems = [
+  { label: 'Directory', href: '/#directory' },
+  { label: 'Blog', href: '/blog/' },
+  { label: 'FAQ', href: '/faq/' },
+  { label: 'About', href: '/about/' },
+  { label: 'Support', href: '/support/' },
+];
+---
+
+<header class="sticky top-0 z-40 border-b border-border bg-ivory/95 backdrop-blur">
+  <div class="container-page flex h-16 items-center justify-between gap-4">
+    <a href="/" class="flex items-center gap-2 shrink-0" aria-label="YONO JEETO home">
+      <img
+        src="/images/brand/yono-jeeto-mark-96.webp"
+        width="40"
+        height="40"
+        alt=""
+        loading="eager"
+        class="rounded-control"
+      />
+      <span class="font-display text-lg font-semibold tracking-tight text-green-900">YONO JEETO</span>
+    </a>
+
+    <nav aria-label="Primary" class="hidden md:block">
+      <ul class="flex items-center gap-1">
+        {navItems.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              class="touch-target inline-flex items-center rounded-control px-3 py-2 text-sm font-medium text-ink hover:bg-white hover:text-green-900"
+            >
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <MobileMenu items={navItems} />
+  </div>
+</header>

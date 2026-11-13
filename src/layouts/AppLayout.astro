@@ -1,0 +1,204 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import AppQuickFacts from '../components/AppQuickFacts.astro';
+import RelatedApps from '../components/RelatedApps.astro';
+import DownloadCTA from '../components/DownloadCTA.astro';
+import type { DownloadStatus } from '../components/DownloadCTA.astro';
+import { breadcrumbSchema, faqPageSchema } from '../utils/schema';
+import { canonicalUrl } from '../utils/seo';
+
+interface Props {
+  slug: string;
+  appName: string;
+  category: string;
+  status: 'draft' | 'review' | 'published';
+  leadAnswer: string;
+  features: string[];
+  platformNotes?: string;
+  safetyNotes: string;
+  faqs: Array<{ question: string; answer: string }>;
+  reviewerNote: string;
+  verifiedAt?: string;
+  seoTitle: string;
+  seoDescription: string;
+  logoSrc: string | null;
+  logoSrcset?: string | null;
+  downloadStatus: DownloadStatus;
+  downloadUrl: string | null;
+  downloadSourceType?: 'official-site' | 'official-store' | 'authorized-source' | 'unknown';
+  downloadNotes?: string | null;
+  identityStatus: string;
+  relatedApps: Array<{ slug: string; appName: string; category: string; logoSrc: string | null }>;
+  relatedArticles?: Array<{ title: string; url: string }>;
+}
+
+const {
+  slug,
+  appName,
+  category,
+  status,
+  leadAnswer,
+  features,
+  platformNotes,
+  safetyNotes,
+  faqs,
+  reviewerNote,
+  verifiedAt,
+  seoTitle,
+  seoDescription,
+  logoSrc,
+  logoSrcset,
+  downloadStatus,
+  downloadUrl,
+  downloadSourceType,
+  downloadNotes,
+  identityStatus,
+  relatedApps,
+  relatedArticles = [],
+} = Astro.props;
+
+const path = `/${slug}/`;
+const isPublished = status === 'published';
+const noindex = !isPublished;
+
+const jsonLd: unknown[] = [
+  breadcrumbSchema([
+    { name: 'Home', url: canonicalUrl('/') },
+    { name: appName, url: canonicalUrl(path) },
+  ]),
+];
+if (isPublished) {
+  const faqSchema = faqPageSchema(faqs);
+  if (faqSchema) jsonLd.push(faqSchema);
+}
+
+const quickFacts = [
+  { label: 'Category', value: category },
+  { label: 'Identity verification', value: identityStatus },
+  { label: 'Content status', value: status },
+  { label: 'Download status', value: downloadStatus },
+];
+---
+
+<BaseLayout title={seoTitle} description={seoDescription} path={path} noindex={noindex} type="article" jsonLd={jsonLd}>
+  {!isPublished && (
+    <div class="border-b border-gold/40 bg-gold/15 py-2 text-center text-sm font-medium text-green-900">
+      Preview only — this page is {status === 'draft' ? 'a draft' : 'pending final review'} and is not indexed or linked for public search.
+    </div>
+  )}
+
+  <nav aria-label="Breadcrumb" class="container-page pt-4 text-sm text-muted">
+    <ol class="flex flex-wrap items-center gap-1">
+      <li><a href="/" class="hover:text-green-900 hover:underline">Home</a></li>
+      <li aria-hidden="true">/</li>
+      <li aria-current="page" class="text-ink">{appName}</li>
+    </ol>
+  </nav>
+
+  <section class="container-page py-6 sm:py-10">
+    <div class="flex flex-col gap-6 sm:flex-row sm:items-start">
+      {logoSrc ? (
+        <img
+          src={logoSrc}
+          srcset={logoSrcset ?? undefined}
+          sizes="128px"
+          width="128"
+          height="128"
+          alt={`${appName} logo`}
+          loading="eager"
+          class="aspect-square w-28 shrink-0 rounded-card border border-border bg-ivory object-contain sm:w-32"
+        />
+      ) : (
+        <span class="flex aspect-square w-28 shrink-0 items-center justify-center rounded-card border border-border bg-ivory text-lg font-semibold text-muted sm:w-32">
+          {appName.slice(0, 2).toUpperCase()}
+        </span>
+      )}
+
+      <div class="min-w-0 flex-1">
+        <span class="w-fit rounded-full bg-ivory px-2 py-0.5 text-[11px] font-medium uppercase tracking-wide text-muted">
+          {category}
+        </span>
+        <h1 class="mt-2 font-display text-2xl font-semibold text-green-900 sm:text-3xl">{appName}</h1>
+        <p class="mt-3 max-w-prose text-sm text-ink sm:text-base">{leadAnswer}</p>
+        <div class="mt-4">
+          <DownloadCTA
+            appName={appName}
+            status={downloadStatus}
+            url={downloadUrl}
+            sourceType={downloadSourceType}
+            notes={downloadNotes}
+            variant="detail"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-8">
+      <AppQuickFacts facts={quickFacts} />
+    </div>
+
+    {features.length > 0 && (
+      <div class="mt-8">
+        <h2 class="font-display text-xl font-semibold text-green-900">Features</h2>
+        <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-ink sm:text-base">
+          {features.map((feature) => <li>{feature}</li>)}
+        </ul>
+      </div>
+    )}
+
+    {platformNotes && (
+      <div class="mt-8">
+        <h2 class="font-display text-xl font-semibold text-green-900">Platform &amp; compatibility</h2>
+        <p class="mt-3 max-w-prose text-sm text-ink sm:text-base">{platformNotes}</p>
+      </div>
+    )}
+
+    <div class="mt-8">
+      <h2 class="font-display text-xl font-semibold text-green-900">Safety &amp; source notes</h2>
+      <p class="mt-3 max-w-prose text-sm text-ink sm:text-base">{safetyNotes}</p>
+    </div>
+
+    {faqs.length > 0 && (
+      <div class="mt-8">
+        <h2 class="font-display text-xl font-semibold text-green-900">Frequently asked questions</h2>
+        <div class="mt-3 divide-y divide-border rounded-card border border-border bg-surface">
+          {faqs.map((faq) => (
+            <details class="group p-4">
+              <summary class="cursor-pointer list-none font-medium text-ink marker:content-none">
+                <span class="flex items-center justify-between gap-2">
+                  {faq.question}
+                  <span aria-hidden="true" class="text-muted group-open:rotate-45">+</span>
+                </span>
+              </summary>
+              <p class="mt-2 text-sm text-muted">{faq.answer}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    )}
+
+    <RelatedApps apps={relatedApps} />
+
+    {relatedArticles.length > 0 && (
+      <section aria-labelledby="related-guides-heading" class="mt-10">
+        <h2 id="related-guides-heading" class="font-display text-xl font-semibold text-green-900">
+          Related guides
+        </h2>
+        <ul class="mt-3 flex flex-col gap-2">
+          {relatedArticles.map((article) => (
+            <li>
+              <a href={article.url} class="inline-flex items-center gap-1 text-sm font-semibold text-green-900 hover:underline">
+                {article.title} →
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <div class="mt-10 rounded-card border border-dashed border-border bg-ivory p-4 text-xs text-muted">
+      <p><strong>Editorial status:</strong> {reviewerNote}</p>
+      {verifiedAt && <p class="mt-1"><strong>Last verified:</strong> {verifiedAt}</p>}
+    </div>
+  </section>
+</BaseLayout>

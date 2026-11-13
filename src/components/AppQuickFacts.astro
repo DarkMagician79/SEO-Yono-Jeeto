@@ -1,0 +1,21 @@
+---
+interface Fact {
+  label: string;
+  value: string;
+}
+
+interface Props {
+  facts: Fact[];
+}
+
+const { facts } = Astro.props;
+---
+
+<dl class="grid grid-cols-1 gap-3 rounded-card border border-border bg-surface p-4 sm:grid-cols-2">
+  {facts.map((fact) => (
+    <div class="flex flex-col gap-0.5">
+      <dt class="text-xs font-semibold uppercase tracking-wide text-muted">{fact.label}</dt>
+      <dd class="text-sm font-medium text-ink">{fact.value}</dd>
+    </div>
+  ))}
+</dl>

@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+import AppLayout from '../layouts/AppLayout.astro';
+import { getRegistryEntry, logoSrcFor, getMergedApps } from '../utils/directory';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('apps');
+  return entries.map((entry) => ({
+    params: { slug: entry.data.slug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { data } = entry;
+const registryEntry = getRegistryEntry(data.slug);
+const logo = logoSrcFor(data.slug);
+
+const allMerged = await getMergedApps();
+const relatedApps = data.relatedApps
+  .map((slug) => allMerged.find((app) => app.slug === slug))
+  .filter((app): app is NonNullable<typeof app> => Boolean(app))
+  .map((app) => ({ slug: app.slug, appName: app.appName, category: app.category, logoSrc: app.logoSrc }));
+---
+
+<AppLayout
+  slug={data.slug}
+  appName={data.appName}
+  category={data.category}
+  status={data.status}
+  leadAnswer={data.leadAnswer}
+  features={data.features}
+  platformNotes={data.platformNotes}
+  safetyNotes={data.safetyNotes}
+  faqs={data.faqs}
+  reviewerNote={data.reviewerNote}
+  verifiedAt={data.verifiedAt}
+  seoTitle={data.seoTitle}
+  seoDescription={data.seoDescription}
+  logoSrc={logo?.src ?? null}
+  logoSrcset={logo?.srcset ?? null}
+  downloadStatus={registryEntry?.download.status ?? 'unverified'}
+  downloadUrl={registryEntry?.download.url ?? null}
+  downloadSourceType={registryEntry?.download.sourceType}
+  downloadNotes={registryEntry?.download.notes}
+  identityStatus={registryEntry?.identity.rawStatus ?? 'Unknown'}
+  relatedApps={relatedApps}
+  relatedArticles={data.relatedArticles}
+/>

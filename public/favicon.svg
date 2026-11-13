@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Yono Jeeto">
+  <rect width="64" height="64" rx="14" fill="#10452E"/>
+  <path d="M32 10 L50 32 L32 54 L14 32 Z" fill="#176347"/>
+  <path d="M32 18 L42 32 L32 46 L22 32 Z" fill="#10452E"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="22" fill="#D6AC62">YJ</text>
+</svg>

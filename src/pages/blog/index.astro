@@ -1,0 +1,63 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { collectionPageSchema } from '../../utils/schema';
+import { canonicalUrl } from '../../utils/seo';
+
+const allPosts = await getCollection('blog');
+const publishedPosts = allPosts
+  .filter((post) => post.data.status === 'published')
+  .sort((a, b) => (b.data.publishDate?.getTime() ?? 0) - (a.data.publishDate?.getTime() ?? 0));
+
+const categories = [...new Set(publishedPosts.map((p) => p.data.category))].sort();
+
+const jsonLd = [
+  collectionPageSchema({
+    name: 'YONO JEETO blog',
+    description: 'Safety guides, game rules explainers, and directory updates.',
+    url: canonicalUrl('/blog/'),
+    items: publishedPosts.map((post) => ({ name: post.data.title, url: canonicalUrl(`/blog/${post.id}/`) })),
+  }),
+];
+---
+
+<BaseLayout
+  title="Blog — Safety Guides &amp; Game Explainers"
+  description="Safety guides for verifying APK sources, Android troubleshooting, and plain-language game rules explainers from the YONO JEETO editorial team."
+  path="/blog/"
+  jsonLd={jsonLd}
+>
+  <section class="container-page py-10 sm:py-14">
+    <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">Guides &amp; blog</h1>
+    <p class="mt-3 max-w-prose text-base text-ink">
+      Practical, source-agnostic safety guides and game-rules explainers — never tied to unverified app-specific claims.
+    </p>
+
+    {categories.length > 0 && (
+      <ul class="mt-6 flex flex-wrap gap-2" aria-label="Categories">
+        {categories.map((category) => (
+          <li class="rounded-full bg-ivory px-3 py-1 text-xs font-medium uppercase tracking-wide text-muted">{category}</li>
+        ))}
+      </ul>
+    )}
+
+    {publishedPosts.length > 0 ? (
+      <ul class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {publishedPosts.map((post) => (
+          <ArticleCard
+            slug={post.id}
+            title={post.data.title}
+            description={post.data.description}
+            category={post.data.category}
+            publishDate={post.data.publishDate}
+          />
+        ))}
+      </ul>
+    ) : (
+      <p class="mt-8 rounded-card border border-dashed border-border bg-surface p-8 text-center text-sm text-muted">
+        No published articles yet.
+      </p>
+    )}
+  </section>
+</BaseLayout>

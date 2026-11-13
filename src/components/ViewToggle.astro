@@ -1,0 +1,25 @@
+---
+// Pure markup; behavior is wired up by AppDirectory's script via the
+// data-view-toggle attributes below, so this stays a dumb, reusable piece.
+---
+
+<div class="inline-flex rounded-control border border-border bg-surface p-1" role="group" aria-label="App list layout">
+  <button
+    type="button"
+    data-view-toggle="grid"
+    aria-pressed="true"
+    class="touch-target inline-flex items-center gap-1.5 rounded-control px-3 text-sm font-medium text-ink aria-pressed:bg-green-900 aria-pressed:text-ivory"
+  >
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+    Grid
+  </button>
+  <button
+    type="button"
+    data-view-toggle="list"
+    aria-pressed="false"
+    class="touch-target inline-flex items-center gap-1.5 rounded-control px-3 text-sm font-medium text-ink aria-pressed:bg-green-900 aria-pressed:text-ivory"
+  >
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+    List
+  </button>
+</div>

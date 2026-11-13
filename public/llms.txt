@@ -1,0 +1,17 @@
+# YONO JEETO
+
+> Independent, informational directory of Yono-style rummy, slots, Teen Patti, bingo and arcade Android apps. Not affiliated with any app developer, publisher, or bank.
+
+This file is optional discovery documentation for AI crawlers/assistants. It is NOT a Google ranking factor and is not a substitute for robots.txt or sitemap.xml. It only lists pages that have passed this site's independent verification gate (status: published); draft and review pages are intentionally excluded because their facts are not yet confirmed.
+
+## App directory (verified)
+
+No app listings have completed independent verification yet. See the homepage directory for current draft status.
+
+## Guides & blog
+
+- [Android Installation Blocked: Common Causes and Safe Fixes](https://yonojeetogame.com/blog/android-installation-blocked/): Understand the real reasons Android blocks an APK install (Play Protect, unknown sources, corrupted file, signature mismatch) and how to resolve each one safely.
+- [9 Warning Signs on a Game-App Download Page](https://yonojeetogame.com/blog/spot-a-fake-game-app-website/): Concrete, observable red flags for spotting a low-quality or fraudulent game-app download page, drawn from real research — not vague general advice.
+- [Teen Patti Rules for Beginners](https://yonojeetogame.com/blog/teen-patti-rules/): A plain-language explainer of Teen Patti's standard rules, card rankings from Trail to High Card, and common betting terms, based on general published game rules.
+- [How to Tell If an APK Download Source Is Safe](https://yonojeetogame.com/blog/verify-apk-download-source/): Learn concrete, non-technical steps to check whether an Android APK download page is an authentic, official source before installing — plus the red flags that mean you should not.
+- [What Are "Yono Games"? A Guide to This App Category](https://yonojeetogame.com/blog/what-are-yono-games/): An independent explainer on what people mean by "Yono games" — a loosely branded family of rummy, slots, Teen Patti and arcade Android apps — and how to evaluate any one of them before installing.

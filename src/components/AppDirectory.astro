@@ -1,0 +1,187 @@
+---
+import AppCard from './AppCard.astro';
+import CategoryFilters from './CategoryFilters.astro';
+import ViewToggle from './ViewToggle.astro';
+import type { DownloadStatus } from './DownloadCTA.astro';
+
+export interface DirectoryApp {
+  slug: string;
+  appName: string;
+  category: string;
+  status: 'draft' | 'review' | 'published';
+  downloadStatus: DownloadStatus;
+  downloadUrl: string | null;
+  logoSrc: string | null;
+  logoSrcset?: string | null;
+}
+
+interface Props {
+  apps: DirectoryApp[];
+  id?: string;
+}
+
+const { apps, id = 'directory' } = Astro.props;
+const categories = [...new Set(apps.map((a) => a.category))].sort();
+---
+
+<section id={id} aria-labelledby={`${id}-heading`} class="container-page py-10 sm:py-14">
+  <div class="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+    <div>
+      <h2 id={`${id}-heading`} class="font-display text-2xl font-semibold text-green-900 sm:text-3xl">
+        Full app directory
+      </h2>
+      <p class="mt-1 max-w-prose text-sm text-muted sm:text-base">
+        {apps.length} apps tracked from the source logo inventory and keyword workbook. Search, filter by category, or switch between grid and list view.
+      </p>
+    </div>
+    <ViewToggle />
+  </div>
+
+  <div class="mt-6 flex flex-col gap-4">
+    <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+      <label class="sr-only" for={`${id}-search`}>Search apps by name or category</label>
+      <input
+        id={`${id}-search`}
+        type="search"
+        placeholder="Search by app name or category…"
+        autocomplete="off"
+        data-directory-search
+        class="touch-target w-full rounded-control border border-border bg-surface px-4 py-2 text-sm text-ink placeholder:text-muted sm:max-w-sm"
+      />
+      <label class="sr-only" for={`${id}-sort`}>Sort apps</label>
+      <select
+        id={`${id}-sort`}
+        data-directory-sort
+        class="touch-target rounded-control border border-border bg-surface px-3 py-2 text-sm text-ink"
+      >
+        <option value="name-asc">Name: A to Z</option>
+        <option value="name-desc">Name: Z to A</option>
+        <option value="category">Category</option>
+      </select>
+    </div>
+
+    <CategoryFilters categories={categories} />
+
+    <p data-directory-count aria-live="polite" class="text-sm text-muted">
+      Showing {apps.length} of {apps.length} apps
+    </p>
+  </div>
+
+  <ul
+    data-directory-grid
+    data-view="grid"
+    class="mt-4 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5"
+  >
+    {apps.map((app) => (
+      <AppCard
+        slug={app.slug}
+        appName={app.appName}
+        category={app.category}
+        status={app.status}
+        downloadStatus={app.downloadStatus}
+        downloadUrl={app.downloadUrl}
+        logoSrc={app.logoSrc}
+        logoSrcset={app.logoSrcset}
+      />
+    ))}
+  </ul>
+
+  <p data-directory-empty hidden class="mt-8 rounded-card border border-dashed border-border bg-surface p-8 text-center text-sm text-muted">
+    No apps match your search or filter. Try a different term or choose "All categories".
+  </p>
+</section>
+
+<script define:vars={{ directoryId: id }}>
+  // `document.currentScript` is always null for type="module" scripts (which is what
+  // Astro emits inline scripts as), so it can never be used to find this component's
+  // own root — look the section up by its id, passed in via define:vars instead.
+  const root = document.getElementById(directoryId);
+  if (root) {
+    const grid = root.querySelector('[data-directory-grid]');
+    const search = root.querySelector('[data-directory-search]');
+    const sort = root.querySelector('[data-directory-sort]');
+    const count = root.querySelector('[data-directory-count]');
+    const empty = root.querySelector('[data-directory-empty]');
+    const categoryButtons = Array.from(root.querySelectorAll('[data-category-filter]'));
+    const viewButtons = Array.from(root.querySelectorAll('[data-view-toggle]'));
+
+    let activeCategory = 'all';
+
+    function applyView(view) {
+      grid?.setAttribute('data-view', view);
+      if (view === 'list') {
+        grid?.classList.remove('grid', 'grid-cols-2', 'md:grid-cols-3', 'lg:grid-cols-4', 'xl:grid-cols-5');
+        grid?.classList.add('flex', 'flex-col');
+      } else {
+        grid?.classList.add('grid', 'grid-cols-2', 'md:grid-cols-3', 'lg:grid-cols-4', 'xl:grid-cols-5');
+        grid?.classList.remove('flex', 'flex-col');
+      }
+      viewButtons.forEach((btn) => btn.setAttribute('aria-pressed', String(btn.dataset.viewToggle === view)));
+      try {
+        localStorage.setItem('yj-directory-view', view);
+      } catch {
+        /* storage unavailable (private mode, disabled, etc.) — ignore */
+      }
+    }
+
+    function applyFilterAndSearch() {
+      if (!grid) return;
+      const query = (search?.value ?? '').trim().toLowerCase();
+      const items = Array.from(grid.querySelectorAll('[data-slug]'));
+      let visibleCount = 0;
+      for (const item of items) {
+        const name = item.dataset.name ?? '';
+        const category = item.dataset.category ?? '';
+        const matchesQuery = !query || name.includes(query) || category.includes(query);
+        const matchesCategory = activeCategory === 'all' || category === activeCategory;
+        const visible = matchesQuery && matchesCategory;
+        item.hidden = !visible;
+        if (visible) visibleCount++;
+      }
+      if (count) count.textContent = `Showing ${visibleCount} of ${items.length} apps`;
+      if (empty) empty.hidden = visibleCount !== 0;
+    }
+
+    function applySort() {
+      if (!grid || !sort) return;
+      const items = Array.from(grid.querySelectorAll('[data-slug]'));
+      const mode = sort.value;
+      items.sort((a, b) => {
+        if (mode === 'category') {
+          const c = (a.dataset.category ?? '').localeCompare(b.dataset.category ?? '');
+          if (c !== 0) return c;
+          return (a.dataset.name ?? '').localeCompare(b.dataset.name ?? '');
+        }
+        const cmp = (a.dataset.name ?? '').localeCompare(b.dataset.name ?? '');
+        return mode === 'name-desc' ? -cmp : cmp;
+      });
+      items.forEach((item) => grid.appendChild(item));
+    }
+
+    search?.addEventListener('input', applyFilterAndSearch);
+    sort?.addEventListener('change', applySort);
+
+    categoryButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.dataset.categoryFilter ?? 'all';
+        categoryButtons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        applyFilterAndSearch();
+      });
+    });
+
+    viewButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        applyView(btn.dataset.viewToggle ?? 'grid');
+      });
+    });
+
+    try {
+      const savedView = localStorage.getItem('yj-directory-view');
+      if (savedView === 'list' || savedView === 'grid') applyView(savedView);
+    } catch {
+      /* storage unavailable — default grid view already rendered server-side */
+    }
+
+    applySort();
+  }
+</script>

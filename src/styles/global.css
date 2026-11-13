@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-green-900: #10452e;
+  --color-green-700: #176347;
+  --color-gold: #d6ac62;
+  --color-ivory: #f7f5ef;
+  --color-surface: #ffffff;
+  --color-ink: #173e2d;
+  --color-muted: #5b6b63;
+  --color-border: #e3ded2;
+
+  /* System font stacks only — no web font is loaded, so no font-related network
+     request, no render-blocking @font-face, and no flash of unstyled/invisible
+     text to account for. If a branded display face is wanted later, it needs an
+     explicit <link>/@font-face with font-display: swap, not just a bare name here. */
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius-card: 1rem;
+  --radius-control: 0.65rem;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--color-green-900);
+    line-height: 1.15;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: var(--color-gold);
+    color: var(--color-green-900);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .container-page {
+    width: 100%;
+    max-width: 1280px;
+    margin-inline: auto;
+    padding-inline: 1rem;
+  }
+
+  @media (min-width: 640px) {
+    .container-page {
+      padding-inline: 1.5rem;
+    }
+  }
+
+  .skip-link {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    background: var(--color-green-900);
+    color: var(--color-ivory);
+    padding: 0.75rem 1rem;
+    z-index: 100;
+    border-radius: 0 0 var(--radius-control) 0;
+  }
+
+  .skip-link:focus {
+    left: 0;
+  }
+}

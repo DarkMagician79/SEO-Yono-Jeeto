@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const lastUpdated = '13 November 2026';
+---
+
+<BaseLayout
+  title="Privacy Policy"
+  description="How YONO JEETO handles visitor data: what we collect, what we don't, cookies, and third-party links."
+  path="/privacy-policy/"
+>
+  <section class="container-page max-w-3xl py-10 sm:py-14">
+    <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">Privacy policy</h1>
+    <p class="mt-2 text-sm text-muted">Last updated: {lastUpdated}</p>
+
+    <div class="prose prose-headings:font-display prose-headings:text-green-900 prose-a:text-green-900 prose-a:underline mt-6 max-w-none">
+      <div class="not-prose rounded-card border border-dashed border-gold bg-gold/10 p-4 text-sm text-ink">
+        <p class="font-semibold text-green-900">Draft legal document</p>
+        <p class="mt-1">
+          This policy was written to accurately describe the current build of this website. It has not been reviewed by
+          a lawyer and should receive legal review for your specific jurisdiction(s) before the site goes live, especially
+          if you add analytics, advertising, or account features later.
+        </p>
+      </div>
+
+      <h2>What this site is</h2>
+      <p>
+        YONO JEETO (yonojeetogame.com) is an independent informational directory. It does not require account creation,
+        does not process payments, and does not collect personal information through any form at this stage of the
+        build.
+      </p>
+
+      <h2>What we collect today</h2>
+      <p>
+        As shipped, this site is static: it does not run a server-side database, does not set first-party tracking
+        cookies, and does not embed third-party analytics or advertising scripts. Your browser may still store small
+        amounts of data locally (for example, your chosen grid/list view preference) using <code>localStorage</code>,
+        which stays on your device and is never sent to us.
+      </p>
+      <p>
+        If analytics, advertising, or any other data collection is added later, this section must be updated before that
+        change ships, to accurately list what is collected, why, and any third parties involved.
+      </p>
+
+      <h2>Links to third-party apps and sites</h2>
+      <p>
+        Where we link to an external app or download source, that destination has its own privacy practices, which we do
+        not control. Review the destination's own privacy policy before providing any information there.
+      </p>
+
+      <h2>Server logs</h2>
+      <p>
+        Like virtually any website, our hosting provider may automatically log standard request data (such as IP address,
+        user agent, and requested URL) for security and operational purposes. This is standard infrastructure logging,
+        not a feature we built, and this section should be updated with the specific hosting provider's data practices
+        once deployment is finalized.
+      </p>
+
+      <h2>Children's privacy</h2>
+      <p>
+        This site is an informational directory, not intended for use by children, and does not knowingly collect
+        information from children.
+      </p>
+
+      <h2>Changes to this policy</h2>
+      <p>We will update the "last updated" date above whenever this policy materially changes.</p>
+
+      <h2>Contact</h2>
+      <p>See our <a href="/support/">Support page</a> for how to reach us about privacy questions.</p>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,41 @@
+---
+interface NavItem {
+  label: string;
+  href: string;
+}
+
+interface Props {
+  items: NavItem[];
+}
+
+const { items } = Astro.props;
+---
+
+<details class="relative md:hidden">
+  <summary
+    class="touch-target flex items-center justify-center rounded-control border border-border bg-surface px-3 py-2 text-green-900 list-none [&::-webkit-details-marker]:hidden"
+    aria-label="Toggle navigation menu"
+  >
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round" />
+    </svg>
+    <span class="sr-only">Menu</span>
+  </summary>
+  <nav aria-label="Mobile" class="absolute right-0 z-50 mt-2 w-56 rounded-card border border-border bg-surface p-2 shadow-lg">
+    <ul class="flex flex-col">
+      {items.map((item) => (
+        <li>
+          <a href={item.href} class="block touch-target rounded-control px-3 py-3 text-base font-medium text-ink hover:bg-ivory">
+            {item.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
+</details>
+
+<style>
+  details[open] summary svg {
+    color: var(--color-gold);
+  }
+</style>

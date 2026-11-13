@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const lastUpdated = '13 November 2026';
+---
+
+<BaseLayout
+  title="Disclaimer"
+  description="YONO JEETO's independence, accuracy, and real-money gaming disclaimers."
+  path="/disclaimer/"
+>
+  <section class="container-page max-w-3xl py-10 sm:py-14">
+    <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">Disclaimer</h1>
+    <p class="mt-2 text-sm text-muted">Last updated: {lastUpdated}</p>
+
+    <div class="prose prose-headings:font-display prose-headings:text-green-900 prose-a:text-green-900 prose-a:underline mt-6 max-w-none">
+      <h2>Independent directory</h2>
+      <p>
+        YONO JEETO is an independent, informational directory. We are not affiliated with, endorsed by, or operated by
+        any of the app developers or publishers referenced on this site, nor with State Bank of India or its "YONO"
+        banking app, despite the naming overlap.
+      </p>
+
+      <h2>Accuracy</h2>
+      <p>
+        We label every app page with its verification status (draft, review, or published) and we only mark facts as
+        confirmed once we have independently checked them. Unverified pages are explicitly marked as unpublished
+        previews. Even published content can become outdated as apps change; if you spot something inaccurate, please
+        use our <a href="/support/">Support page</a> to let us know.
+      </p>
+
+      <h2>Not financial, legal, or gambling advice</h2>
+      <p>
+        Nothing on this site is financial, legal, or gambling advice. Several apps referenced here may involve
+        real-money gameplay; the legality of real-money gaming varies by country and, within India, by state and by
+        game type (for example, rules for skill-based games like rummy differ from chance-based games). Confirm the
+        legal status of any app in your own location before using it, and play responsibly.
+      </p>
+
+      <h2>No download hosting</h2>
+      <p>
+        We do not host or distribute APK files. Where a download is shown as "verified," it links to an external source
+        we checked on a specific date; where it is not, the button is intentionally non-functional rather than pointing
+        to a guess. Read our <a href="/blog/verify-apk-download-source/">APK source verification guide</a> before
+        installing anything.
+      </p>
+
+      <h2>Third-party trademarks</h2>
+      <p>
+        All third-party app names, logos, and trademarks are the property of their respective owners and are used here
+        solely to identify and describe the apps in this directory.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

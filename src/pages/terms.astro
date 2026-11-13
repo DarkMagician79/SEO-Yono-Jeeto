@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const lastUpdated = '13 November 2026';
+---
+
+<BaseLayout
+  title="Terms of Use"
+  description="The terms governing use of the YONO JEETO informational directory, including our no-warranty and independence disclosures."
+  path="/terms/"
+>
+  <section class="container-page max-w-3xl py-10 sm:py-14">
+    <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">Terms of use</h1>
+    <p class="mt-2 text-sm text-muted">Last updated: {lastUpdated}</p>
+
+    <div class="prose prose-headings:font-display prose-headings:text-green-900 prose-a:text-green-900 prose-a:underline mt-6 max-w-none">
+      <div class="not-prose rounded-card border border-dashed border-gold bg-gold/10 p-4 text-sm text-ink">
+        <p class="font-semibold text-green-900">Draft legal document</p>
+        <p class="mt-1">
+          This is a template appropriate for an informational directory site. It has not been reviewed by a lawyer and
+          should receive jurisdiction-specific legal review before launch.
+        </p>
+      </div>
+
+      <h2>Independence and no affiliation</h2>
+      <p>
+        YONO JEETO is an independent directory. We are not the developer, publisher, operator, or authorized
+        representative of any app listed on this site, and listing an app here does not imply any endorsement,
+        partnership, or affiliation unless explicitly stated on that app's page.
+      </p>
+
+      <h2>No warranty</h2>
+      <p>
+        Content on this site is provided "as is." Where a fact has been independently verified, we say so and record how.
+        Where it has not, the page says that too. We make no guarantee that any third-party app is safe, legal in your
+        jurisdiction, free of bugs, or fit for any particular purpose.
+      </p>
+
+      <h2>Third-party apps and links</h2>
+      <p>
+        We do not host, distribute, or control any third-party APK file or app. External download links are provided for
+        informational purposes; use of any linked app is governed by that app's own terms, and is entirely at your own
+        risk and discretion.
+      </p>
+
+      <h2>Real-money gaming</h2>
+      <p>
+        Some apps referenced on this site may offer real-money gameplay. The legality of such gameplay varies by country
+        and, within India, by state and by game type. We do not provide legal advice, and nothing on this site should be
+        read as confirming that any app is legal to use in your location.
+      </p>
+
+      <h2>Acceptable use</h2>
+      <p>
+        You agree not to misuse this site — for example, by attempting to scrape it in a way that degrades service, by
+        attempting to bypass access controls, or by using it to distribute malware or illegal content.
+      </p>
+
+      <h2>Intellectual property</h2>
+      <p>
+        App names, logos, and trademarks referenced on this site belong to their respective owners and are used for
+        identification purposes only. Original YONO JEETO branding, layout, and editorial content are owned by this
+        site's operator.
+      </p>
+
+      <h2>Changes to these terms</h2>
+      <p>We may update these terms from time to time; the "last updated" date above will reflect the most recent change.</p>
+
+      <h2>Contact</h2>
+      <p>See our <a href="/support/">Support page</a> for how to reach us.</p>
+    </div>
+  </section>
+</BaseLayout>

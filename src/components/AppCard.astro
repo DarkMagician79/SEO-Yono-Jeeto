@@ -1,0 +1,89 @@
+---
+import DownloadCTA from './DownloadCTA.astro';
+import type { DownloadStatus } from './DownloadCTA.astro';
+
+interface Props {
+  slug: string;
+  appName: string;
+  category: string;
+  status: 'draft' | 'review' | 'published';
+  downloadStatus: DownloadStatus;
+  downloadUrl: string | null;
+  logoSrc: string | null;
+  logoSrcset?: string | null;
+}
+
+const { slug, appName, category, status, downloadStatus, downloadUrl, logoSrc, logoSrcset } = Astro.props;
+---
+
+<li
+  class="app-card group relative flex rounded-card border border-border bg-surface p-3 shadow-sm transition hover:shadow-md sm:p-4"
+  data-name={appName.toLowerCase()}
+  data-category={category.toLowerCase()}
+  data-slug={slug}
+>
+  <a href={`/${slug}/`} class="app-card__media shrink-0" aria-hidden="true" tabindex="-1">
+    {logoSrc ? (
+      <img
+        src={logoSrc}
+        srcset={logoSrcset ?? undefined}
+        sizes="(min-width: 1024px) 96px, (min-width: 640px) 80px, 64px"
+        width="96"
+        height="96"
+        alt=""
+        loading="lazy"
+        decoding="async"
+        class="aspect-square w-16 rounded-control border border-border bg-ivory object-contain sm:w-20 lg:w-24"
+      />
+    ) : (
+      <span class="flex aspect-square w-16 items-center justify-center rounded-control border border-border bg-ivory text-xs font-semibold text-muted sm:w-20 lg:w-24">
+        {appName.slice(0, 2).toUpperCase()}
+      </span>
+    )}
+  </a>
+
+  <div class="app-card__body flex min-w-0 flex-1 flex-col gap-1.5 pl-3">
+    <span class="w-fit rounded-full bg-ivory px-2 py-0.5 text-[11px] font-medium uppercase tracking-wide text-muted">
+      {category}
+    </span>
+    <a href={`/${slug}/`} class="font-display text-sm font-semibold leading-snug text-green-900 sm:text-base">
+      {appName}
+      {status !== 'published' && <span class="ml-1 align-middle text-[10px] font-sans font-medium uppercase tracking-wide text-muted">(preview)</span>}
+    </a>
+
+    <div class="app-card__actions mt-auto flex flex-wrap gap-2 pt-2">
+      <a
+        href={`/${slug}/`}
+        class="touch-target inline-flex items-center justify-center rounded-control border border-green-900 px-3 py-2 text-sm font-semibold text-green-900 hover:bg-green-900 hover:text-ivory"
+      >
+        View details
+      </a>
+      <DownloadCTA appName={appName} status={downloadStatus} url={downloadUrl} variant="card" />
+    </div>
+  </div>
+</li>
+
+<style>
+  :global([data-view='list']) .app-card {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  :global([data-view='list']) .app-card__media img,
+  :global([data-view='list']) .app-card__media span {
+    width: 4.5rem;
+  }
+
+  :global([data-view='grid']) .app-card {
+    flex-direction: column;
+  }
+
+  :global([data-view='grid']) .app-card__media {
+    align-self: flex-start;
+  }
+
+  :global([data-view='grid']) .app-card__body {
+    padding-left: 0;
+    padding-top: 0.5rem;
+  }
+</style>

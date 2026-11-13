@@ -1,0 +1,65 @@
+import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
+
+const faqSchema = z.object({
+  question: z.string(),
+  answer: z.string(),
+});
+
+const researchRefSchema = z.object({
+  label: z.string(),
+  url: z.string().url().optional(),
+  checkedAt: z.string().optional(),
+});
+
+const relatedArticleSchema = z.object({
+  title: z.string(),
+  url: z.string(),
+});
+
+const apps = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/apps' }),
+  schema: z.object({
+    slug: z.string(),
+    appName: z.string(),
+    aliases: z.array(z.string()).default([]),
+    category: z.string(),
+    /**
+     * Publication gate (brief section 6):
+     *  - draft: insufficient unique evidence yet -> never indexable
+     *  - review: unique writing done, pending factual review -> noindex
+     *  - published: independently verified + unique -> indexable
+     */
+    status: z.enum(['draft', 'review', 'published']),
+    leadAnswer: z.string(),
+    features: z.array(z.string()).default([]),
+    platformNotes: z.string().optional(),
+    safetyNotes: z.string(),
+    faqs: z.array(faqSchema).default([]),
+    relatedApps: z.array(z.string()).default([]),
+    relatedArticles: z.array(relatedArticleSchema).default([]),
+    researchRefs: z.array(researchRefSchema).default([]),
+    reviewerNote: z.string(),
+    verifiedAt: z.string().optional(),
+    seoTitle: z.string(),
+    seoDescription: z.string(),
+  }),
+});
+
+const blog = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    status: z.enum(['draft', 'review', 'published']),
+    category: z.string(),
+    publishDate: z.date().optional(),
+    updatedDate: z.date().optional(),
+    author: z.string().default('YONO JEETO editorial team'),
+    relatedApps: z.array(z.string()).default([]),
+    seoTitle: z.string(),
+    seoDescription: z.string(),
+  }),
+});
+
+export const collections = { apps, blog };

@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { faqPageSchema } from '../utils/schema';
+
+const faqs = [
+  {
+    question: 'Is YONO JEETO an official app, store, or part of any company named "Yono"?',
+    answer:
+      'No. YONO JEETO is an independent, informational directory built to help people tell apart a family of similarly-branded rummy, slots, Teen Patti, bingo and arcade apps. We are not the developer, publisher, operator, or official representative of any app listed on this site, and we have no affiliation with the SBI "YONO" banking app.',
+  },
+  {
+    question: 'Why do most app pages say "preview" instead of showing full details?',
+    answer:
+      'Every app on this site goes through a three-stage gate before it is published: draft (route exists, no verified research yet), review (written but pending a final factual check), and published (independently verified with unique content). A page stays in draft rather than guess at facts we have not confirmed. Draft and review pages are excluded from our sitemap and marked noindex so they do not appear in search results.',
+  },
+  {
+    question: 'How do you verify a download link?',
+    answer:
+      'We only mark a download as "verified" after independently checking that it leads to an authorized official source — the developer\'s own site or an official app store listing — on a specific date, which we record. If we have not received or confirmed a URL yet, the button says "Download Link Pending"; if we specifically checked and found no legitimate source exists, it says "Download unavailable" instead. Neither one links anywhere. We never link to generic APK mirror sites, and we never auto-download or host APK files ourselves.',
+  },
+  {
+    question: 'Do you guarantee any app is safe, legal, or legitimate?',
+    answer:
+      'No. We report what we have independently verified and clearly label what we have not. Legality of real-money gaming apps varies by country and, within India, by state and by game type — this is a genuine legal question we do not attempt to answer on a general directory page. Always confirm an app\'s legal status in your own location before using it for real-money play.',
+  },
+  {
+    question: 'An app page has wrong information, or a logo is mismatched. How do I report it?',
+    answer:
+      'Please use the contact details on our Support page. Include the app slug (the part of the URL after yonojeetogame.com/), what is incorrect, and — if possible — a source we can check. We review correction requests manually.',
+  },
+  {
+    question: "I'm the developer or rights holder of an app listed here. Can you remove or update my listing?",
+    answer:
+      'Yes. Contact us through the Support page with proof you represent the app (for example, control of the developer\'s official site or store listing) and tell us whether you want the listing corrected or removed. We will act on legitimate requests.',
+  },
+  {
+    question: 'Do you use cookies or track visitors?',
+    answer:
+      'See our Privacy Policy for the current, accurate answer — we only describe analytics or tracking here once it is actually configured on the live site, rather than listing tools we are not using yet.',
+  },
+];
+
+const jsonLd = [faqPageSchema(faqs)].filter(Boolean);
+---
+
+<BaseLayout
+  title="Frequently Asked Questions"
+  description="Answers about YONO JEETO's independence, how we verify download links and app facts, our draft/review/published editorial gate, and how to report or correct a listing."
+  path="/faq/"
+  jsonLd={jsonLd}
+>
+  <section class="container-page max-w-3xl py-10 sm:py-14">
+    <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">Frequently asked questions</h1>
+    <div class="mt-8 divide-y divide-border rounded-card border border-border bg-surface">
+      {faqs.map((faq) => (
+        <details class="group p-5">
+          <summary class="cursor-pointer list-none font-medium text-ink marker:content-none">
+            <span class="flex items-center justify-between gap-2 font-display text-base text-green-900">
+              {faq.question}
+              <span aria-hidden="true" class="text-muted group-open:rotate-45">+</span>
+            </span>
+          </summary>
+          <p class="mt-3 text-sm text-ink sm:text-base">{faq.answer}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

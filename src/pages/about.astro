@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="About YONO JEETO"
+  description="What YONO JEETO is, why it exists, and the editorial verification process every app listing goes through before it is published."
+  path="/about/"
+>
+  <section class="container-page max-w-3xl py-10 sm:py-14">
+    <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">About YONO JEETO</h1>
+
+    <div class="prose prose-headings:font-display prose-headings:text-green-900 prose-a:text-green-900 prose-a:underline mt-6 max-w-none">
+      <p>
+        YONO JEETO is an independent, informational directory for a large family of Android apps that share "Yono"-style
+        branding — mostly rummy, Teen Patti, slots, bingo, and arcade titles aimed at Indian Android users. We are not a
+        game developer, we do not operate any of the apps we list, and we have no affiliation with any bank or company
+        that also uses the word "Yono."
+      </p>
+
+      <h2>Why this site exists</h2>
+      <p>
+        Because so many apps in this category use similar names, logos, and color schemes, it's genuinely hard to tell
+        them apart or know which one someone is actually searching for. This directory exists to organize that landscape
+        honestly — one page per distinct app, with a visible, real verification status, instead of pretending every app
+        has been fully researched when it hasn't.
+      </p>
+
+      <h2>Our editorial process</h2>
+      <p>Every app page moves through three stages before it can appear in search results:</p>
+      <ul>
+        <li><strong>Draft</strong> — the route and layout exist, but no independent research has been done. Never indexed.</li>
+        <li><strong>Review</strong> — unique, evidence-based writing exists, but it's pending a final factual check. Still excluded from search indexing.</li>
+        <li><strong>Published</strong> — independently verified, with unique content, accurate metadata, and (where applicable) a verified download source. Indexable.</li>
+      </ul>
+      <p>
+        We do not invent app features, developer names, version numbers, ratings, bonuses, or download links. Where we
+        have not independently confirmed a fact, the page says so, rather than filling the gap with plausible-sounding
+        filler text.
+      </p>
+
+      <h2>How the directory was built</h2>
+      <p>
+        The initial set of app listings came from a project logo inventory and an internal keyword-research workbook used
+        to plan page structure. Those sources gave us app names, categories, and candidate search terms to plan around —
+        not verified facts. We treat that workbook explicitly as a hypothesis, not as confirmed data, and we say so on
+        every draft page.
+      </p>
+
+      <h2>What we don't do</h2>
+      <ul>
+        <li>We don't host or distribute APK files.</li>
+        <li>We don't fabricate ratings, review counts, install counts, or bonus terms.</li>
+        <li>We don't claim legal eligibility for real-money gaming in any jurisdiction.</li>
+        <li>We don't present ourselves as the official source for any third-party app.</li>
+      </ul>
+
+      <h2>Questions or corrections</h2>
+      <p>
+        If you've found something inaccurate, or you represent an app listed here, see our <a href="/support/">Support
+        page</a> for how to reach us.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

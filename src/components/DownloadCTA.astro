@@ -1,0 +1,67 @@
+---
+export type DownloadStatus = 'verified' | 'unverified' | 'unavailable' | 'removed';
+
+interface Props {
+  appName: string;
+  status: DownloadStatus;
+  url: string | null;
+  sourceType?: 'official-site' | 'official-store' | 'authorized-source' | 'unknown';
+  notes?: string | null;
+  /** 'card' = compact directory card button, 'detail' = large CTA on app page */
+  variant?: 'card' | 'detail';
+}
+
+const { appName, status, url, sourceType = 'unknown', notes, variant = 'card' } = Astro.props;
+
+const isLive = status === 'verified' && Boolean(url);
+const sizeClasses = variant === 'detail' ? 'px-6 py-3 text-base' : 'px-3 py-2 text-sm';
+
+let label = 'Download';
+if (!isLive) {
+  if (status === 'unavailable' || status === 'removed') {
+    label = 'Download unavailable';
+  } else {
+    // status === 'unverified': no owner-supplied URL has been imported yet (or it failed
+    // validation on import) — distinct from "unavailable", which means a source was
+    // specifically checked and found not to exist.
+    label = 'Download Link Pending';
+  }
+}
+
+let hostname = '';
+if (isLive && url) {
+  try {
+    hostname = new URL(url).hostname;
+  } catch {
+    hostname = '';
+  }
+}
+---
+
+{isLive ? (
+  <span class="inline-flex flex-col gap-1">
+    <a
+      href={url ?? undefined}
+      target="_blank"
+      rel="noopener noreferrer"
+      class={`touch-target inline-flex items-center justify-center gap-2 rounded-control bg-green-900 font-semibold text-ivory transition hover:bg-green-700 ${sizeClasses}`}
+      aria-label={`Download ${appName} (opens ${hostname || 'external site'} in a new tab)`}
+    >
+      {label}
+    </a>
+    {variant === 'detail' && (
+      <span class="text-xs text-muted">
+        Source: {hostname || 'unknown'} ({sourceType.replace('-', ' ')})
+      </span>
+    )}
+  </span>
+) : (
+  <span
+    class={`touch-target inline-flex cursor-not-allowed items-center justify-center gap-2 rounded-control border border-border bg-ivory font-semibold text-muted ${sizeClasses}`}
+    role="note"
+    aria-label={`${label} for ${appName}${notes ? `: ${notes}` : ''}`}
+    title={notes ?? undefined}
+  >
+    {label}
+  </span>
+)}
