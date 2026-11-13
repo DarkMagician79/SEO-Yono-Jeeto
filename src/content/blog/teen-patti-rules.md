@@ -6,8 +6,8 @@ category: "Guides"
 publishDate: 2026-11-13
 author: "YONO JEETO editorial team"
 relatedApps: []
-seoTitle: "Teen Patti Rules for Beginners: Hand Rankings & Basics | YONO JEETO"
-seoDescription: "A plain-language explainer of Teen Patti's standard rules, card rankings from Trail to High Card, and common betting terms, based on general published game rules."
+seoTitle: "Teen Patti Rules: Hand Rankings & Basics | YONO JEETO"
+seoDescription: "A plain-language explainer of Teen Patti rules, card rankings from Trail to High Card, and common betting terms, based on general published game rules."
 ---
 
 Teen Patti ("three cards" in Hindi) is a widely played South Asian card game, closely related to three-card brag/poker. The rules below describe the traditional, generally published version of the game — not the specific implementation, odds, or features of any one app.

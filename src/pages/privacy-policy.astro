@@ -1,27 +1,28 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-const lastUpdated = '13 November 2026';
+import { breadcrumbSchema } from '../utils/schema';
+import { canonicalUrl } from '../utils/seo';
+
+const lastUpdated = '14 November 2026';
+const jsonLd = [
+  breadcrumbSchema([
+    { name: 'Home', url: canonicalUrl('/') },
+    { name: 'Privacy Policy', url: canonicalUrl('/privacy-policy/') },
+  ]),
+];
 ---
 
 <BaseLayout
-  title="Privacy Policy"
-  description="How YONO JEETO handles visitor data: what we collect, what we don't, cookies, and third-party links."
+  title="YONO JEETO Privacy Policy – Data We Do (and Don't) Collect"
+  description="How YONO JEETO handles visitor data: what we collect today (very little), what we do not, cookies, local storage, and links to third-party app sites."
   path="/privacy-policy/"
+  jsonLd={jsonLd}
 >
   <section class="container-page max-w-3xl py-10 sm:py-14">
     <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">Privacy policy</h1>
     <p class="mt-2 text-sm text-muted">Last updated: {lastUpdated}</p>
 
     <div class="prose prose-headings:font-display prose-headings:text-green-900 prose-a:text-green-900 prose-a:underline mt-6 max-w-none">
-      <div class="not-prose rounded-card border border-dashed border-gold bg-gold/10 p-4 text-sm text-ink">
-        <p class="font-semibold text-green-900">Draft legal document</p>
-        <p class="mt-1">
-          This policy was written to accurately describe the current build of this website. It has not been reviewed by
-          a lawyer and should receive legal review for your specific jurisdiction(s) before the site goes live, especially
-          if you add analytics, advertising, or account features later.
-        </p>
-      </div>
-
       <h2>What this site is</h2>
       <p>
         YONO JEETO (yonojeetogame.com) is an independent informational directory. It does not require account creation,
@@ -31,14 +32,18 @@ const lastUpdated = '13 November 2026';
 
       <h2>What we collect today</h2>
       <p>
-        As shipped, this site is static: it does not run a server-side database, does not set first-party tracking
-        cookies, and does not embed third-party analytics or advertising scripts. Your browser may still store small
-        amounts of data locally (for example, your chosen grid/list view preference) using <code>localStorage</code>,
-        which stays on your device and is never sent to us.
+        This site is static and does not run a server-side database or require account creation. It does load Google
+        Tag Manager (GTM) on every page, which can set cookies and load additional measurement or advertising scripts as
+        configured in that container. GTM is operated by Google; see
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy
+        Policy</a> for how Google handles data collected through its tools. Your browser may also store small amounts of
+        data locally (for example, your chosen grid/list view preference) using <code>localStorage</code>, which stays on
+        your device and is never sent to us directly.
       </p>
       <p>
-        If analytics, advertising, or any other data collection is added later, this section must be updated before that
-        change ships, to accurately list what is collected, why, and any third parties involved.
+        If specific analytics or advertising tags are configured inside the GTM container, or if any other data
+        collection is added later, this section must be updated to accurately list what is collected, why, and any
+        additional third parties involved.
       </p>
 
       <h2>Links to third-party apps and sites</h2>

@@ -1,9 +1,10 @@
 // Minimal frontmatter reader shared by the build scripts. Good enough for
 // this project's own generated/hand-written files; not a general YAML
 // parser. Nested lists (faqs:, features:, researchRefs:) are returned as
-// raw indented text blocks under `_raw`, not structured — callers that need
-// structure should use Astro's content collection loader instead, which
-// uses a real YAML parser.
+// an array of their raw indented lines (non-empty when the list has
+// entries) — not structured into objects, but truthy/length checks work
+// correctly. Callers that need real structure should use Astro's content
+// collection loader instead, which uses a real YAML parser.
 import { readFileSync } from 'node:fs';
 
 /**
@@ -25,7 +26,25 @@ export function readFrontmatter(filePath) {
     const [, key, rawValue] = scalarMatch;
     const value = rawValue.trim();
     if (value === '' || value === '[]') {
-      data[key] = value === '[]' ? [] : '';
+      if (value === '[]') {
+        data[key] = [];
+        continue;
+      }
+      // Possibly a multi-line YAML list (e.g. `faqs:` followed by indented
+      // `  - question: ...` lines). Collect those raw lines so the field is
+      // truthy/non-empty when the list actually has entries.
+      const listLines = [];
+      let j = i + 1;
+      while (j < lines.length && /^\s+\S/.test(lines[j])) {
+        listLines.push(lines[j]);
+        j++;
+      }
+      if (listLines.length > 0) {
+        data[key] = listLines;
+        i = j - 1;
+      } else {
+        data[key] = '';
+      }
       continue;
     }
     if (value.startsWith('"') && value.endsWith('"')) {

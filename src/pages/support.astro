@@ -1,11 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { breadcrumbSchema } from '../utils/schema';
+import { canonicalUrl } from '../utils/seo';
+
+const jsonLd = [
+  breadcrumbSchema([
+    { name: 'Home', url: canonicalUrl('/') },
+    { name: 'Support & corrections', url: canonicalUrl('/support/') },
+  ]),
+];
 ---
 
 <BaseLayout
-  title="Support &amp; Corrections"
-  description="How to report an incorrect app listing, request a correction or removal, or ask a question about YONO JEETO."
+  title="Support &amp; Corrections – Report a Listing | YONO JEETO"
+  description="How to report an incorrect YONO JEETO listing, request a correction or removal, or ask a question if you represent an app listed on this directory."
   path="/support/"
+  jsonLd={jsonLd}
 >
   <section class="container-page max-w-3xl py-10 sm:py-14">
     <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">Support &amp; corrections</h1>

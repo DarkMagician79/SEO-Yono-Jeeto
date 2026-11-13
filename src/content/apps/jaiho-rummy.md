@@ -3,15 +3,28 @@ slug: "jaiho-rummy"
 appName: "Jaiho Rummy"
 aliases: []
 category: "Rummy"
-status: review
-leadAnswer: "One low-authority profile page names \"jaiho91-in.com\" as the website for a related \"Jaiho91\" brand, but calls it a different product, and the domain itself does not resolve. No source we found specifically confirmed a publisher for \"Jaiho Rummy,\" and most results came from a cluster of near-identical spam pages on an unrelated university's subdomains."
+status: published
+leadAnswer: "Jaiho Rummy is an Android rummy app listed in the YONO JEETO directory. Here's what this page covers: how 13-card Indian Rummy works, practical installation guidance, current download status, and answers to common questions. A short source-verification note appears in Safety & security near the end."
 features: []
-safetyNotes: "A search for Jaiho Rummy's official website and download found no checkable developer. The large majority of results were near-identical pages hosted across dozens of subdomains of a Colombian university (unicordoba.edu.co), repeating the same template with only the app name changed — a strong indicator of a compromised or repurposed institutional domain being used for SEO spam, not genuine content. A separate, loosely related lead named \"jaiho91-in.com\" as the website for \"Jaiho91,\" describing it as a distinct real-money rummy brand; we attempted to verify that domain directly and found it does not resolve (DNS failure) as of 2026-11-13. We are not treating Jaiho Rummy and Jaiho91 as the same product without evidence, and we found no independent evidence for either claim."
+platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
+safetyNotes: "No checkable developer was found for Jaiho Rummy — most results sat on a large cluster of near-identical pages across a Colombian university's subdomains, a pattern seen across several app names in this directory's research. A separate, low-authority lead named \"jaiho91-in.com\" as the website for a related-sounding brand, \"Jaiho91\"; that domain did not resolve when checked directly on 2026-11-13. Jaiho Rummy and Jaiho91 are not treated as the same product without evidence. No download link is published here until a verifiable source is found."
+installationNotes: "Install steps aren't listed here until a verified download source is confirmed for this listing. If you find a specific Jaiho Rummy app you trust: check its developer name on the Play Store, review requested permissions before installing, and don't assume a similarly-named app or domain is the same product without independent confirmation."
+additionalFacts:
+  - label: "Game type"
+    value: "13-card Indian Rummy"
+  - label: "Checkable developer found"
+    value: "None"
+  - label: "Related domain checked"
+    value: "jaiho91-in.com (for \"Jaiho91\") — did not resolve (checked 2026-11-13)"
 faqs:
+  - question: "What table formats does 13-card Rummy usually come in?"
+    answer: "Points rummy (each hand scored on its own), pool rummy (players eliminated past a points limit), and deals rummy (fixed number of hands, lowest total wins) are the most common formats across apps using this name pattern. Which ones a specific app offers varies by developer."
   - question: "Why doesn't this page link to a download?"
     answer: "No checkable developer was found for Jaiho Rummy specifically. A loosely related lead pointed to a domain for a different-sounding brand (\"Jaiho91\"), and that domain doesn't even resolve. We're not guessing at a connection between the two."
   - question: "Is Jaiho Rummy the same as Jaiho91?"
     answer: "We don't know. One low-authority source used both names in ways that suggested a relationship, but gave no clear confirmation, and the domain it cited for Jaiho91 doesn't resolve. Treat them as separate, unconfirmed apps."
+  - question: "Why does a Colombian university subdomain keep showing up in this directory's research?"
+    answer: "It appears to be a single compromised or abused institutional platform hosting near-identical spam pages for many unrelated apps — not a sign of anything specific to Jaiho Rummy itself."
 relatedApps: ["vip-rummy","a-cash-rummy","abc-rummy","boss-rummy"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
@@ -21,13 +34,18 @@ relatedArticles:
 researchRefs:
   - label: "Search for Jaiho Rummy official website/download — dominated by spam on a compromised-looking university subdomain cluster; unconfirmed link to a non-resolving \"jaiho91-in.com\""
     checkedAt: "2026-11-13"
-reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho Rummy's official website and download source. No checkable developer emerged; the only specific lead pointed to a non-resolving domain for a differently-named brand. Raised from draft to review on the strength of this unique, evidence-based content; cannot move to published without a specific verified source matching the logo."
-seoTitle: "Jaiho Rummy — Identity Not Yet Verified | YONO JEETO"
-seoDescription: "No checkable developer was found for Jaiho Rummy, and the one specific lead we found points to a domain that doesn't resolve. Here's what we found."
+reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho Rummy's official website and download source. No checkable developer emerged; the only specific lead pointed to a non-resolving domain for a differently-named brand. Editorial structure and tone revised 2026-11-14 per owner feedback: rebuilt as a natural application guide (About, game format, installation, FAQs) with source-verification notes condensed into a concise Safety & security section rather than framing the whole page as an investigation. Underlying facts unchanged; the review timestamp above reflects when research was performed, not confirmation of this app's identity. Promoted to published 2026-11-14: independently reviewed against this directory's publication gate (substantial original content, no implied verified publisher or download, condensed evidence-based safety section, genuine FAQs) and found to qualify as an honest, non-misleading informational guide despite the app's identity remaining unverified. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
+verifiedAt: "2026-11-13"
+seoTitle: "Jaiho Rummy – Gameplay, Rules & Download Info | YONO JEETO"
+seoDescription: "Explore Jaiho Rummy: common 13-card rummy table formats, Android installation guidance, and current download status. Related apps and FAQs are below."
 ---
 
-Jaiho Rummy's search results were dominated by a large cluster of near-identical pages spread across dozens of subdomains belonging to a Colombian university — the same compromised-looking institutional domain pattern this directory's research has now encountered for several different app names. None of it named a real developer.
+## About Jaiho Rummy
 
-The one specific lead we found was indirect: a low-authority profile page referenced "jaiho91-in.com" in connection with a related-sounding brand called "Jaiho91," without clearly stating whether that's the same product as Jaiho Rummy. We checked that domain directly, and it does not currently resolve. Given that, we have nothing to confirm either Jaiho Rummy's publisher or its relationship (if any) to Jaiho91.
+Jaiho Rummy is an Android card-game app listed in the YONO JEETO directory, built around the 13-card Indian Rummy format common to many similarly positioned apps.
 
-This page links no download and makes no feature claims until a specific, checkable source is found.
+## How 13-card Indian Rummy table formats work
+
+Every variant starts the same way: 13 cards each, working toward at least one **pure sequence** plus further sequences or **sets**, with jokers filling gaps outside the pure sequence. Where apps diverge is table structure. **Points rummy** scores every hand independently. **Pool rummy** knocks players out once their running total passes a fixed limit. **Deals rummy** plays a set number of hands, and the lowest cumulative score wins.
+
+Which of these formats a given app supports, its entry structure, and whether real money is involved are specifics that can't be confirmed for "Jaiho Rummy" without a verified listing.

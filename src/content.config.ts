@@ -17,6 +17,11 @@ const relatedArticleSchema = z.object({
   url: z.string(),
 });
 
+const factSchema = z.object({
+  label: z.string(),
+  value: z.string(),
+});
+
 const apps = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/apps' }),
   schema: z.object({
@@ -35,6 +40,14 @@ const apps = defineCollection({
     features: z.array(z.string()).default([]),
     platformNotes: z.string().optional(),
     safetyNotes: z.string(),
+    /** "Download & Installation" right-column prose. Omit the section when absent. */
+    installationNotes: z.string().optional(),
+    /** "Account or Registration" right-column section — only when independently verified. */
+    accountNotes: z.string().optional(),
+    /** "Latest Updates" right-column section — only when a real, documented update exists. */
+    updatesNotes: z.string().optional(),
+    /** Extra evidence-based facts appended to the auto-generated quick-facts box. */
+    additionalFacts: z.array(factSchema).default([]),
     faqs: z.array(faqSchema).default([]),
     relatedApps: z.array(z.string()).default([]),
     relatedArticles: z.array(relatedArticleSchema).default([]),

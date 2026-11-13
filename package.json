@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/postbuild-fix-css-links.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "check": "astro check",
@@ -17,6 +17,7 @@
     "content:generate": "node scripts/generate-app-content.mjs",
     "validate:content": "node scripts/validate-content.mjs",
     "audit:routes": "node scripts/audit-routes.mjs",
+    "seo:audit": "node scripts/audit-metadata.mjs",
     "llms:generate": "node scripts/generate-llms-txt.mjs",
     "reports:generate": "node scripts/generate-reports.mjs",
     "downloads:template": "node scripts/generate-download-template.mjs",

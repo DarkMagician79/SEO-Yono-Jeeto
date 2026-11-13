@@ -6,8 +6,8 @@ category: "Guides"
 publishDate: 2026-11-13
 author: "YONO JEETO editorial team"
 relatedApps: []
-seoTitle: "What Are Yono Games? Understanding the App Category | YONO JEETO"
-seoDescription: "An independent explainer on what people mean by \"Yono games\" — a loosely branded family of rummy, slots, Teen Patti and arcade Android apps — and how to evaluate any one of them before installing."
+seoTitle: "What Are Yono Games? App Category Explained | YONO JEETO"
+seoDescription: "An independent explainer on what people mean by \"Yono games\" — a loosely branded family of rummy, slots, Teen Patti, and arcade Android apps."
 ---
 
 If you've searched "Yono games," "Yono Jeeto," or "all Yono apps," you've probably landed on a confusing mix of card games, slot-style spinners, and arcade apps that all use some variation of the word "Yono" in their name or logo. This page explains what that term actually refers to, and — just as important — what it does **not** mean.

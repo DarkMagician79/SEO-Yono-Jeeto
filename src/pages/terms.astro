@@ -1,26 +1,28 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { breadcrumbSchema } from '../utils/schema';
+import { canonicalUrl } from '../utils/seo';
+
 const lastUpdated = '13 November 2026';
+const jsonLd = [
+  breadcrumbSchema([
+    { name: 'Home', url: canonicalUrl('/') },
+    { name: 'Terms of Use', url: canonicalUrl('/terms/') },
+  ]),
+];
 ---
 
 <BaseLayout
-  title="Terms of Use"
-  description="The terms governing use of the YONO JEETO informational directory, including our no-warranty and independence disclosures."
+  title="YONO JEETO Terms of Use – Independent Directory Rules"
+  description="The terms governing use of the YONO JEETO informational directory, including our no-warranty, no-affiliation, and independence disclosures for every listing."
   path="/terms/"
+  jsonLd={jsonLd}
 >
   <section class="container-page max-w-3xl py-10 sm:py-14">
     <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">Terms of use</h1>
     <p class="mt-2 text-sm text-muted">Last updated: {lastUpdated}</p>
 
     <div class="prose prose-headings:font-display prose-headings:text-green-900 prose-a:text-green-900 prose-a:underline mt-6 max-w-none">
-      <div class="not-prose rounded-card border border-dashed border-gold bg-gold/10 p-4 text-sm text-ink">
-        <p class="font-semibold text-green-900">Draft legal document</p>
-        <p class="mt-1">
-          This is a template appropriate for an informational directory site. It has not been reviewed by a lawyer and
-          should receive jurisdiction-specific legal review before launch.
-        </p>
-      </div>
-
       <h2>Independence and no affiliation</h2>
       <p>
         YONO JEETO is an independent directory. We are not the developer, publisher, operator, or authorized

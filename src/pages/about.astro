@@ -1,11 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { breadcrumbSchema } from '../utils/schema';
+import { canonicalUrl } from '../utils/seo';
+
+const jsonLd = [
+  breadcrumbSchema([
+    { name: 'Home', url: canonicalUrl('/') },
+    { name: 'About', url: canonicalUrl('/about/') },
+  ]),
+];
 ---
 
 <BaseLayout
-  title="About YONO JEETO"
-  description="What YONO JEETO is, why it exists, and the editorial verification process every app listing goes through before it is published."
+  title="About YONO JEETO – Our Editorial Verification Process"
+  description="What YONO JEETO is, why it exists, and the editorial draft-review-published verification process every app listing goes through before it can be indexed."
   path="/about/"
+  jsonLd={jsonLd}
 >
   <section class="container-page max-w-3xl py-10 sm:py-14">
     <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">About YONO JEETO</h1>

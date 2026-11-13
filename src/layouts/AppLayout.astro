@@ -7,6 +7,11 @@ import type { DownloadStatus } from '../components/DownloadCTA.astro';
 import { breadcrumbSchema, faqPageSchema } from '../utils/schema';
 import { canonicalUrl } from '../utils/seo';
 
+interface Fact {
+  label: string;
+  value: string;
+}
+
 interface Props {
   slug: string;
   appName: string;
@@ -16,6 +21,10 @@ interface Props {
   features: string[];
   platformNotes?: string;
   safetyNotes: string;
+  installationNotes?: string;
+  accountNotes?: string;
+  updatesNotes?: string;
+  additionalFacts?: Fact[];
   faqs: Array<{ question: string; answer: string }>;
   reviewerNote: string;
   verifiedAt?: string;
@@ -41,6 +50,10 @@ const {
   features,
   platformNotes,
   safetyNotes,
+  installationNotes,
+  accountNotes,
+  updatesNotes,
+  additionalFacts = [],
   faqs,
   reviewerNote,
   verifiedAt,
@@ -72,11 +85,12 @@ if (isPublished) {
   if (faqSchema) jsonLd.push(faqSchema);
 }
 
-const quickFacts = [
+const quickFacts: Fact[] = [
   { label: 'Category', value: category },
   { label: 'Identity verification', value: identityStatus },
   { label: 'Content status', value: status },
   { label: 'Download status', value: downloadStatus },
+  ...additionalFacts,
 ];
 ---
 
@@ -95,7 +109,7 @@ const quickFacts = [
     </ol>
   </nav>
 
-  <section class="container-page py-6 sm:py-10">
+  <header class="container-page py-6 sm:py-10">
     <div class="flex flex-col gap-6 sm:flex-row sm:items-start">
       {logoSrc ? (
         <img
@@ -132,73 +146,118 @@ const quickFacts = [
         </div>
       </div>
     </div>
+  </header>
 
-    <div class="mt-8">
-      <AppQuickFacts facts={quickFacts} />
+  <!-- Desktop (1024px+): balanced two-column content area. Mobile: single column,
+       left-column content (About, gameplay, safety, compatibility) before the
+       right-column download/FAQ rail, matching source order on narrow screens. -->
+  <section class="container-page pb-10 lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:items-start lg:gap-10">
+    <div class="min-w-0">
+      <div class="prose prose-headings:font-display prose-headings:text-green-900 prose-h2:text-xl prose-h2:mt-8 prose-h2:mb-2 prose-p:text-ink prose-a:text-green-900 prose-a:underline max-w-prose">
+        <slot />
+      </div>
+
+      {features.length > 0 && (
+        <div class="mt-8">
+          <h2 class="font-display text-xl font-semibold text-green-900">Features &amp; gameplay</h2>
+          <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-ink sm:text-base">
+            {features.map((feature) => <li>{feature}</li>)}
+          </ul>
+        </div>
+      )}
+
+      {platformNotes && (
+        <div class="mt-8">
+          <h2 class="font-display text-xl font-semibold text-green-900">System requirements</h2>
+          <p class="mt-3 max-w-prose text-sm text-ink sm:text-base">{platformNotes}</p>
+        </div>
+      )}
+
+      <div class="mt-8">
+        <h2 class="font-display text-xl font-semibold text-green-900">Safety &amp; security</h2>
+        <p class="mt-3 max-w-prose text-sm text-ink sm:text-base">{safetyNotes}</p>
+      </div>
     </div>
 
-    {features.length > 0 && (
-      <div class="mt-8">
-        <h2 class="font-display text-xl font-semibold text-green-900">Features</h2>
-        <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-ink sm:text-base">
-          {features.map((feature) => <li>{feature}</li>)}
-        </ul>
+    <aside class="mt-10 flex min-w-0 flex-col gap-8 lg:mt-0">
+      <div class="rounded-card border border-border bg-surface p-4">
+        <h2 class="font-display text-lg font-semibold text-green-900">Download &amp; installation</h2>
+        <div class="mt-3">
+          <DownloadCTA
+            appName={appName}
+            status={downloadStatus}
+            url={downloadUrl}
+            sourceType={downloadSourceType}
+            notes={downloadNotes}
+            variant="detail"
+          />
+        </div>
+        {installationNotes && <p class="mt-3 text-sm text-ink">{installationNotes}</p>}
       </div>
-    )}
 
-    {platformNotes && (
-      <div class="mt-8">
-        <h2 class="font-display text-xl font-semibold text-green-900">Platform &amp; compatibility</h2>
-        <p class="mt-3 max-w-prose text-sm text-ink sm:text-base">{platformNotes}</p>
-      </div>
-    )}
-
-    <div class="mt-8">
-      <h2 class="font-display text-xl font-semibold text-green-900">Safety &amp; source notes</h2>
-      <p class="mt-3 max-w-prose text-sm text-ink sm:text-base">{safetyNotes}</p>
-    </div>
-
-    {faqs.length > 0 && (
-      <div class="mt-8">
-        <h2 class="font-display text-xl font-semibold text-green-900">Frequently asked questions</h2>
-        <div class="mt-3 divide-y divide-border rounded-card border border-border bg-surface">
-          {faqs.map((faq) => (
-            <details class="group p-4">
-              <summary class="cursor-pointer list-none font-medium text-ink marker:content-none">
-                <span class="flex items-center justify-between gap-2">
-                  {faq.question}
-                  <span aria-hidden="true" class="text-muted group-open:rotate-45">+</span>
-                </span>
-              </summary>
-              <p class="mt-2 text-sm text-muted">{faq.answer}</p>
-            </details>
-          ))}
+      <div>
+        <h2 class="font-display text-lg font-semibold text-green-900">Application facts</h2>
+        <div class="mt-3">
+          <AppQuickFacts facts={quickFacts} />
         </div>
       </div>
-    )}
 
-    <RelatedApps apps={relatedApps} />
+      {accountNotes && (
+        <div>
+          <h2 class="font-display text-lg font-semibold text-green-900">Account &amp; registration</h2>
+          <p class="mt-3 text-sm text-ink">{accountNotes}</p>
+        </div>
+      )}
 
-    {relatedArticles.length > 0 && (
-      <section aria-labelledby="related-guides-heading" class="mt-10">
-        <h2 id="related-guides-heading" class="font-display text-xl font-semibold text-green-900">
-          Related guides
-        </h2>
-        <ul class="mt-3 flex flex-col gap-2">
-          {relatedArticles.map((article) => (
-            <li>
-              <a href={article.url} class="inline-flex items-center gap-1 text-sm font-semibold text-green-900 hover:underline">
-                {article.title} →
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
-    )}
+      {updatesNotes && (
+        <div>
+          <h2 class="font-display text-lg font-semibold text-green-900">Latest updates</h2>
+          <p class="mt-3 text-sm text-ink">{updatesNotes}</p>
+        </div>
+      )}
 
-    <div class="mt-10 rounded-card border border-dashed border-border bg-ivory p-4 text-xs text-muted">
-      <p><strong>Editorial status:</strong> {reviewerNote}</p>
-      {verifiedAt && <p class="mt-1"><strong>Last verified:</strong> {verifiedAt}</p>}
-    </div>
+      {faqs.length > 0 && (
+        <div>
+          <h2 class="font-display text-lg font-semibold text-green-900">Frequently asked questions</h2>
+          <div class="mt-3 divide-y divide-border rounded-card border border-border bg-surface">
+            {faqs.map((faq) => (
+              <details class="group p-4">
+                <summary class="cursor-pointer list-none font-medium text-ink marker:content-none">
+                  <span class="flex items-center justify-between gap-2">
+                    {faq.question}
+                    <span aria-hidden="true" class="text-muted group-open:rotate-45">+</span>
+                  </span>
+                </summary>
+                <p class="mt-2 text-sm text-muted">{faq.answer}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <RelatedApps apps={relatedApps} />
+
+      {relatedArticles.length > 0 && (
+        <section aria-labelledby="related-guides-heading">
+          <h2 id="related-guides-heading" class="font-display text-lg font-semibold text-green-900">
+            Related guides
+          </h2>
+          <ul class="mt-3 flex flex-col gap-2">
+            {relatedArticles.map((article) => (
+              <li>
+                <a href={article.url} class="inline-flex items-center gap-1 text-sm font-semibold text-green-900 hover:underline">
+                  {article.title} →
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <div class="rounded-card border border-dashed border-border bg-ivory p-4 text-xs text-muted">
+        <p><strong>Editorial status:</strong> {reviewerNote}</p>
+        {verifiedAt && <p class="mt-1"><strong>Last verified:</strong> {verifiedAt}</p>}
+      </div>
+    </aside>
   </section>
 </BaseLayout>

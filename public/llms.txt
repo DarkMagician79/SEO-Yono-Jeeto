@@ -6,12 +6,71 @@ This file is optional discovery documentation for AI crawlers/assistants. It is 
 
 ## App directory (verified)
 
-No app listings have completed independent verification yet. See the homepage directory for current draft status.
+- [101Z](https://yonojeetogame.com/101z/): Explore 101Z: how slot-style games in this category typically work, Android installation guidance, and current download status. Read the FAQs below.
+- [567 Slots](https://yonojeetogame.com/567-slots/): Explore 567 Slots: how slot-style games work, Android installation guidance, and current download status from the sources we could find. See FAQs below.
+- [777 Game](https://yonojeetogame.com/777game/): Explore 777 Game: how 777-style slot games work, Android installation guidance, and current download status. Compare related Slots apps and FAQs on YONO JEETO.
+- [789 Jackpot](https://yonojeetogame.com/789-jackpot/): Explore 789 Jackpot: how jackpot-style slot games work, Android installation guidance, and current download status. Related apps and FAQs are below.
+- [A Cash Rummy](https://yonojeetogame.com/a-cash-rummy/): Explore A Cash Rummy: 13-card rummy scoring and declaring rules, Android installation guidance, and current download status. See related Rummy apps below.
+- [ABC Rummy](https://yonojeetogame.com/abc-rummy/): Explore ABC Rummy: 13-card rummy scoring and declaring rules, Android installation guidance, and current download status. See related Rummy apps below.
+- [Bet 213 Slots](https://yonojeetogame.com/bet-213/): Explore Bet 213 Slots: how slot-style games work, Android installation guidance, and current download status. Compare related Slots apps and FAQs on YONO JEETO.
+- [Bingo 101](https://yonojeetogame.com/bingo-101/): Explore Bingo 101: how mobile bingo games are played, Android installation guidance, and current download status. Read FAQs and safety notes before you decide.
+- [Boss Rummy](https://yonojeetogame.com/boss-rummy/): Explore Boss Rummy: rummy gameplay basics, Android installation guidance, app information, and current download status. See related Rummy apps below.
+- [Club INR](https://yonojeetogame.com/club-inr/): Explore Club INR: Teen Patti rules and hand rankings, Android installation guidance, and current download status. Read FAQs and safety notes before you decide.
+- [Game Rummy](https://yonojeetogame.com/game-rummy/): Explore Game Rummy: table formats, rummy gameplay basics, Android installation guidance, and current download status. Related apps and FAQs are below.
+- [Gogo Rummy](https://yonojeetogame.com/gogo-rummy/): Explore Gogo Rummy: how a round of 13-card rummy begins, Android installation guidance, and current download status. Related apps and FAQs are below.
+- [Hi Rummy](https://yonojeetogame.com/hi-rummy/): Explore Hi Rummy: what makes a valid rummy sequence, Android installation guidance, and current download status. Read FAQs and safety notes before you decide.
+- [Hindi777](https://yonojeetogame.com/hindi777/): Explore Hindi777: how 777-style slot games work, Android installation guidance, and current download status. Compare related Slots apps and FAQs on YONO JEETO.
+- [IND Bingo](https://yonojeetogame.com/ind-bingo/): Explore IND Bingo: how mobile bingo games are played, Android installation guidance, and current download status. Read FAQs and safety notes before you decide.
+- [IND Club](https://yonojeetogame.com/ind-club/): Explore IND Club: Teen Patti rules and hand rankings, Android installation guidance, and current download status. Read FAQs and safety notes before you decide.
+- [IND Rummy](https://yonojeetogame.com/ind-rummy/): Explore IND Rummy: how a rummy hand is declared, Android installation guidance, and current download status. Compare related Rummy apps and FAQs on YONO JEETO.
+- [IND Slots](https://yonojeetogame.com/ind-slots/): Explore IND Slots: how slot-style games work, Android installation guidance, and current download status. Compare related Slots apps and FAQs on YONO JEETO.
+- [INR Rummy](https://yonojeetogame.com/inr-rummy/): Explore INR Rummy: how jokers and scoring work in 13-card rummy, Android installation guidance, and current download status. See related Rummy apps below.
+- [Jaiho 777](https://yonojeetogame.com/jaiho-777/): Explore Jaiho 777: how 777-style slot games work, Android installation guidance, and current download status. Compare related Slots apps and FAQs on YONO JEETO.
+- [Jaiho Arcade](https://yonojeetogame.com/jaiho-arcade/): Explore Jaiho Arcade: what an arcade-style game hub typically offers, Android installation guidance, and current download status. Read the FAQs below.
+- [Jaiho Rummy](https://yonojeetogame.com/jaiho-rummy/): Explore Jaiho Rummy: common 13-card rummy table formats, Android installation guidance, and current download status. Related apps and FAQs are below.
+- [Jaiho Slot](https://yonojeetogame.com/jaiho-slot/): Explore Jaiho Slot: how slot-style games work, Android installation guidance, and current download status. Compare related Slots apps and FAQs on YONO JEETO.
+- [Jaiho Spin](https://yonojeetogame.com/jaiho-spin/): Explore Jaiho Spin: how spin-style games typically work, Android installation guidance, and current download status. Related apps and FAQs are below.
+- [Jaiho Win](https://yonojeetogame.com/jaiho-win/): Explore Jaiho Win: how slot-reel games work, Android installation guidance, app information, and current download status. See related Slots apps below.
+- [Jaiho 91](https://yonojeetogame.com/jaiho91/): Explore Jaiho 91: how slot-style apps work, Android installation guidance, app information, and current download status. See related Slots apps below.
+- [Joy Rummy](https://yonojeetogame.com/joy-rummy/): Explore Joy Rummy: how a hand of 13-card rummy plays out, Android installation guidance, and current download status. Related apps and FAQs are below.
+- [Love Rummy](https://yonojeetogame.com/love-rummy/): Explore Love Rummy: rummy table formats explained, Android installation guidance, app information, and current download status. Read the FAQs below.
+- [Maha Games](https://yonojeetogame.com/maha-games/): Explore Maha Games: what a multi-game arcade hub typically offers, Android installation guidance, and current download status. Read the FAQs below.
+- [Max Rummy](https://yonojeetogame.com/max-rummy/): Explore Max Rummy: how jokers and card combinations work in 13-card Rummy, installation guidance, and current download status. Read the FAQs below.
+- [MBM Bet](https://yonojeetogame.com/mbm-bet/): Explore MBM Bet: app information, source-verification notes, and current download status. Compare related Other apps and FAQs on YONO JEETO.
+- [Neta VIP](https://yonojeetogame.com/neta-vip/): Explore Neta VIP: Teen Patti rules and hand rankings, Android installation guidance, and current download status. Read FAQs and safety notes before you decide.
+- [OK Rummy](https://yonojeetogame.com/ok-rummy/): Explore OK Rummy: pure vs. impure sequence rules in 13-card Rummy, installation guidance, and current download status. Related apps and FAQs are below.
+- [Rumble Rummy](https://yonojeetogame.com/rumble-rummy/): Explore Rumble Rummy: how deadwood points are scored in 13-card Rummy, installation guidance, and current download status. See related Rummy apps below.
+- [Rummy 91](https://yonojeetogame.com/rummy-91/): Explore Rummy 91: rummy gameplay basics, Android installation guidance, app information, and current download status. Related apps and FAQs are below.
+- [Rummy Ludo](https://yonojeetogame.com/rummy-ludo/): Explore Rummy Ludo: how Rummy and Ludo are played, Android installation guidance, and current download status. Compare related Ludo apps and FAQs on YONO JEETO.
+- [Rummy Zip](https://yonojeetogame.com/rummy-zip/): Explore Rummy Zip: how the initial deal works in 13-card Rummy, installation guidance, and current download status. Related apps and FAQs are below.
+- [Rummy77](https://yonojeetogame.com/rummy77/): Explore Rummy77: how a typical turn works in 13-card Rummy, installation guidance, and current download status. Read FAQs and safety notes before you decide.
+- [Rummy 888](https://yonojeetogame.com/rummy888/): Explore Rummy 888: how declaring and showing a hand works in 13-card Rummy, installation guidance, and current download status. Read the FAQs below.
+- [Saga Slots](https://yonojeetogame.com/saga-slots/): Explore Saga Slots: how slot-reel games work, Android installation guidance, and current download status for this listing. See related Slots apps below.
+- [Share Slots](https://yonojeetogame.com/share-slots/): Explore Share Slots: how slot-reel games work, Android installation guidance, and current download status for this listing. See related Slots apps below.
+- [Slot Spin](https://yonojeetogame.com/slot-spin/): Explore Slot Spin: how slot-reel games work, Android installation guidance, and current download status for this listing. See related Slots apps below.
+- [Slots Winner](https://yonojeetogame.com/slots-winner/): Explore Slots Winner: how slot-reel games work, Android installation guidance, and current download status for this listing. See related Slots apps below.
+- [Spin 101](https://yonojeetogame.com/spin-101/): Explore Spin 101: how spin-style games typically work, Android installation guidance, and current download status. Read FAQs and safety notes before you decide.
+- [Spin 777](https://yonojeetogame.com/spin-777/): Spin 777: how slot-style games typically work, plus an important safety note — one download source tells users to bypass a Play Protect warning.
+- [Spin Crush](https://yonojeetogame.com/spin-crush/): Explore Spin Crush: how spin-style games typically work, Android installation guidance, and current download status. Related apps and FAQs are below.
+- [Spin Gold](https://yonojeetogame.com/spin-gold/): Explore Spin Gold: how spin-style games typically work, Android installation guidance, and current download status. Related apps and FAQs are below.
+- [Spin Lucky](https://yonojeetogame.com/spin-lucky/): Explore Spin Lucky: how spin-style games typically work, Android installation guidance, and current download status. Related apps and FAQs are below.
+- [Spin Rummy](https://yonojeetogame.com/spin-rummy/): Explore Spin Rummy: points rummy vs. pool rummy explained, Android installation guidance, and current download status. Related apps and FAQs are below.
+- [Spin Winner](https://yonojeetogame.com/spin-winner/): Explore Spin Winner: how spin-style games typically work, Android installation guidance, and current download status. Related apps and FAQs are below.
+- [Top Rummy](https://yonojeetogame.com/top-rummy/): Explore Top Rummy: 13-card Rummy basics, what its logo's multi-game tagline suggests, and current download status. Read FAQs and safety notes before you decide.
+- [VIP Rummy](https://yonojeetogame.com/vip-rummy/): Explore VIP Rummy: rummy gameplay basics, Android installation guidance, app information, and current download status. Related apps and FAQs are below.
+- [Yes Spin](https://yonojeetogame.com/yes-spin/): Explore Yes Spin: how spin-style games typically work, Android installation guidance, and current download status. Read FAQs and safety notes before you decide.
+- [YN 777](https://yonojeetogame.com/yn-777/): Explore YN 777: how 777-style slot games work, Android installation guidance, and current download status for this listing. See related Slots apps below.
+- [Yono 777](https://yonojeetogame.com/yono-777/): Explore Yono 777: how 777-style slot games work, Android installation guidance, and current download status. Compare related Slots apps and FAQs on YONO JEETO.
+- [Yono Arcade](https://yonojeetogame.com/yono-arcade/): Explore Yono Arcade: what a multi-game arcade hub typically offers, Android installation guidance, and current download status. Read the FAQs below.
+- [Yono Games](https://yonojeetogame.com/yono-games/): One specific Android app named Yono Games, with an important safety note: the leading site using this name shows signs of a low-quality promotional page.
+- [Yono Rummy](https://yonojeetogame.com/yono-rummy/): Explore Yono Rummy: entertainment-only vs. real-money rummy apps explained, installation guidance, and current download status. Read the FAQs below.
+- [Yono Slots](https://yonojeetogame.com/yono-slots/): Explore Yono Slots: how slot-reel games work, Android installation guidance, and current download status for this listing. See related Slots apps below.
+- [Yono VIP](https://yonojeetogame.com/yono-vip/): Explore Yono VIP: Teen Patti rules and hand rankings, Android installation guidance, and current download status. Read FAQs and safety notes before you decide.
 
 ## Guides & blog
 
-- [Android Installation Blocked: Common Causes and Safe Fixes](https://yonojeetogame.com/blog/android-installation-blocked/): Understand the real reasons Android blocks an APK install (Play Protect, unknown sources, corrupted file, signature mismatch) and how to resolve each one safely.
+- [Android Installation Blocked: Common Causes and Safe Fixes](https://yonojeetogame.com/blog/android-installation-blocked/): Understand the real reasons Android blocks an APK install (Play Protect, unknown sources, corrupted file, signature mismatch) and how to fix each one.
 - [9 Warning Signs on a Game-App Download Page](https://yonojeetogame.com/blog/spot-a-fake-game-app-website/): Concrete, observable red flags for spotting a low-quality or fraudulent game-app download page, drawn from real research — not vague general advice.
-- [Teen Patti Rules for Beginners](https://yonojeetogame.com/blog/teen-patti-rules/): A plain-language explainer of Teen Patti's standard rules, card rankings from Trail to High Card, and common betting terms, based on general published game rules.
-- [How to Tell If an APK Download Source Is Safe](https://yonojeetogame.com/blog/verify-apk-download-source/): Learn concrete, non-technical steps to check whether an Android APK download page is an authentic, official source before installing — plus the red flags that mean you should not.
-- [What Are "Yono Games"? A Guide to This App Category](https://yonojeetogame.com/blog/what-are-yono-games/): An independent explainer on what people mean by "Yono games" — a loosely branded family of rummy, slots, Teen Patti and arcade Android apps — and how to evaluate any one of them before installing.
+- [Teen Patti Rules for Beginners](https://yonojeetogame.com/blog/teen-patti-rules/): A plain-language explainer of Teen Patti rules, card rankings from Trail to High Card, and common betting terms, based on general published game rules.
+- [How to Tell If an APK Download Source Is Safe](https://yonojeetogame.com/blog/verify-apk-download-source/): Learn concrete, non-technical steps to check whether an Android APK download page is an authentic source before installing, plus red flags to avoid.
+- [What Are "Yono Games"? A Guide to This App Category](https://yonojeetogame.com/blog/what-are-yono-games/): An independent explainer on what people mean by "Yono games" — a loosely branded family of rummy, slots, Teen Patti, and arcade Android apps.

@@ -1,12 +1,22 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { breadcrumbSchema } from '../utils/schema';
+import { canonicalUrl } from '../utils/seo';
+
 const lastUpdated = '13 November 2026';
+const jsonLd = [
+  breadcrumbSchema([
+    { name: 'Home', url: canonicalUrl('/') },
+    { name: 'Disclaimer', url: canonicalUrl('/disclaimer/') },
+  ]),
+];
 ---
 
 <BaseLayout
-  title="Disclaimer"
-  description="YONO JEETO's independence, accuracy, and real-money gaming disclaimers."
+  title="YONO JEETO Disclaimer – Independence &amp; Accuracy Notice"
+  description="YONO JEETO independence, accuracy labeling by verification status, and real-money gaming disclaimers — read before trusting any claim on this directory."
   path="/disclaimer/"
+  jsonLd={jsonLd}
 >
   <section class="container-page max-w-3xl py-10 sm:py-14">
     <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">Disclaimer</h1>

@@ -14,11 +14,11 @@ const { apps } = Astro.props;
 ---
 
 {apps.length > 0 && (
-  <section aria-labelledby="related-apps-heading" class="mt-10">
-    <h2 id="related-apps-heading" class="font-display text-xl font-semibold text-green-900">
+  <section aria-labelledby="related-apps-heading">
+    <h2 id="related-apps-heading" class="font-display text-lg font-semibold text-green-900">
       Related apps
     </h2>
-    <ul class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4">
+    <ul class="mt-4 grid grid-cols-2 gap-3">
       {apps.map((app) => (
         <li>
           <a
