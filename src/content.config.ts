@@ -30,10 +30,15 @@ const apps = defineCollection({
     aliases: z.array(z.string()).default([]),
     category: z.string(),
     /**
-     * Publication gate (brief section 6):
+     * Publication gate (see reports/indexability-sitemap-readiness.md):
      *  - draft: insufficient unique evidence yet -> never indexable
-     *  - review: unique writing done, pending factual review -> noindex
-     *  - published: independently verified + unique -> indexable
+     *  - review: unique writing done, pending editorial promotion -> noindex
+     *  - published: original, evidence-based, non-misleading content that
+     *    meets the editorial bar -> indexable. This is independent of
+     *    whether the app's identity/download source is itself confirmed —
+     *    that status is tracked separately per app (safetyNotes,
+     *    additionalFacts) and shown on the page, not a precondition for
+     *    publishing an honest informational page.
      */
     status: z.enum(['draft', 'review', 'published']),
     leadAnswer: z.string(),
