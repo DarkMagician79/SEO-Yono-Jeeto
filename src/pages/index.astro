@@ -19,49 +19,9 @@ const directoryApps = mergedApps.map((app) => ({
   logoSrcset: app.logoSrcset,
 }));
 
-const allPublishedPosts = (await getCollection('blog', ({ data }) => data.status === 'published')).sort(
-  (a, b) => (b.data.publishDate?.getTime() ?? 0) - (a.data.publishDate?.getTime() ?? 0)
-);
-const blogPosts = allPublishedPosts.slice(0, 4);
-
-/**
- * Homepage "YONO JEETO in Numbers" stats. Only two of these are real counts
- * (game listings, published guides) — both driven by the same content
- * status data as the rest of the site, not separately maintained. The other
- * two are intentionally static placeholder labels, never a fabricated or
- * randomly-incrementing counter, until there's something real to report
- * (visitor analytics, verified-download tracking).
- */
-const stats = [
-  {
-    key: 'listings',
-    label: 'Game Listings',
-    value: mergedApps.length,
-    kind: 'count' as const,
-    icon: 'grid',
-  },
-  {
-    key: 'guides',
-    label: 'Published Guides',
-    value: allPublishedPosts.length,
-    kind: 'count' as const,
-    icon: 'book',
-  },
-  {
-    key: 'community',
-    label: 'Our Community',
-    value: 'Growing',
-    kind: 'text' as const,
-    icon: 'users',
-  },
-  {
-    key: 'downloads',
-    label: 'Download Tracking',
-    value: 'Coming Soon',
-    kind: 'text' as const,
-    icon: 'download',
-  },
-];
+const blogPosts = (await getCollection('blog', ({ data }) => data.status === 'published'))
+  .sort((a, b) => (b.data.publishDate?.getTime() ?? 0) - (a.data.publishDate?.getTime() ?? 0))
+  .slice(0, 4);
 
 const categories = [...new Set(mergedApps.map((a) => a.category))].sort();
 
@@ -84,8 +44,8 @@ const jsonLd = [
   jsonLd={jsonLd}
 >
   <section class="border-b border-border bg-gradient-to-b from-white to-ivory">
-    <div class="container-page py-12 sm:py-16">
-      <div class="max-w-3xl">
+    <div class="container-page grid gap-8 py-12 sm:py-16 lg:grid-cols-[3fr_2fr] lg:items-center">
+      <div>
         <h1 class="font-display text-3xl font-semibold leading-tight text-green-900 sm:text-4xl lg:text-5xl">
           Find every Yono Games app in one honest directory
         </h1>
@@ -109,60 +69,20 @@ const jsonLd = [
           </a>
         </div>
       </div>
-    </div>
-  </section>
 
-  <section class="border-b border-border bg-surface py-12 sm:py-16" aria-labelledby="stats-heading">
-    <div class="container-page">
-      <h2 id="stats-heading" class="text-center font-display text-2xl font-semibold text-green-900 sm:text-3xl">
-        YONO JEETO in Numbers
-      </h2>
-      <dl class="stats-grid mt-8 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
-        {stats.map((stat) => (
-          <div class="stat-card rounded-card border border-border bg-ivory p-5 text-center shadow-sm sm:p-6" data-stat-card>
-            <div class="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-green-900/5 text-green-900 sm:h-12 sm:w-12" aria-hidden="true">
-              {stat.icon === 'grid' && (
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
-                  <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
-                  <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
-                  <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
-                </svg>
-              )}
-              {stat.icon === 'book' && (
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
-                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
-                </svg>
-              )}
-              {stat.icon === 'users' && (
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                  <circle cx="9" cy="7" r="4"></circle>
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                </svg>
-              )}
-              {stat.icon === 'download' && (
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                  <path d="M7 10l5 5 5-5"></path>
-                  <path d="M12 15V3"></path>
-                </svg>
-              )}
-            </div>
-            <dd
-              class="mt-3 font-display text-3xl font-semibold text-green-900 sm:text-4xl"
-              data-stat-value
-              data-kind={stat.kind}
-              data-target={stat.kind === 'count' ? stat.value : undefined}
-            >
-              {stat.value}
-            </dd>
-            <dt class="mt-1 text-sm text-muted">{stat.label}</dt>
-          </div>
-        ))}
-      </dl>
+      <div class="flex justify-center lg:justify-end">
+        <img
+          src="/images/brand/hero-illustration-1254.webp"
+          srcset="/images/brand/hero-illustration-627.webp 627w, /images/brand/hero-illustration-1254.webp 1254w"
+          sizes="(min-width: 1024px) 420px, 260px"
+          width="1254"
+          height="1254"
+          alt="Rummy and Ludo game characters alongside the YONO JEETO app mark"
+          loading="eager"
+          fetchpriority="high"
+          class="w-full max-w-[260px] sm:max-w-[320px] lg:max-w-[420px]"
+        />
+      </div>
     </div>
   </section>
 
@@ -259,31 +179,6 @@ const jsonLd = [
   </section>
 </BaseLayout>
 
-<style>
-  /* Entrance animation for the stat cards. Opacity/transform only — the
-     cards already occupy their final grid position and size before this
-     class is added, so this never causes layout shift. The .js-ready guard
-     means cards stay fully visible by default; only once the script has
-     run do they start from a hidden state, so a no-JS visitor (or a visitor
-     whose browser doesn't run the script in time) always sees the content. */
-  .js-ready .stat-card {
-    opacity: 0;
-    transform: translateY(12px);
-    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
-  }
-  .js-ready .stat-card.is-visible {
-    opacity: 1;
-    transform: translateY(0);
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .js-ready .stat-card {
-      opacity: 1;
-      transform: none;
-      transition: none;
-    }
-  }
-</style>
-
 <script>
   document.querySelectorAll<HTMLAnchorElement>('[data-jump-category]').forEach((link) => {
     link.addEventListener('click', () => {
@@ -294,53 +189,4 @@ const jsonLd = [
       });
     });
   });
-
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const statGrid = document.querySelector('.stats-grid');
-  const statCards = Array.from(document.querySelectorAll<HTMLElement>('[data-stat-card]'));
-
-  function animateCount(el: HTMLElement) {
-    const target = Number(el.dataset.target ?? '0');
-    if (!target || prefersReducedMotion) {
-      el.textContent = String(target);
-      return;
-    }
-    const duration = 1200;
-    const start = performance.now();
-    function tick(now: number) {
-      const progress = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      el.textContent = String(Math.round(target * eased));
-      if (progress < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  }
-
-  if (statGrid && statCards.length > 0) {
-    document.documentElement.classList.add('js-ready');
-
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver(
-        (entries) => {
-          for (const entry of entries) {
-            if (!entry.isIntersecting) continue;
-            const card = entry.target as HTMLElement;
-            card.classList.add('is-visible');
-            const valueEl = card.querySelector<HTMLElement>('[data-stat-value][data-kind="count"]');
-            if (valueEl) animateCount(valueEl);
-            observer.unobserve(card);
-          }
-        },
-        { threshold: 0.3 }
-      );
-      statCards.forEach((card) => observer.observe(card));
-    } else {
-      // No IntersectionObserver support: show everything immediately, no animation.
-      statCards.forEach((card) => {
-        card.classList.add('is-visible');
-        const valueEl = card.querySelector<HTMLElement>('[data-stat-value][data-kind="count"]');
-        if (valueEl) valueEl.textContent = valueEl.dataset.target ?? '0';
-      });
-    }
-  }
 </script>
