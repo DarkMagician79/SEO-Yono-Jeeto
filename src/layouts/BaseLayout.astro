@@ -12,9 +12,11 @@ interface Props {
   type?: 'website' | 'article';
   ogImage?: string;
   jsonLd?: unknown[];
+  /** Preload hint for this page's LCP image, if it has a known one (e.g. a hero image). */
+  preloadImage?: { src: string; srcset?: string; sizes?: string };
 }
 
-const { title, description, path, noindex = false, type = 'website', ogImage, jsonLd = [] } = Astro.props;
+const { title, description, path, noindex = false, type = 'website', ogImage, jsonLd = [], preloadImage } = Astro.props;
 ---
 
 <!doctype html>
@@ -28,6 +30,15 @@ const { title, description, path, noindex = false, type = 'website', ogImage, js
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {preloadImage && (
+      <link
+        rel="preload"
+        as="image"
+        href={preloadImage.src}
+        imagesrcset={preloadImage.srcset}
+        imagesizes={preloadImage.sizes}
+      />
+    )}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
