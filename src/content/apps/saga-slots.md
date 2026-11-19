@@ -27,7 +27,7 @@ faqs:
     answer: "Not confirmed. Both are genuine, verifiable listings, but neither carries the exact name \"Saga Slots,\" so we're not treating either as a match for this directory's logo without further evidence."
   - question: "Is Saga Slots available on Google Play?"
     answer: "We didn't find a Google Play listing under this exact name during our research. If you find one, verify the developer name shown before installing."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

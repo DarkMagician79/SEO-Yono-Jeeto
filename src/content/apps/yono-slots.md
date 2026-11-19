@@ -27,7 +27,7 @@ faqs:
     answer: "Not confirmed. Their logo artwork happens to be identical in this directory's source files, but that alone doesn't establish they're the same product — treat them as separate, unconfirmed listings."
   - question: "Is yonoslots.com the official website?"
     answer: "We can't confirm that. It was named only by a profile page on an unrelated social platform, not by the app's own channels, so we're not treating it as verified."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

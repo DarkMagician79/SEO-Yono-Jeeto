@@ -27,7 +27,7 @@ faqs:
     answer: "We can't confirm that. It's a genuine, verifiable App Store listing, but nothing in this directory's source material specifies a platform or publisher to cross-check it against."
   - question: "Does Slots Winner involve real-money gambling?"
     answer: "The one verifiable listing we found explicitly states it does not — it describes itself as a social game where in-game success doesn't imply success at real-money gambling. We haven't verified whether that applies to the specific app behind this directory's logo."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

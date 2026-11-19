@@ -25,7 +25,7 @@ faqs:
     answer: "It's a common sign of low-quality, auto-generated content — a template that swaps in app names without any real connection to the actual product. Pages like this shouldn't be trusted as a source of facts about the app they claim to describe."
   - question: "Are 'Rummy Vs' or '100game' related to Hindi777?"
     answer: "Not as far as we could confirm. Those names appeared alongside Hindi777 on garbled, auto-generated pages, which is not evidence of a real connection between the products."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

@@ -25,7 +25,7 @@ faqs:
     answer: "Be cautious of any redirect page, especially one that lands on a differently named app. A mismatch between the name you searched and the app you're offered is a common warning sign — see our guide on spotting fake download pages."
   - question: "Is Share Slots on Google Play?"
     answer: "We didn't find a listing under this exact name during our research. Search the Play Store directly and verify the developer name before installing anything."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "9 Warning Signs on a Game-App Download Page"
     url: "/blog/spot-a-fake-game-app-website/"

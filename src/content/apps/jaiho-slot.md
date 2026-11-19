@@ -25,7 +25,7 @@ faqs:
     answer: "Always check the exact app title, developer name, and package identifier shown on the install screen against a source you trust, rather than relying on a search result's title alone. Similarly named apps are common in this category."
   - question: "What is 'JayaSlot' and is it related to Jaiho Slot?"
     answer: "It's a different app entirely that a file-hosting site offered in response to a Jaiho Slot search — a reminder that search results in this category can easily surface the wrong product."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

@@ -23,7 +23,7 @@ faqs:
     answer: "It's a self-description used by some slot-style apps to position themselves as entertainment or skill-based games rather than chance-based real-money gambling. That classification comes from the listing itself, not independent confirmation, so treat it as a claim to verify rather than a settled fact."
   - question: "Is Jaiho Win safe to download from an APK aggregator site?"
     answer: "Be cautious. Aggregator sites can host genuine files, but they're not the original publisher and don't vouch for an app's safety. Check requested permissions carefully and prefer a source you can independently verify before installing."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "9 Warning Signs on a Game-App Download Page"
     url: "/blog/spot-a-fake-game-app-website/"

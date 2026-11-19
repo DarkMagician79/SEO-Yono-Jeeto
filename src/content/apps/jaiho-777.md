@@ -25,7 +25,7 @@ faqs:
     answer: "Institutional subdomains can sometimes be compromised or left unmonitored, making them attractive targets for hosting low-quality promotional content that benefits from the domain's otherwise legitimate reputation. Finding app-install content there is a reason for caution, not trust."
   - question: "Is the student-housing subdomain hosting this content a legitimate source?"
     answer: "No. A repurposed institutional subdomain hosting unrelated app-install content is a sign of a compromised or abused platform, not a genuine publisher channel."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "9 Warning Signs on a Game-App Download Page"
     url: "/blog/spot-a-fake-game-app-website/"

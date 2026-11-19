@@ -27,7 +27,7 @@ faqs:
     answer: "No, according to the one description we found, which explicitly disclaims any SBI or YONO-by-SBI affiliation. This confusion comes up often for apps that use the word \"Yono\" or similar banking-adjacent terms — they are unrelated to the State Bank of India's official app."
   - question: "What does \"skill-based\" mean for a slot-style app?"
     answer: "It's a self-description some apps use to position themselves outside of chance-based real-money gambling categories. That classification comes from the app or its listing, not independent testing, so treat it as a claim rather than a confirmed fact."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

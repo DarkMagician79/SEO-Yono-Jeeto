@@ -25,7 +25,7 @@ faqs:
     answer: "It's often a sign the content was generated or copied without a real connection to the actual app — a template page that doesn't match the product it claims to describe. Treat any such listing as unverified rather than authoritative."
   - question: "Is apkmody.com a safe place to download IND Slots?"
     answer: "We don't treat it as a verified source. It's a third-party APK redistribution site that has turned up in this directory's research for four different, unrelated apps — a sign it's a generic redistribution point, not a developer-specific channel."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

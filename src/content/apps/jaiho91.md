@@ -27,7 +27,7 @@ faqs:
     answer: "We can't confirm it. It appears only on a third-party profile page describing a website that currently doesn't resolve. Treat it as unverified rather than an active offer."
   - question: "Is jaiho91-in.com safe to visit?"
     answer: "We couldn't load it at all when we checked directly on 2026-11-13, so we can't assess it one way or the other. Don't enter payment or account details on any site you can't independently confirm is genuine."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "9 Warning Signs on a Game-App Download Page"
     url: "/blog/spot-a-fake-game-app-website/"

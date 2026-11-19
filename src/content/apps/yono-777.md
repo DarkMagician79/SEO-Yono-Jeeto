@@ -29,7 +29,7 @@ faqs:
     answer: "No, and that's an important distinction. We found several different Android apps using this exact name from different, apparently unrelated developers, with different descriptions of whether real money is involved. Treat each one as a separate app and check its specific developer name before installing anything."
   - question: "Why does yono777.com redirect somewhere else?"
     answer: "We don't know for certain, but a dedicated-looking domain that redirects rather than hosting its own content is a pattern commonly seen on low-quality lead-generation sites. We did not independently verify the destination it redirects to, so we're not describing it as official either."
-relatedApps: ["101z","567-slots","777game","789-jackpot"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "9 Warning Signs on a Game-App Download Page"
     url: "/blog/spot-a-fake-game-app-website/"

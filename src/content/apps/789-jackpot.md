@@ -27,7 +27,7 @@ faqs:
     answer: "A modified APK has been altered by someone other than the original developer — you have no way to know what was changed, and modifications can include hidden malicious behavior. Treat any \"MOD\" or \"modded\" APK as a materially higher risk than an unmodified release from a verified source."
   - question: "What do the inconsistent names like '789 bet' and '789p' suggest?"
     answer: "That the spam pages repeating them were generated from a shared template rather than written specifically about this app — a sign none of that content reflects verified, app-specific research."
-relatedApps: ["101z","567-slots","777game"]
+relatedApps: ["101z","567-slots"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

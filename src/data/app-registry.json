@@ -184,52 +184,6 @@
     }
   },
   {
-    "id": "777game",
-    "slug": "777game",
-    "appName": "777 Game",
-    "rawAppName": "777 Game",
-    "category": "Slots",
-    "url": "/777game/",
-    "logo": {
-      "sourceFile": "777Game.webp",
-      "sourceNote": null,
-      "width": 600,
-      "height": 600,
-      "format": "webp",
-      "hash": "013ab19cee"
-    },
-    "logoAltArt": null,
-    "sharedArtworkWith": [],
-    "identity": {
-      "status": "unverified",
-      "rawStatus": "Research pending"
-    },
-    "keyword": {
-      "primaryBrandKeyword": "777 Game",
-      "appKeyword": "777 Game app",
-      "downloadKeyword": "777 Game download",
-      "apkKeyword": "777 Game APK",
-      "troubleshootingKeyword": "777 Game login / install",
-      "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "interface and game types (only if verified); Android availability and app-source checks",
-      "editorialPriority": "Standard editorial",
-      "researchNote": "Editorial hypothesis; no search volumes or keyword difficulty measured",
-      "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
-    },
-    "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
-      "verifiedAt": null,
-      "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
-    },
-    "content": {
-      "status": "draft",
-      "publishReason": "No independently verified, app-specific factual research is on file yet. Route and data record exist; editorial content is not indexable until evidence is added and status is promoted to \"published\"."
-    }
-  },
-  {
     "id": "789-jackpot",
     "slug": "789-jackpot",
     "appName": "789 Jackpot",
@@ -539,12 +493,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://gamerummyn.com/?code=Q6WC8KD1LZH&t=1795064623",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -1144,12 +1098,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://www.jaihowin9.com/?code=XZD8JZ6ALB1&t=1795064743",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -1374,12 +1328,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://www.maxrummy10.com/?code=XVFKHJCGA5Y&t=1795064852",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -1420,12 +1374,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://www.mbmbet14.com/?code=UPH4U61SK1P&t=1795064943",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -1656,52 +1610,6 @@
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
       "notes": "Owner-supplied download link."
-    },
-    "content": {
-      "status": "draft",
-      "publishReason": "No independently verified, app-specific factual research is on file yet. Route and data record exist; editorial content is not indexable until evidence is added and status is promoted to \"published\"."
-    }
-  },
-  {
-    "id": "rummy77",
-    "slug": "rummy77",
-    "appName": "Rummy77",
-    "rawAppName": "Rummy77",
-    "category": "Rummy",
-    "url": "/rummy77/",
-    "logo": {
-      "sourceFile": "Rummy77.webp",
-      "sourceNote": null,
-      "width": 190,
-      "height": 190,
-      "format": "webp",
-      "hash": "9dedf1631f"
-    },
-    "logoAltArt": null,
-    "sharedArtworkWith": [],
-    "identity": {
-      "status": "unverified",
-      "rawStatus": "Research pending"
-    },
-    "keyword": {
-      "primaryBrandKeyword": "Rummy77",
-      "appKeyword": "Rummy77 app",
-      "downloadKeyword": "Rummy77 download",
-      "apkKeyword": "Rummy77 APK",
-      "troubleshootingKeyword": "Rummy77 login / install",
-      "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "rules and supported game modes; developer/version verification; real app screenshots",
-      "editorialPriority": "Standard editorial",
-      "researchNote": "Editorial hypothesis; no search volumes or keyword difficulty measured",
-      "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
-    },
-    "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
-      "verifiedAt": null,
-      "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
     },
     "content": {
       "status": "draft",
@@ -2202,12 +2110,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://mahagames-a.com/?code=J249LQ77X4K&t=1795059035",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
