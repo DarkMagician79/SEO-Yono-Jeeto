@@ -27,7 +27,7 @@ faqs:
     answer: "We can't say. Both bingo101official.net and playbingo101.com appear only on low-authority, user-editable or profile pages, not on the app itself or a verified store listing."
   - question: "Is it safe to dismiss a Play Protect warning to install an app?"
     answer: "No. A legitimate app shouldn't require you to bypass Android's built-in security check. Treat any APK source that asks you to do this as a red flag and avoid it."
-relatedApps: ["ind-bingo"]
+relatedApps: []
 relatedArticles:
   - title: "9 Warning Signs on a Game-App Download Page"
     url: "/blog/spot-a-fake-game-app-website/"

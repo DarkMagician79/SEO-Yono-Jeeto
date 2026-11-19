@@ -25,7 +25,7 @@ faqs:
     answer: "Treat them as unverified. A legitimate rating and review count comes from an actual, checkable store listing you can visit yourself — a number repeated on a mirror page proves nothing about its accuracy."
   - question: "Why is '777' used so inconsistently across different apps?"
     answer: "It's a common, generic naming choice in this category, used independently by many unrelated developers — sharing the number in a name is not evidence of any connection between apps."
-relatedApps: ["101z","567-slots","789-jackpot","bet-213"]
+relatedApps: ["101z","567-slots","789-jackpot"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

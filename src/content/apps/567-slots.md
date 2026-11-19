@@ -25,7 +25,7 @@ faqs:
     answer: "It's materially riskier than an official store listing or a developer's own site, because you have no reliable way to confirm the file matches what the actual developer released. See our guide on verifying an APK download source before sideloading anything."
   - question: "Are liteapks.com or apkmody.com the developer's own site?"
     answer: "No. Both are third-party APK hosting services that redistribute files for many unrelated apps — neither is 567 Slots' actual developer or an official store."
-relatedApps: ["101z","777game","789-jackpot","bet-213"]
+relatedApps: ["101z","777game","789-jackpot"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

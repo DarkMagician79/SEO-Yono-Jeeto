@@ -12,7 +12,7 @@ faqs:
     answer: "Because no independently verifiable official website or app-store listing was found for 123 Rummy. The search results were dominated by templated guide pages reused across unrelated domains rather than a confirmed developer, so none of them are linked here as a safe download source."
   - question: "Is 123 Rummy related to the other rummy apps on this site?"
     answer: "Not that we've confirmed. Each app in this directory, including 123 Rummy, is tracked as a separate, distinct listing based on its own logo and name. We don't assume two differently-named apps share a developer just because they use similar branding or naming conventions."
-relatedApps: ["abc-rummy", "hi-rummy", "ind-rummy", "max-rummy"]
+relatedApps: ["abc-rummy","hi-rummy","ind-rummy","max-rummy"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

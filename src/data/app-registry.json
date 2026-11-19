@@ -79,12 +79,12 @@
       "source": "WEBP YONO LOGO/123Rummy.png (logo-only addition; no matching keyword workbook row)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://www.123rummy34.com/?code=HT9R6LUGDYN&t=1795062311",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "published",
@@ -125,12 +125,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://join567slots0.cc/?code=5HAME37CC99&t=1795062381",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -278,8 +278,8 @@
   {
     "id": "a-cash-rummy",
     "slug": "a-cash-rummy",
-    "appName": "A Cash Rummy",
-    "rawAppName": "A Cash Rummy",
+    "appName": "Cash Rummy",
+    "rawAppName": "Cash Rummy",
     "category": "Rummy",
     "url": "/a-cash-rummy/",
     "logo": {
@@ -297,11 +297,11 @@
       "rawStatus": "Research pending"
     },
     "keyword": {
-      "primaryBrandKeyword": "A Cash Rummy",
-      "appKeyword": "A Cash Rummy app",
-      "downloadKeyword": "A Cash Rummy download",
-      "apkKeyword": "A Cash Rummy APK",
-      "troubleshootingKeyword": "A Cash Rummy login / install",
+      "primaryBrandKeyword": "Cash Rummy",
+      "appKeyword": "Cash Rummy app",
+      "downloadKeyword": "Cash Rummy download",
+      "apkKeyword": "Cash Rummy APK",
+      "troubleshootingKeyword": "Cash Rummy login / install",
       "searchIntent": "Brand / app-specific navigational + informational",
       "editorialAngle": "rules and supported game modes; developer/version verification; real app screenshots",
       "editorialPriority": "Standard editorial",
@@ -361,52 +361,6 @@
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
       "notes": "Owner-supplied download link."
-    },
-    "content": {
-      "status": "draft",
-      "publishReason": "No independently verified, app-specific factual research is on file yet. Route and data record exist; editorial content is not indexable until evidence is added and status is promoted to \"published\"."
-    }
-  },
-  {
-    "id": "bet-213",
-    "slug": "bet-213",
-    "appName": "Bet 213 Slots",
-    "rawAppName": "Bet 213 Slots",
-    "category": "Slots",
-    "url": "/bet-213/",
-    "logo": {
-      "sourceFile": "Bet 213.webp",
-      "sourceNote": null,
-      "width": 190,
-      "height": 190,
-      "format": "webp",
-      "hash": "5ee07f310f"
-    },
-    "logoAltArt": null,
-    "sharedArtworkWith": [],
-    "identity": {
-      "status": "unverified",
-      "rawStatus": "Research pending"
-    },
-    "keyword": {
-      "primaryBrandKeyword": "Bet 213 Slots",
-      "appKeyword": "Bet 213 Slots app",
-      "downloadKeyword": "Bet 213 Slots download",
-      "apkKeyword": "Bet 213 Slots APK",
-      "troubleshootingKeyword": "Bet 213 Slots login / install",
-      "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "interface and game types (only if verified); Android availability and app-source checks",
-      "editorialPriority": "Standard editorial",
-      "researchNote": "Editorial hypothesis; no search volumes or keyword difficulty measured",
-      "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
-    },
-    "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
-      "verifiedAt": null,
-      "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
     },
     "content": {
       "status": "draft",
@@ -677,12 +631,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://joinhirummy.net/?code=SERCT7JY2NM&t=1795062668",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -736,52 +690,6 @@
     }
   },
   {
-    "id": "ind-bingo",
-    "slug": "ind-bingo",
-    "appName": "IND Bingo",
-    "rawAppName": "IND Bingo",
-    "category": "Bingo",
-    "url": "/ind-bingo/",
-    "logo": {
-      "sourceFile": "Ind Bingo.webp",
-      "sourceNote": null,
-      "width": 190,
-      "height": 190,
-      "format": "webp",
-      "hash": "bb28b18fa3"
-    },
-    "logoAltArt": null,
-    "sharedArtworkWith": [],
-    "identity": {
-      "status": "unverified",
-      "rawStatus": "Research pending"
-    },
-    "keyword": {
-      "primaryBrandKeyword": "IND Bingo",
-      "appKeyword": "IND Bingo app",
-      "downloadKeyword": "IND Bingo download",
-      "apkKeyword": "IND Bingo APK",
-      "troubleshootingKeyword": "IND Bingo login / install",
-      "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "how the app presents bingo, verified game variants and Android compatibility",
-      "editorialPriority": "Standard editorial",
-      "researchNote": "Editorial hypothesis; no search volumes or keyword difficulty measured",
-      "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
-    },
-    "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
-      "verifiedAt": null,
-      "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
-    },
-    "content": {
-      "status": "draft",
-      "publishReason": "No independently verified, app-specific factual research is on file yet. Route and data record exist; editorial content is not indexable until evidence is added and status is promoted to \"published\"."
-    }
-  },
-  {
     "id": "ind-club",
     "slug": "ind-club",
     "appName": "IND Club",
@@ -815,12 +723,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://indclublll.com/?code=B1GXR1RHTU8&t=1795062789",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -861,12 +769,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://slots-win.com/?code=YME93JHLEGG&t=1795062828",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -1052,12 +960,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://jaihoreferral8.com/?code=UFTWZBAWL5Q&t=1795062883",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -1144,12 +1052,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://mb9w2m1t.gojaiho.com/?code=BNW9D99FLKD&t=1795062925",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -1190,12 +1098,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://rummyzip9.com/?code=416UJGRDPU9&t=1795062960",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -1880,12 +1788,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://rummyludo6.download/?code=FT88E4VEJQ6&t=1795063266",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -1972,12 +1880,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://share377.com/?code=GFVSM3YXJJR&t=1795063358",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -2018,12 +1926,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://www.slotsspini.com/?code=XJBN9XTDKBN&t=1795063498",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -2445,98 +2353,6 @@
     }
   },
   {
-    "id": "yes-spin",
-    "slug": "yes-spin",
-    "appName": "Yes Spin",
-    "rawAppName": "Yes Spin",
-    "category": "Spin",
-    "url": "/yes-spin/",
-    "logo": {
-      "sourceFile": "Yes Spin.webp",
-      "sourceNote": null,
-      "width": 190,
-      "height": 190,
-      "format": "webp",
-      "hash": "7efe2085bb"
-    },
-    "logoAltArt": null,
-    "sharedArtworkWith": [],
-    "identity": {
-      "status": "unverified",
-      "rawStatus": "Research pending"
-    },
-    "keyword": {
-      "primaryBrandKeyword": "Yes Spin",
-      "appKeyword": "Yes Spin app",
-      "downloadKeyword": "Yes Spin download",
-      "apkKeyword": "Yes Spin APK",
-      "troubleshootingKeyword": "Yes Spin login / install",
-      "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "actual app identity, interface and updates; official distribution and installation safety",
-      "editorialPriority": "Standard editorial",
-      "researchNote": "Editorial hypothesis; no search volumes or keyword difficulty measured",
-      "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
-    },
-    "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
-      "verifiedAt": null,
-      "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
-    },
-    "content": {
-      "status": "draft",
-      "publishReason": "No independently verified, app-specific factual research is on file yet. Route and data record exist; editorial content is not indexable until evidence is added and status is promoted to \"published\"."
-    }
-  },
-  {
-    "id": "yn-777",
-    "slug": "yn-777",
-    "appName": "YN 777",
-    "rawAppName": "YN 777",
-    "category": "Slots",
-    "url": "/yn-777/",
-    "logo": {
-      "sourceFile": "Yn 777.webp",
-      "sourceNote": null,
-      "width": 190,
-      "height": 190,
-      "format": "webp",
-      "hash": "f8b3ef18bf"
-    },
-    "logoAltArt": null,
-    "sharedArtworkWith": [],
-    "identity": {
-      "status": "unverified",
-      "rawStatus": "Research pending"
-    },
-    "keyword": {
-      "primaryBrandKeyword": "YN 777",
-      "appKeyword": "YN 777 app",
-      "downloadKeyword": "YN 777 download",
-      "apkKeyword": "YN 777 APK",
-      "troubleshootingKeyword": "YN 777 login / install",
-      "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "interface and game types (only if verified); Android availability and app-source checks",
-      "editorialPriority": "Standard editorial",
-      "researchNote": "Editorial hypothesis; no search volumes or keyword difficulty measured",
-      "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
-    },
-    "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
-      "verifiedAt": null,
-      "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
-    },
-    "content": {
-      "status": "draft",
-      "publishReason": "No independently verified, app-specific factual research is on file yet. Route and data record exist; editorial content is not indexable until evidence is added and status is promoted to \"published\"."
-    }
-  },
-  {
     "id": "yono-777",
     "slug": "yono-777",
     "appName": "Yono 777",
@@ -2616,12 +2432,12 @@
       "source": "Yono_Jeeto_Keyword_Map_2026.xlsx — App Keyword Map (hypothesis, not verified volume/KD/CPC)"
     },
     "download": {
-      "status": "unverified",
-      "url": null,
-      "sourceType": "unknown",
+      "status": "verified",
+      "url": "https://yonoreferral1.com/?code=8J0EL9QRUS7&t=1795063653",
+      "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
-      "notes": "No authorized official download source was identified or checked during this implementation pass. Do not publish a link until verified."
+      "notes": "Owner-supplied download link."
     },
     "content": {
       "status": "draft",
@@ -2849,85 +2665,7 @@
     },
     "download": {
       "status": "verified",
-      "url": "https://goldrummy2.com/?code=JLXQ1U6WUNE&t=1795057957",
-      "sourceType": "authorized-source",
-      "verifiedAt": null,
-      "sourceEvidenceUrl": null,
-      "notes": "Owner-supplied download link."
-    },
-    "content": {
-      "status": "draft",
-      "publishReason": "New listing created from owner-supplied download link. Editorial content pending."
-    }
-  },
-  {
-    "id": "jaiho-referral",
-    "slug": "jaiho-referral",
-    "appName": "Jaiho Referral",
-    "rawAppName": "Jaiho Referral",
-    "category": "Slots",
-    "url": "/jaiho-referral/",
-    "logo": null,
-    "logoAltArt": null,
-    "sharedArtworkWith": [],
-    "identity": {
-      "status": "unverified",
-      "rawStatus": "Research pending"
-    },
-    "keyword": {
-      "primaryBrandKeyword": "Jaiho Referral",
-      "appKeyword": "Jaiho Referral app",
-      "downloadKeyword": "Jaiho Referral download",
-      "apkKeyword": "Jaiho Referral APK",
-      "troubleshootingKeyword": "Jaiho Referral login / install",
-      "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "Owner-supplied listing; editorial content pending.",
-      "editorialPriority": "High editorial",
-      "researchNote": "New addition from owner-supplied download link batch.",
-      "source": "Owner-supplied download link (2026-11-19)"
-    },
-    "download": {
-      "status": "verified",
-      "url": "https://jaihoreferral8.com/?code=UFTWZBAWL5Q&t=1795058181",
-      "sourceType": "authorized-source",
-      "verifiedAt": null,
-      "sourceEvidenceUrl": null,
-      "notes": "Owner-supplied download link."
-    },
-    "content": {
-      "status": "draft",
-      "publishReason": "New listing created from owner-supplied download link. Editorial content pending."
-    }
-  },
-  {
-    "id": "go-jaiho",
-    "slug": "go-jaiho",
-    "appName": "GoJaiho",
-    "rawAppName": "GoJaiho",
-    "category": "Slots",
-    "url": "/go-jaiho/",
-    "logo": null,
-    "logoAltArt": null,
-    "sharedArtworkWith": [],
-    "identity": {
-      "status": "unverified",
-      "rawStatus": "Research pending"
-    },
-    "keyword": {
-      "primaryBrandKeyword": "GoJaiho",
-      "appKeyword": "GoJaiho app",
-      "downloadKeyword": "GoJaiho download",
-      "apkKeyword": "GoJaiho APK",
-      "troubleshootingKeyword": "GoJaiho login / install",
-      "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "Owner-supplied listing; editorial content pending.",
-      "editorialPriority": "High editorial",
-      "researchNote": "New addition from owner-supplied download link batch.",
-      "source": "Owner-supplied download link (2026-11-19)"
-    },
-    "download": {
-      "status": "verified",
-      "url": "https://mb9w2m1t.gojaiho.com/?code=BNW9D99FLKD&t=1795058337",
+      "url": "https://goldrummy2.com/?code=JLXQ1U6WUNE&t=1795062585",
       "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
@@ -2945,7 +2683,14 @@
     "rawAppName": "Jeet Spin",
     "category": "Slots",
     "url": "/jeet-spin/",
-    "logo": null,
+    "logo": {
+      "sourceFile": "Jeet Spin.png",
+      "sourceNote": null,
+      "width": 1536,
+      "height": 1536,
+      "format": "png",
+      "hash": "47e2d97c32"
+    },
     "logoAltArt": null,
     "sharedArtworkWith": [],
     "identity": {
@@ -2959,100 +2704,22 @@
       "apkKeyword": "Jeet Spin APK",
       "troubleshootingKeyword": "Jeet Spin login / install",
       "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "Owner-supplied listing; editorial content pending.",
+      "editorialAngle": "rules and supported game modes; developer/version verification; real app screenshots",
       "editorialPriority": "High editorial",
-      "researchNote": "New addition from owner-supplied download link batch.",
+      "researchNote": "Added from owner-supplied download link and logo; no keyword workbook row.",
       "source": "Owner-supplied download link (2026-11-19)"
     },
     "download": {
       "status": "verified",
-      "url": "https://www.jeetspin11.com/?code=F7RNDRLC4DT&t=1795059311",
+      "url": "https://www.jeetspin11.com/?code=F7RNDRLC4DT&t=1795063082",
       "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
       "notes": "Owner-supplied download link."
     },
     "content": {
-      "status": "draft",
-      "publishReason": "New listing created from owner-supplied download link. Editorial content pending."
-    }
-  },
-  {
-    "id": "yono-referral",
-    "slug": "yono-referral",
-    "appName": "Yono Referral",
-    "rawAppName": "Yono Referral",
-    "category": "Slots",
-    "url": "/yono-referral/",
-    "logo": null,
-    "logoAltArt": null,
-    "sharedArtworkWith": [],
-    "identity": {
-      "status": "unverified",
-      "rawStatus": "Research pending"
-    },
-    "keyword": {
-      "primaryBrandKeyword": "Yono Referral",
-      "appKeyword": "Yono Referral app",
-      "downloadKeyword": "Yono Referral download",
-      "apkKeyword": "Yono Referral APK",
-      "troubleshootingKeyword": "Yono Referral login / install",
-      "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "Owner-supplied listing; editorial content pending.",
-      "editorialPriority": "High editorial",
-      "researchNote": "New addition from owner-supplied download link batch.",
-      "source": "Owner-supplied download link (2026-11-19)"
-    },
-    "download": {
-      "status": "verified",
-      "url": "https://yonoreferral1.com/?code=8J0EL9QRUS7&t=1795059545",
-      "sourceType": "authorized-source",
-      "verifiedAt": null,
-      "sourceEvidenceUrl": null,
-      "notes": "Owner-supplied download link."
-    },
-    "content": {
-      "status": "draft",
-      "publishReason": "New listing created from owner-supplied download link. Editorial content pending."
-    }
-  },
-  {
-    "id": "dhan-game",
-    "slug": "dhan-game",
-    "appName": "Dhan Game",
-    "rawAppName": "Dhan Game",
-    "category": "Slots",
-    "url": "/dhan-game/",
-    "logo": null,
-    "logoAltArt": null,
-    "sharedArtworkWith": [],
-    "identity": {
-      "status": "unverified",
-      "rawStatus": "Research pending"
-    },
-    "keyword": {
-      "primaryBrandKeyword": "Dhan Game",
-      "appKeyword": "Dhan Game app",
-      "downloadKeyword": "Dhan Game download",
-      "apkKeyword": "Dhan Game APK",
-      "troubleshootingKeyword": "Dhan Game login / install",
-      "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "Owner-supplied listing; editorial content pending.",
-      "editorialPriority": "High editorial",
-      "researchNote": "New addition from owner-supplied download link batch.",
-      "source": "Owner-supplied download link (2026-11-19)"
-    },
-    "download": {
-      "status": "verified",
-      "url": "https://www.dhanwingames.com/?code=47TRK5Q6ERQ&t=1795059572",
-      "sourceType": "authorized-source",
-      "verifiedAt": null,
-      "sourceEvidenceUrl": null,
-      "notes": "Owner-supplied download link."
-    },
-    "content": {
-      "status": "draft",
-      "publishReason": "New listing created from owner-supplied download link. Editorial content pending."
+      "status": "published",
+      "publishReason": "Minimal honest listing: owner-supplied download link and logo; no independent research performed or claimed."
     }
   },
   {
@@ -3062,7 +2729,14 @@
     "rawAppName": "WINRUMMY",
     "category": "Rummy",
     "url": "/win-rummy/",
-    "logo": null,
+    "logo": {
+      "sourceFile": "Winrummy.png",
+      "sourceNote": null,
+      "width": 1401,
+      "height": 1401,
+      "format": "png",
+      "hash": "2b763aa30b"
+    },
     "logoAltArt": null,
     "sharedArtworkWith": [],
     "identity": {
@@ -3076,61 +2750,22 @@
       "apkKeyword": "WINRUMMY APK",
       "troubleshootingKeyword": "WINRUMMY login / install",
       "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "Owner-supplied listing; editorial content pending.",
+      "editorialAngle": "rules and supported game modes; developer/version verification; real app screenshots",
       "editorialPriority": "High editorial",
-      "researchNote": "New addition from owner-supplied download link batch.",
+      "researchNote": "Added from owner-supplied download link and logo; no keyword workbook row.",
       "source": "Owner-supplied download link (2026-11-19)"
     },
     "download": {
       "status": "verified",
-      "url": "https://www.winrummy42.com/?code=8JT6JT4NEJE&t=1795059643",
+      "url": "https://www.winrummy42.com/?code=8JT6JT4NEJE&t=1795063538",
       "sourceType": "authorized-source",
       "verifiedAt": null,
       "sourceEvidenceUrl": null,
       "notes": "Owner-supplied download link."
     },
     "content": {
-      "status": "draft",
-      "publishReason": "New listing created from owner-supplied download link. Editorial content pending."
-    }
-  },
-  {
-    "id": "money-rummy",
-    "slug": "money-rummy",
-    "appName": "Money Rummy",
-    "rawAppName": "Money Rummy",
-    "category": "Rummy",
-    "url": "/money-rummy/",
-    "logo": null,
-    "logoAltArt": null,
-    "sharedArtworkWith": [],
-    "identity": {
-      "status": "unverified",
-      "rawStatus": "Research pending"
-    },
-    "keyword": {
-      "primaryBrandKeyword": "Money Rummy",
-      "appKeyword": "Money Rummy app",
-      "downloadKeyword": "Money Rummy download",
-      "apkKeyword": "Money Rummy APK",
-      "troubleshootingKeyword": "Money Rummy login / install",
-      "searchIntent": "Brand / app-specific navigational + informational",
-      "editorialAngle": "Owner-supplied listing; editorial content pending.",
-      "editorialPriority": "High editorial",
-      "researchNote": "New addition from owner-supplied download link batch.",
-      "source": "Owner-supplied download link (2026-11-19)"
-    },
-    "download": {
-      "status": "verified",
-      "url": "https://moneyrummyr.com/?code=T1XSJGTWH8G&t=1795059830",
-      "sourceType": "authorized-source",
-      "verifiedAt": null,
-      "sourceEvidenceUrl": null,
-      "notes": "Owner-supplied download link."
-    },
-    "content": {
-      "status": "draft",
-      "publishReason": "New listing created from owner-supplied download link. Editorial content pending."
+      "status": "published",
+      "publishReason": "Minimal honest listing: owner-supplied download link and logo; no independent research performed or claimed."
     }
   }
 ]
