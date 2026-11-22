@@ -18,6 +18,7 @@
     "validate:content": "node scripts/validate-content.mjs",
     "audit:routes": "node scripts/audit-routes.mjs",
     "seo:audit": "node scripts/audit-metadata.mjs",
+    "seo:gsc": "node scripts/search-console-report.mjs",
     "llms:generate": "node scripts/generate-llms-txt.mjs",
     "reports:generate": "node scripts/generate-reports.mjs",
     "downloads:template": "node scripts/generate-download-template.mjs",

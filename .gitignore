@@ -22,3 +22,8 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# Google credentials - never commit
+client_secret_*.json
+google-token*.json
+*.apps.googleusercontent.com.json

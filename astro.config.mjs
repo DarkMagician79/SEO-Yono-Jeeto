@@ -45,6 +45,15 @@ export default defineConfig({
   site: 'https://yonojeetogame.com/',
   trailingSlash: 'always',
   output: 'static',
+  // Listings deleted on request; they had search impressions, so send visitors to the directory.
+  redirects: {
+    '/bet-213/': '/',
+    '/ind-bingo/': '/',
+    '/yes-spin/': '/',
+    '/yn-777/': '/',
+    '/rummy77/': '/',
+    '/777game/': '/',
+  },
   integrations: [
     sitemap({
       filter: (page) => {
