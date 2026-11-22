@@ -7,8 +7,8 @@ status: published
 leadAnswer: "Top Rummy is an Android rummy app listed in the YONO JEETO directory. Here's what this page covers: how 13-card Indian Rummy works, practical installation guidance, current download status, and answers to common questions. A short source-verification note appears in Safety & security near the end."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
-safetyNotes: "A search for Top Rummy's official website, including the exact tagline shown on its logo (\"You only need one games app\"), found no matching official page — only generic, templated listing pages repeated across unrelated hosting domains that contradicted each other on ratings and install counts. The most consistent advice across these pages, though still unverified, was to search for \"Top Rummy\" directly in the Play Store and check the developer name shown there. No download link is published here until a source is independently confirmed."
-installationNotes: "Install steps aren't listed here until a verified download source is confirmed for this listing. If you already have a Top Rummy app you trust: check its exact developer name on the Play Store, review requested permissions before installing, avoid sideloaded APKs from unfamiliar mirror sites, and confirm any real-money claims independently before entering payment details."
+safetyNotes: "A search for Top Rummy's official website, including the exact tagline shown on its logo (\"You only need one games app\"), found no matching official page — only generic, templated listing pages repeated across unrelated hosting domains that contradicted each other on ratings and install counts. The most consistent advice across these pages, though still unverified, was to search for \"Top Rummy\" directly in the Play Store and check the developer name shown there. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
+installationNotes: "The Download button opens a link supplied to this directory that hasn't been independently verified, and no step-by-step install guide is published for this listing. If you already have a Top Rummy app you trust: check its exact developer name on the Play Store, review requested permissions before installing, avoid sideloaded APKs from unfamiliar mirror sites, and confirm any real-money claims independently before entering payment details."
 additionalFacts:
   - label: "Game type"
     value: "13-card Indian Rummy (logo tagline suggests a multi-game bundle, unconfirmed)"
@@ -19,8 +19,8 @@ additionalFacts:
 faqs:
   - question: "What other card/board games are commonly bundled with rummy apps?"
     answer: "Many directories pair 13-card Rummy with related games like Teen Patti, Ludo, or various slot/arcade titles under one app umbrella — which fits the \"you only need one games app\" framing on this logo. We have not independently verified which specific games this app includes."
-  - question: "Why doesn't this page link to a download?"
-    answer: "Because no official page could be found even when searching for the exact tagline on this app's own logo — only generic, templated listing pages that disagreed with each other on basic details like install counts."
+  - question: "Where does the Download button go?"
+    answer: "It opens an external link supplied to YONO JEETO for Top Rummy, in a new tab. We haven't verified who runs that site; see Safety & security for what our research found. Check the developer name and permissions on your device's install screen before installing."
   - question: "What does the tagline on the Top Rummy logo mean?"
     answer: "The logo reads \"You only need one games app,\" suggesting the app bundles multiple game types. We have not independently verified which games it actually includes, so we are not listing specific features until that can be confirmed."
   - question: "Should I trust ratings or install counts that contradict each other across pages?"
@@ -34,7 +34,7 @@ relatedArticles:
 researchRefs:
   - label: "Search for Top Rummy official website, including its logo's exact tagline — no matching official page found"
     checkedAt: "2026-11-13"
-reviewerNote: "Live research performed 2026-11-13: a targeted search for Top Rummy's official website, including the exact tagline shown on its own logo artwork. No matching official page was found; results were mutually inconsistent templated listings. Editorial structure and tone revised 2026-11-14 per owner feedback: rebuilt as a natural application guide (About, game format, installation, FAQs) with source-verification notes condensed into a concise Safety & security section rather than framing the whole page as an investigation. Underlying facts unchanged. Promoted to published 2026-11-14: independently reviewed against this directory's publication gate (substantial original content, no implied verified publisher or download, condensed evidence-based safety section, genuine FAQs) and found to qualify as an honest, non-misleading informational guide despite the app's identity remaining unverified. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
+reviewerNote: "Live research performed 2026-11-13: a targeted search for Top Rummy's official website, including the exact tagline shown on its own logo artwork. No matching official page was found; results were mutually inconsistent templated listings. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
 seoTitle: "Top Rummy – Gameplay, Rules & Download Info | YONO JEETO"
 seoDescription: "Explore Top Rummy: 13-card Rummy basics, what its logo's multi-game tagline suggests, and current download status. Read FAQs and safety notes before you decide."

@@ -6,9 +6,9 @@ category: "Rummy"
 status: published
 leadAnswer: "Looking for information on Rummy 91? This YONO JEETO directory page explains how 13-card Indian Rummy is typically played, walks through installation and current download status, and answers frequent questions — with source-verification specifics kept in the Safety & security section."
 features: []
-platformNotes: "Android version, storage size, and permission requirements haven't been independently confirmed for this listing. Always check the specifics shown on the actual Play Store page before installing."
-safetyNotes: "The name \"Rummy 91\" is used by at least four different Android apps from unrelated developers, with inconsistent claims about whether real money is involved. A site claiming to be Rummy 91's official website (rummy-91in.com) failed to resolve when checked directly on 2026-11-13. Because of this, no download link is published here yet — if you already have a Rummy 91 app installed, verify its exact developer name on its own Play Store listing before trusting anything else about it."
-installationNotes: "Install steps aren't listed here until a verified download source is confirmed for this listing. If you already have a Rummy 91 app you trust: check its exact developer name on the Play Store, review requested permissions before installing, avoid sideloaded APKs from unfamiliar mirror sites, and confirm any real-money claims independently before entering payment details."
+platformNotes: "Android version, storage size, and permission requirements haven't been independently confirmed for this listing. Always check the specifics shown on your device's install screen or the store listing before installing."
+safetyNotes: "The name \"Rummy 91\" is used by at least four different Android apps from unrelated developers, with inconsistent claims about whether real money is involved. A site claiming to be Rummy 91's official website (rummy-91in.com) failed to resolve when checked directly on 2026-11-13. The Download button uses a link supplied to this directory that hasn't been independently verified. If you already have a Rummy 91 app installed, verify its exact developer name on its own Play Store listing before trusting anything else about it."
+installationNotes: "The Download button opens a link supplied to this directory that hasn't been independently verified, and no step-by-step install guide is published for this listing. If you already have a Rummy 91 app you trust: check its exact developer name on the Play Store, review requested permissions before installing, avoid sideloaded APKs from unfamiliar mirror sites, and confirm any real-money claims independently before entering payment details."
 additionalFacts:
   - label: "Game type"
     value: "13-card Indian Rummy (points/pool-style variants common to this naming pattern)"
@@ -21,8 +21,8 @@ additionalFacts:
 faqs:
   - question: "What is 13-card Indian Rummy?"
     answer: "It's the rummy format most apps using names like \"Rummy 91\" are built around: each player gets 13 cards and must arrange them into valid sequences and sets — using printed cards and wild-card jokers — before declaring. Exact scoring and table types (points, pool, deals) vary by app, so check the specific app's own rules screen."
-  - question: "Why doesn't this page link to a download?"
-    answer: "\"Rummy 91\" is shared by at least four unrelated Android apps, and the one claimed official website we checked does not resolve. We have no reliable way to point you to a specific, verified source."
+  - question: "Where does the Download button go?"
+    answer: "It opens an external link supplied to YONO JEETO for Rummy 91, in a new tab. We haven't verified who runs that site; see Safety & security for what our research found. Check the developer name and permissions on your device's install screen before installing."
   - question: "Is Rummy 91 the same as Yono Rummy?"
     answer: "No — even where the same developer publishes both, the Play Store listings describe them differently (Rummy 91 as entertainment-only in one case, a related Yono Rummy listing referencing cash rewards and a Mature 17+ rating). Don't assume apps from the same publisher behave the same way."
   - question: "Is rummy-91in.com the official Rummy 91 site?"
@@ -40,7 +40,7 @@ researchRefs:
     checkedAt: "2026-11-13"
   - label: "rummy-91in.com — claimed as official website by a third-party profile page; domain did not resolve on direct check"
     checkedAt: "2026-11-13"
-reviewerNote: "Live research performed 2026-11-13: a Google Play search for \"Rummy 91\" and a direct verification attempt on the one candidate \"official\" domain found in search results (rummy-91in.com), which failed DNS resolution. No verifiable publisher or source was established. Editorial structure and tone revised 2026-11-14 per owner feedback: rebuilt as a natural application guide (About, game format, installation, FAQs) with source-verification notes condensed into a concise Safety & security section rather than framing the whole page as an investigation. Underlying facts unchanged; the review timestamp above reflects when research was performed, not confirmation of this app's identity. Promoted to published 2026-11-14: independently reviewed against this directory's publication gate (substantial original content, no implied verified publisher or download, condensed evidence-based safety section, genuine FAQs) and found to qualify as an honest, non-misleading informational guide despite the app's identity remaining unverified. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
+reviewerNote: "Live research performed 2026-11-13: a Google Play search for \"Rummy 91\" and a direct verification attempt on the one candidate \"official\" domain found in search results (rummy-91in.com), which failed DNS resolution. No verifiable publisher or source was established. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
 seoTitle: "Rummy 91 – Gameplay, Rules & Download Info | YONO JEETO"
 seoDescription: "Explore Rummy 91: rummy gameplay basics, Android installation guidance, app information, and current download status. Related apps and FAQs are below."

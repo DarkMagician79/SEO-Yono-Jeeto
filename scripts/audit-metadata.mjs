@@ -124,6 +124,7 @@ const rows = [];
 
 for (const file of files) {
   const html = readFileSync(file, 'utf-8');
+  if (html.includes('http-equiv="refresh"') && !/<h1[\s>]/.test(html)) continue; // Astro redirect stub, not a content page
   const urlPath = urlPathFor(file);
   const { type, keyword } = pageTypeAndKeyword(urlPath);
 

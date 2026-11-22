@@ -6,9 +6,9 @@ category: "Rummy"
 status: published
 leadAnswer: "IND Rummy is one of the Android rummy apps tracked in the YONO JEETO directory. This guide walks through 13-card Indian Rummy, installation guidance, current download status, and FAQs — Safety & security below has the source-verification detail."
 features: []
-platformNotes: "This listing's Android version, storage, and permission requirements haven't been independently verified. Treat the figures shown on whichever Play Store page you install from as the only reliable source."
-safetyNotes: "No verifiable developer or official download page was found for IND Rummy — only low-quality mirror-style pages on unrelated domains, disagreeing on whether the app is even on Google Play. These pages also repeat unverified marketing claims (a \"certified\" random-number generator, welcome bonuses, fast UPI withdrawals) with no auditor or evidence attached, so none of that is treated as fact. No download link is published here until a verifiable source is found."
-installationNotes: "Install steps aren't listed here until a verified download source is confirmed for this listing. If you find a specific IND Rummy app you trust: check its developer name on the Play Store, review requested permissions before installing, and treat any \"certified fair\" claim as marketing copy unless it names a real, checkable auditor."
+platformNotes: "This listing's Android version, storage, and permission requirements haven't been independently verified. Treat the figures shown on whichever install screen or store listing you install from as the only reliable source."
+safetyNotes: "No verifiable developer or official download page was found for IND Rummy — only low-quality mirror-style pages on unrelated domains, disagreeing on whether the app is even on Google Play. These pages also repeat unverified marketing claims (a \"certified\" random-number generator, welcome bonuses, fast UPI withdrawals) with no auditor or evidence attached, so none of that is treated as fact. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
+installationNotes: "The Download button opens a link supplied to this directory that hasn't been independently verified, and no step-by-step install guide is published for this listing. If you find a specific IND Rummy app you trust: check its developer name on the Play Store, review requested permissions before installing, and treat any \"certified fair\" claim as marketing copy unless it names a real, checkable auditor."
 additionalFacts:
   - label: "Game type"
     value: "13-card Indian Rummy"
@@ -19,8 +19,8 @@ additionalFacts:
 faqs:
   - question: "How is a rummy hand declared in 13-card Rummy?"
     answer: "You declare once your 13 cards form at least one pure sequence (no joker) plus additional sequences or sets from the remainder. Declaring without meeting that bar, or being beaten to it by an opponent, leaves your unmatched cards counted against you as deadwood points."
-  - question: "Why doesn't this page link to a download?"
-    answer: "Because no checkable developer or verifiable official source was found — only low-quality mirror pages that disagree with each other about basic facts like whether the app is on Google Play. We're not guessing at a download source."
+  - question: "Where does the Download button go?"
+    answer: "It opens an external link supplied to YONO JEETO for IND Rummy, in a new tab. We haven't verified who runs that site; see Safety & security for what our research found. Check the developer name and permissions on your device's install screen before installing."
   - question: "Is the \"certified fair RNG\" claim for IND Rummy true?"
     answer: "We can't confirm it. That claim appears only in unverified promotional copy on third-party pages, with no certificate, auditor name, or verifiable source attached. Treat it as a marketing claim, not an established fact, unless you can verify it independently."
   - question: "Should I trust a 'fast UPI withdrawals' claim on an unverified page?"
@@ -34,7 +34,7 @@ relatedArticles:
 researchRefs:
   - label: "Search for IND Rummy official website/download — no checkable developer found; conflicting distribution claims and unverified RNG/bonus claims"
     checkedAt: "2026-11-13"
-reviewerNote: "Live research performed 2026-11-13: a targeted search for IND Rummy's official website and download source. No checkable developer emerged; sources repeated unverifiable fairness and bonus claims while disagreeing on distribution. Editorial structure and tone revised 2026-11-14 per owner feedback: rebuilt as a natural application guide (About, game format, installation, FAQs) with source-verification notes condensed into a concise Safety & security section rather than framing the whole page as an investigation. Underlying facts unchanged; the review timestamp above reflects when research was performed, not confirmation of this app's identity. Promoted to published 2026-11-14: independently reviewed against this directory's publication gate (substantial original content, no implied verified publisher or download, condensed evidence-based safety section, genuine FAQs) and found to qualify as an honest, non-misleading informational guide despite the app's identity remaining unverified. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
+reviewerNote: "Live research performed 2026-11-13: a targeted search for IND Rummy's official website and download source. No checkable developer emerged; sources repeated unverifiable fairness and bonus claims while disagreeing on distribution. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
 seoTitle: "IND Rummy – Gameplay, Rules & Download Info | YONO JEETO"
 seoDescription: "Explore IND Rummy: how a rummy hand is declared, Android installation guidance, and current download status. Compare related Rummy apps and FAQs on YONO JEETO."

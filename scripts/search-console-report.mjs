@@ -38,7 +38,7 @@ async function tokenRequest(params) {
     body: new URLSearchParams(params),
   });
   const json = await res.json();
-  if (!res.ok) throw new Error(`Token request failed: ${JSON.stringify(json)}`);
+  if (!res.ok) throw new Error(`Token request failed: ${json.error ?? res.status} ${json.error_description ?? ''}`);
   return json;
 }
 
@@ -71,7 +71,10 @@ async function interactiveLogin(client) {
   spawn(cmd, args, { stdio: 'ignore', detached: true }).on('error', () => {}).unref();
 
   const code = await new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error('Timed out waiting for sign-in (5 min).')), 300000);
+    const timer = setTimeout(() => {
+      server.close();
+      reject(new Error('Timed out waiting for sign-in (5 min).'));
+    }, 300000);
     server.on('request', (req, res) => {
       const u = new URL(req.url, redirect);
       if (u.searchParams.get('state') !== state || !u.searchParams.get('code')) {
@@ -93,7 +96,7 @@ async function interactiveLogin(client) {
     grant_type: 'authorization_code',
     code_verifier: verifier,
   });
-  writeFileSync(TOKEN_PATH, JSON.stringify({ refresh_token: tok.refresh_token }, null, 2));
+  writeFileSync(TOKEN_PATH, JSON.stringify({ refresh_token: tok.refresh_token }, null, 2), { mode: 0o600 });
   return tok.access_token;
 }
 
@@ -119,6 +122,7 @@ async function api(token, url, body) {
     method: body ? 'POST' : 'GET',
     headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json' },
     body: body ? JSON.stringify(body) : undefined,
+    signal: AbortSignal.timeout(20000),
   });
   const json = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(`${res.status} ${url}\n${JSON.stringify(json)}`);
@@ -182,18 +186,23 @@ async function main() {
     const registry = JSON.parse(readFileSync(path.join(ROOT, 'src/data/app-registry.json'), 'utf-8'));
     const urls = [SITE, ...registry.map((e) => `${SITE}${e.slug}/`)];
     L.push('', '## URL Inspection (Google index status)', '', '| URL | Verdict | Coverage | Last crawl |', '|---|---|---|---|');
-    for (const u of urls) {
+    const inspectOne = async (u) => {
       try {
         const r = await api(token, 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', {
           inspectionUrl: u,
           siteUrl: SITE,
         });
         const s = r.inspectionResult?.indexStatusResult ?? {};
-        L.push(`| ${u} | ${s.verdict ?? '-'} | ${s.coverageState ?? '-'} | ${s.lastCrawlTime ?? '-'} |`);
+        return `| ${u} | ${s.verdict ?? '-'} | ${s.coverageState ?? '-'} | ${s.lastCrawlTime ?? '-'} |`;
       } catch (e) {
-        L.push(`| ${u} | error | ${e.message.split('\n')[0]} | |`);
+        return `| ${u} | error | ${e.message.split('\n')[0]} | |`;
       }
+    };
+    for (let i = 0; i < urls.length; i += 5) {
+      L.push(...(await Promise.all(urls.slice(i, i + 5).map(inspectOne))));
+      process.stdout.write(`Inspected ${Math.min(i + 5, urls.length)}/${urls.length}\r`);
     }
+    process.stdout.write('\n');
   }
 
   writeFileSync(REPORT_PATH, L.join('\n') + '\n');

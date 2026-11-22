@@ -6,9 +6,9 @@ category: "Rummy"
 status: published
 leadAnswer: "Looking for information on Love Rummy? This YONO JEETO directory page explains how 13-card Indian Rummy is typically played, walks through installation and current download status, and answers frequent questions — with source-verification specifics kept in the Safety & security section."
 features: []
-platformNotes: "Android version, storage size, and permission requirements haven't been independently confirmed for this listing. Always check the specifics shown on the actual Play Store page before installing."
-safetyNotes: "A third-party profile page names loverummy.uk.com as Love Rummy's website, along with a Nagpur, India address and a support email — specific-sounding details that still come only from an unverified promotional profile, not the app itself or a trusted directory. No download link is published here until that's independently confirmed. Verify the developer name on the Play Store listing before trusting anything else about a Love Rummy app."
-installationNotes: "Install steps aren't listed here until a verified download source is confirmed for this listing. If you already have a Love Rummy app you trust: check its exact developer name on the Play Store, review requested permissions before installing, avoid sideloaded APKs from unfamiliar mirror sites, and confirm any real-money claims independently before entering payment details."
+platformNotes: "Android version, storage size, and permission requirements haven't been independently confirmed for this listing. Always check the specifics shown on your device's install screen or the store listing before installing."
+safetyNotes: "A third-party profile page names loverummy.uk.com as Love Rummy's website, along with a Nagpur, India address and a support email — specific-sounding details that still come only from an unverified promotional profile, not the app itself or a trusted directory. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified. Verify the developer name on the Play Store listing before trusting anything else about a Love Rummy app."
+installationNotes: "The Download button opens a link supplied to this directory that hasn't been independently verified, and no step-by-step install guide is published for this listing. If you already have a Love Rummy app you trust: check its exact developer name on the Play Store, review requested permissions before installing, avoid sideloaded APKs from unfamiliar mirror sites, and confirm any real-money claims independently before entering payment details."
 additionalFacts:
   - label: "Game type"
     value: "13-card Indian Rummy"
@@ -21,8 +21,8 @@ additionalFacts:
 faqs:
   - question: "What are the different Rummy table formats?"
     answer: "The three most common are points rummy (a single quick round scored by points), pool rummy (players are eliminated once their points cross a limit, such as 101 or 201), and deals rummy (a fixed number of rounds with chips awarded each deal). Which formats a specific app offers varies by developer."
-  - question: "Why doesn't this page link to a download?"
-    answer: "A candidate website and address were named by a third-party promotional profile page, but neither has been independently verified. We don't treat an unverified profile's claims as confirmation."
+  - question: "Where does the Download button go?"
+    answer: "It opens an external link supplied to YONO JEETO for Love Rummy, in a new tab. We haven't verified who runs that site; see Safety & security for what our research found. Check the developer name and permissions on your device's install screen before installing."
   - question: "Is loverummy.uk.com Love Rummy's official site?"
     answer: "We can't confirm that. It was named only by a third-party profile page rather than the app itself or a trusted directory, so we're treating it as an unverified lead, not a fact."
   - question: "Does a specific address and support email make a source more trustworthy?"
@@ -36,7 +36,7 @@ relatedArticles:
 researchRefs:
   - label: "loverummy.uk.com — candidate website named by a third-party profile page with a Nagpur address; not independently verified"
     checkedAt: "2026-11-13"
-reviewerNote: "Live research performed 2026-11-13. A candidate domain and address surfaced via an unverified promotional profile. Editorial structure and tone revised 2026-11-14 per owner feedback: rebuilt as a natural application guide (About, game format, installation, FAQs) with source-verification notes condensed into a concise Safety & security section rather than framing the whole page as an investigation. Underlying facts unchanged. Promoted to published 2026-11-14: independently reviewed against this directory's publication gate (substantial original content, no implied verified publisher or download, condensed evidence-based safety section, genuine FAQs) and found to qualify as an honest, non-misleading informational guide despite the app's identity remaining unverified. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
+reviewerNote: "Live research performed 2026-11-13. A candidate domain and address surfaced via an unverified promotional profile. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
 seoTitle: "Love Rummy – Gameplay, Rules & Download Info | YONO JEETO"
 seoDescription: "Explore Love Rummy: rummy table formats explained, Android installation guidance, app information, and current download status. Read the FAQs below."

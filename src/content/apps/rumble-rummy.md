@@ -6,9 +6,9 @@ category: "Rummy"
 status: published
 leadAnswer: "Rumble Rummy appears in the YONO JEETO directory under the Rummy category. Rather than assume you already know the rules, this page starts with how 13-card Indian Rummy works, then covers installation guidance, download status, and FAQs; see Safety & security for verification notes."
 features: []
-platformNotes: "No verified system requirements — Android version, storage, permissions — are on file for this specific listing. Review what's shown on the Play Store page you're installing from first."
-safetyNotes: "A candidate website, rumblerummyx.com, was named by a HackMD page alongside a support email and hotline, but that page's backlink-stuffed, promotional style reads as SEO filler rather than genuine company material, so none of it is treated as verified. A separate third-party aggregator also lists a Rumble Rummy APK with no publisher named. No download link is published here until a source is independently confirmed."
-installationNotes: "Install steps aren't listed here until a verified download source is confirmed for this listing. If you already have a Rumble Rummy app you trust: check its exact developer name on the Play Store, review requested permissions before installing, avoid sideloaded APKs from unfamiliar mirror sites, and confirm any real-money claims independently before entering payment details."
+platformNotes: "No verified system requirements — Android version, storage, permissions — are on file for this specific listing. Review what's shown on your device's install screen or the store listing you're installing from first."
+safetyNotes: "A candidate website, rumblerummyx.com, was named by a HackMD page alongside a support email and hotline, but that page's backlink-stuffed, promotional style reads as SEO filler rather than genuine company material, so none of it is treated as verified. A separate third-party aggregator also lists a Rumble Rummy APK with no publisher named. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
+installationNotes: "The Download button opens a link supplied to this directory that hasn't been independently verified, and no step-by-step install guide is published for this listing. If you already have a Rumble Rummy app you trust: check its exact developer name on the Play Store, review requested permissions before installing, avoid sideloaded APKs from unfamiliar mirror sites, and confirm any real-money claims independently before entering payment details."
 additionalFacts:
   - label: "Game type"
     value: "13-card Indian Rummy"
@@ -19,8 +19,8 @@ additionalFacts:
 faqs:
   - question: "How are deadwood points calculated?"
     answer: "Any cards left over after forming your valid sequences and sets count as deadwood and add penalty points against you. Face cards and aces are usually worth 10 points each, number cards their face value, and if you fail to declare at all you typically take a larger fixed penalty. Exact point values vary by app and table format."
-  - question: "Why doesn't this page link to a download?"
-    answer: "The one candidate website we found was named only by a backlink-stuffed SEO profile page, not by the app itself or a trustworthy directory. That's not enough to treat as verified."
+  - question: "Where does the Download button go?"
+    answer: "It opens an external link supplied to YONO JEETO for Rumble Rummy, in a new tab. We haven't verified who runs that site; see Safety & security for what our research found. Check the developer name and permissions on your device's install screen before installing."
   - question: "Is rumblerummyx.com Rumble Rummy's official site?"
     answer: "We can't confirm that. The page naming it reads like SEO filler rather than genuine company communication, so we're treating it as an unverified lead, not a confirmed fact."
   - question: "What makes a page read like 'SEO filler' rather than genuine company material?"
@@ -34,7 +34,7 @@ relatedArticles:
 researchRefs:
   - label: "rumblerummyx.com — candidate website named by an SEO-style HackMD profile page; not independently verified"
     checkedAt: "2026-11-13"
-reviewerNote: "Live research performed 2026-11-13. One unverified domain lead found via a low-quality SEO profile page. Editorial structure and tone revised 2026-11-14 per owner feedback: rebuilt as a natural application guide (About, game format, installation, FAQs) with source-verification notes condensed into a concise Safety & security section rather than framing the whole page as an investigation. Underlying facts unchanged. Promoted to published 2026-11-14: independently reviewed against this directory's publication gate (substantial original content, no implied verified publisher or download, condensed evidence-based safety section, genuine FAQs) and found to qualify as an honest, non-misleading informational guide despite the app's identity remaining unverified. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
+reviewerNote: "Live research performed 2026-11-13. One unverified domain lead found via a low-quality SEO profile page. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
 seoTitle: "Rumble Rummy – Gameplay, Rules & Download Info | YONO JEETO"
 seoDescription: "Explore Rumble Rummy: how deadwood points are scored in 13-card Rummy, installation guidance, and current download status. See related Rummy apps below."
