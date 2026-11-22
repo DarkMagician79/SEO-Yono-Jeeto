@@ -4,7 +4,7 @@ appName: "Cash Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "Cash Rummy is one of the Android rummy apps tracked in the YONO JEETO directory. This guide walks through 13-card Indian Rummy, installation guidance, current download status, and FAQs — Safety & security below has the source-verification detail."
+leadAnswer: "Cash Rummy is a 13-card Indian Rummy app with no official website or store listing confirmed under that exact name as of 2026-11-13. Searches surfaced Rummyprime and RummyCulture, which have real websites but are different, unrelated apps and are not treated as the same product."
 features: []
 platformNotes: "This listing's Android version, storage, and permission requirements haven't been independently verified. Treat the figures shown on whichever install screen or store listing you install from as the only reliable source."
 safetyNotes: "No official website or store listing could be confirmed for an app specifically named \"Cash Rummy.\" Search results point mainly to differently-named, unrelated rummy apps with their own real websites (Rummyprime, RummyCulture), which aren't treated as the same product. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No official source specifically matching this app name was found. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Cash Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Cash Rummy: 13-card rummy scoring and declaring rules, Android installation guidance, and current download status. See related Rummy apps below."
+seoTitle: "Cash Rummy – Not Rummyprime or RummyCulture | YONO JEETO"
+seoDescription: "Cash Rummy: no official site matches this exact name as of 2026-11-13. Rummyprime and RummyCulture have real sites but are different, unrelated rummy apps."
 ---
 
 ## About Cash Rummy

@@ -4,7 +4,7 @@ appName: "Gogo Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "In the YONO JEETO directory, Gogo Rummy is listed under Rummy. This page explains 13-card Indian Rummy, practical installation steps, the current download status, and frequently asked questions, with verification notes reserved for Safety & security."
+leadAnswer: "Gogo Rummy, a 13-card Indian Rummy app, had no checkable developer as of the 2026-11-13 check: near-identical templated pages on a Colombian university's subdomains claimed 5 million+ downloads on one copy and 50 million+ on another. Those figures are treated as filler. Its Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
 safetyNotes: "No checkable developer was found for Gogo Rummy — search results were dominated by near-identical templated pages spread across dozens of subdomains of a Colombian university, a pattern documented elsewhere in this directory's research. Multiple copies of the same template quoted inconsistent install-count figures (one claims 5 million+ downloads, another identical-structure page claims 50 million+) for what's presented as the same app, a concrete sign the numbers are fabricated filler. Pages also disagreed on whether the app is on Google Play or sideload-only. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; spam pages showed internally inconsistent fabricated statistics. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Gogo Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Gogo Rummy: how a round of 13-card rummy begins, Android installation guidance, and current download status. Related apps and FAQs are below."
+seoTitle: "Gogo Rummy – Conflicting 5M vs 50M Claims | YONO JEETO"
+seoDescription: "Gogo Rummy (Rummy): templated pages on a Colombian university's subdomains claim 5M+ and 50M+ installs for one app. See how a 13-card round plays."
 ---
 
 ## About Gogo Rummy

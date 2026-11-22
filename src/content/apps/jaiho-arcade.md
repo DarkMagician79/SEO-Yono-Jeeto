@@ -4,7 +4,7 @@ appName: "Jaiho Arcade"
 aliases: []
 category: "Arcade"
 status: published
-leadAnswer: "Jaiho Arcade sits in YONO JEETO's Arcade category. The sections below explain a multi-game arcade hub, how to approach installation safely, where the download stands today, and answers to recurring questions; Safety & security carries the verification specifics."
+leadAnswer: "Jaiho Arcade is an Arcade-category multi-game hub listing with no checkable developer. A related product, \"Jaiho Arcade+\", is described by one listing as an 18+ skill-based game, and as of the 2026-11-13 check nothing confirms whether the two are the same app. The Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "System requirements for this exact listing aren't confirmed yet: minimum Android version, storage footprint, and requested permissions all vary by source. Check them on your device's install screen or the store listing you install from."
 safetyNotes: "No independently checkable developer was found for Jaiho Arcade; most search results were generic templated pages repeating across unrelated app names. One listing names a related product, \"Jaiho Arcade+,\" as an 18+ skill-based game, without clarifying whether it's the same app, a different version, or an unrelated product — treat the two as potentially different until confirmed. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho Arcade's official website and download source. No checkable developer or specific store listing emerged, and a related \"Jaiho Arcade+\" name surfaced without clarification. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Jaiho Arcade – Game Hub Guide & Download | YONO JEETO"
-seoDescription: "Explore Jaiho Arcade: what an arcade-style game hub typically offers, Android installation guidance, and current download status. Read the FAQs below."
+seoTitle: "Jaiho Arcade vs Arcade+ – What Is Verified | YONO JEETO"
+seoDescription: "Jaiho Arcade is an Arcade listing with no verified developer and an unclear link to \"Jaiho Arcade+\", an 18+ skill game. See what is and is not confirmed."
 ---
 
 ## About Jaiho Arcade

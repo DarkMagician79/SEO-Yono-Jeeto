@@ -4,7 +4,7 @@ appName: "Bingo 101"
 aliases: []
 category: "Bingo"
 status: published
-leadAnswer: "Bingo 101 appears in the YONO JEETO directory under the Bingo category. Rather than assume you already know the rules, this page starts with how mobile bingo works, then covers installation guidance, download status, and FAQs; see Safety & security for verification notes."
+leadAnswer: "Bingo 101 is a mobile bingo app with two competing, unverified \"official\" websites, bingo101official.net and playbingo101.com, as of the 2026-11-13 check. Neither claim comes from the app itself. A third-party APK site also tells visitors to dismiss the Google Play Protect warning, which is a red flag."
 features: []
 platformNotes: "No verified system requirements — Android version, storage, permissions — are on file for this specific listing. Review what's shown on your device's install screen or the store listing you're installing from first."
 safetyNotes: "Two different low-authority sources name two different \"official\" websites for Bingo 101 — bingo101official.net and playbingo101.com — and neither claim comes from the app itself, so neither is treated as confirmed. Separately, a third-party APK site (apkmody.com) hosting a Bingo 101 file instructs visitors to dismiss the Google Play Protect security warning before installing — a specific red flag also seen elsewhere in this directory's research. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -38,8 +38,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. Two conflicting, unverified domain claims found; no confirmed publisher. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Bingo 101 – Gameplay Guide & Download Info | YONO JEETO"
-seoDescription: "Explore Bingo 101: how mobile bingo games are played, Android installation guidance, and current download status. Read FAQs and safety notes before you decide."
+seoTitle: "Bingo 101 – Rival Websites, Unverified | YONO JEETO"
+seoDescription: "Bingo 101 bingo: two rival \"official\" sites (bingo101official.net, playbingo101.com) are unverified, and one APK host says to dismiss Play Protect warnings."
 ---
 
 ## About Bingo 101

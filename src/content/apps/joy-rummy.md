@@ -4,7 +4,7 @@ appName: "Joy Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "This page is YONO JEETO's guide to Joy Rummy: the 13-card Indian Rummy format it's associated with, what installing an app like this safely involves, where its download status currently stands, and answers to the questions readers most often ask. Verification specifics are in Safety & security."
+leadAnswer: "Joy Rummy, a 13-card Indian Rummy app, has one unconfirmed developer lead: a SourceForge listing for \"JoyRummy\", last updated 2024-07-19, names ELINKDING WEBIT PRIVATE LIMITED. SourceForge entries are third-party submissions, so the name is not confirmed. Some sources reverse the title to \"Rummy Joy\"."
 features: []
 platformNotes: "System requirements for this exact listing aren't confirmed yet: minimum Android version, storage footprint, and requested permissions all vary by source. Check them on your device's install screen or the store listing you install from."
 safetyNotes: "A SourceForge listing names a developer, \"ELINKDING WEBIT PRIVATE LIMITED,\" for an app it calls \"JoyRummy\" (last updated 2024-07-19) — more specific than most results in this directory's research, but SourceForge listings are third-party submissions anyone can create, not the developer's own channel, so this is reported as a lead, not a confirmed fact. Other sources used the reversed name \"Rummy Joy.\" A third-party aggregator also offers a download, again not an official source. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -37,8 +37,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. A specific developer name surfaced via a third-party listing but was not independently confirmed. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Joy Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Joy Rummy: how a hand of 13-card rummy plays out, Android installation guidance, and current download status. Related apps and FAQs are below."
+seoTitle: "Joy Rummy – Developer Lead & Safety Notes | YONO JEETO"
+seoDescription: "Joy Rummy is a 13-card rummy listing with one unconfirmed lead: a SourceForge page naming ELINKDING WEBIT PRIVATE LIMITED as developer. Read the caveats."
 ---
 
 ## About Joy Rummy

@@ -4,7 +4,7 @@ appName: "Rummy 888"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "Rummy 888 sits in YONO JEETO's Rummy category. The sections below explain 13-card Indian Rummy, how to approach installation safely, where the download stands today, and answers to recurring questions; Safety & security carries the verification specifics."
+leadAnswer: "Rummy 888 is a 13-card Indian Rummy app with no checkable developer, and sources contradict each other on distribution: some say it is sideload-only, others say Google Play. Pages also advertise large welcome bonuses and a promo code, which are unverified marketing claims. The Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "System requirements for this exact listing aren't confirmed yet: minimum Android version, storage footprint, and requested permissions all vary by source. Check them on your device's install screen or the store listing you install from."
 safetyNotes: "No checkable developer was found for Rummy 888. Sources directly contradict each other on basic distribution — some say it's excluded from Google Play and must be sideloaded, others say to install from Google Play — a hedge that itself signals uncertainty. Several pages also described large welcome bonuses and a specific promo code, which are treated as unverified marketing claims, not facts. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; conflicting distribution claims and unverified bonus marketing. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Rummy 888 – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Rummy 888: how declaring and showing a hand works in 13-card Rummy, installation guidance, and current download status. Read the FAQs below."
+seoTitle: "Rummy 888 – Conflicting Distribution Claims | YONO JEETO"
+seoDescription: "Rummy 888: sources conflict on Google Play versus sideload-only, and welcome-bonus and promo-code claims are unverified. Rummy notes, checked 2026-11-13."
 ---
 
 ## About Rummy 888

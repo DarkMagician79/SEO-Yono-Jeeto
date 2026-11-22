@@ -4,7 +4,7 @@ appName: "IND Club"
 aliases: []
 category: "Teen Patti"
 status: published
-leadAnswer: "IND Club is an Android app in YONO JEETO's Teen Patti directory. Before anything else, this page covers how Teen Patti works and what installing an app like it safely involves; download status, FAQs, and a source-verification note follow in Safety & security."
+leadAnswer: "IND Club is a Teen Patti app that one unverified third-party listing calls a free, 18+ Android app of Indian card and board games, unconnected to SBI or YONO by SBI. No developer site was found as of 2026-11-13. Its Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "Android version, storage size, and permission requirements haven't been independently confirmed for this listing. Always check the specifics shown on your device's install screen or the store listing before installing."
 safetyNotes: "No developer website was found for IND Club. The only specific result was a third-party directory listing describing a free, 18+ Android app with Indian card and board games, explicitly disclaiming any connection to SBI or YONO by SBI and noting some states may restrict access — an unverified description from the listing itself. Other results were unofficial \"Teen Patti Master\" download pages unrelated to this specific app. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -38,8 +38,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No developer site found; only a third-party directory listing. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "IND Club – Hand Rankings & Download Info | YONO JEETO"
-seoDescription: "Explore IND Club: Teen Patti rules and hand rankings, Android installation guidance, and current download status. Read FAQs and safety notes before you decide."
+seoTitle: "IND Club – Teen Patti Rankings & SBI Note | YONO JEETO"
+seoDescription: "IND Club (Teen Patti): a third-party listing disclaims any SBI or YONO by SBI link; no developer site found. Hand rankings and what to check first."
 ---
 
 ## About IND Club

@@ -4,7 +4,7 @@ appName: "Game Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "Looking for information on Game Rummy? This YONO JEETO directory page explains how 13-card Indian Rummy is typically played, walks through installation and current download status, and answers frequent questions — with source-verification specifics kept in the Safety & security section."
+leadAnswer: "Game Rummy is a 13-card Indian Rummy app whose only specific web result, as of the 2026-11-13 check, was a zigya.com aggregator page with a Download APK button rather than a developer site. Which table formats it offers is unconfirmed. Its Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "Android version, storage size, and permission requirements haven't been independently confirmed for this listing. Always check the specifics shown on your device's install screen or the store listing before installing."
 safetyNotes: "No developer website was found for Game Rummy — the only specific result was a third-party aggregator page (zigya.com) offering a \"Download APK\" button, which isn't the developer's own channel. Related searches for similarly-named rummy apps (Rummy 888, Rummy Gold, Rummy King) turned up pages that contradict each other on whether those apps are even on Google Play, a pattern seen repeatedly in this directory's research. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No developer site found; only an aggregator listing. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Game Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Game Rummy: table formats, rummy gameplay basics, Android installation guidance, and current download status. Related apps and FAQs are below."
+seoTitle: "Game Rummy – Aggregator-Only Source Check | YONO JEETO"
+seoDescription: "Game Rummy (Rummy): the only source found was a zigya.com APK aggregator, not a developer site. Points, pool and deals formats explained before you install."
 ---
 
 ## About Game Rummy

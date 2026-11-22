@@ -4,7 +4,7 @@ appName: "Top Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "Top Rummy is an Android rummy app listed in the YONO JEETO directory. Here's what this page covers: how 13-card Indian Rummy works, practical installation guidance, current download status, and answers to common questions. A short source-verification note appears in Safety & security near the end."
+leadAnswer: "Top Rummy is a 13-card Indian Rummy app whose logo carries the tagline \"You only need one games app,\" hinting at a multi-game bundle. As of the 2026-11-13 check, no official website matched that tagline, and the templated listings found disagreed on ratings and install counts. The Download button link is supplied to the directory and unverified."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
 safetyNotes: "A search for Top Rummy's official website, including the exact tagline shown on its logo (\"You only need one games app\"), found no matching official page — only generic, templated listing pages repeated across unrelated hosting domains that contradicted each other on ratings and install counts. The most consistent advice across these pages, though still unverified, was to search for \"Top Rummy\" directly in the Play Store and check the developer name shown there. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Top Rummy's official website, including the exact tagline shown on its own logo artwork. No matching official page was found; results were mutually inconsistent templated listings. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Top Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Top Rummy: 13-card Rummy basics, what its logo's multi-game tagline suggests, and current download status. Read FAQs and safety notes before you decide."
+seoTitle: "Top Rummy – Logo Tagline & Conflicting Listings | YONO JEETO"
+seoDescription: "Top Rummy (Rummy): the logo says \"You only need one games app,\" yet no official site matched it and the listings found disagreed on ratings and installs."
 ---
 
 ## About Top Rummy

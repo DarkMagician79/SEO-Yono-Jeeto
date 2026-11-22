@@ -4,7 +4,7 @@ appName: "IND Slots"
 aliases: []
 category: "Slots"
 status: published
-leadAnswer: "YONO JEETO tracks IND Slots as an Android slot-style app. This page is a practical rundown: slot-reel games, installation guidance, download status, and FAQs, with source-verification detail set aside in Safety & security."
+leadAnswer: "IND Slots is a slot-style app with no verified developer as of 2026-11-13. One low-quality listing credited it to a developer called Yono777, a mismatch, and the only download option found was apkmody.com, a third-party APK site seen for four different apps. Its Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "This listing's Android version, storage, and permission requirements haven't been independently verified. Treat the figures shown on whichever install screen or store listing you install from as the only reliable source."
 safetyNotes: "No verified developer was found for IND Slots. One low-quality listing credited the app to a developer called \"Yono777\" — a name mismatch with \"IND Slots\" that suggests inaccurate, auto-generated content rather than real attribution. The only concrete download option found was apkmody.com, a third-party APK redistribution site that has now appeared in this directory's research for four different apps — a sign it's a generic redistribution point, not a developer-specific channel. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No verified developer; a name-mismatched attribution and a recurring third-party APK site were the only concrete findings. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "IND Slots – Gameplay Guide & Download Info | YONO JEETO"
-seoDescription: "Explore IND Slots: how slot-style games work, Android installation guidance, and current download status. Compare related Slots apps and FAQs on YONO JEETO."
+seoTitle: "IND Slots – Mismatched Developer Listing | YONO JEETO"
+seoDescription: "IND Slots (Slots): one listing named a mismatched developer, Yono777; the only download found was third-party apkmody.com. Details and slot basics."
 ---
 
 ## About IND Slots

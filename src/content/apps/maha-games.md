@@ -4,7 +4,7 @@ appName: "Maha Games"
 aliases: []
 category: "Arcade"
 status: published
-leadAnswer: "In the YONO JEETO directory, Maha Games is listed under Arcade. This page explains a multi-game arcade hub, practical installation steps, the current download status, and frequently asked questions, with verification notes reserved for Safety & security."
+leadAnswer: "Maha Games, an Arcade-category app, is described by the aggregator zigya.com as a platform of Indian skill-based games, which is that site's own wording and unverified. Its only candidate domain, mahagame.app, appeared on a newspicks.com user profile rather than a developer channel. As of 2026-11-13, no developer is confirmed."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
 safetyNotes: "The only candidate domain found for Maha Games, mahagame.app, appeared solely on a user-profile page on newspicks.com — a general news/social platform, not a developer channel or store listing — so it isn't treated as confirmed. A third-party aggregator (zigya.com) separately describes Maha Games as offering a variety of Indian skill-based games in one app, which is the aggregator's own description, not independently verified. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. One weak, unverified domain lead found. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Maha Games – Game Hub Overview & Download Info | YONO JEETO"
-seoDescription: "Explore Maha Games: what a multi-game arcade hub typically offers, Android installation guidance, and current download status. Read the FAQs below."
+seoTitle: "Maha Games – Game Hub Claims & Safety Notes | YONO JEETO"
+seoDescription: "Maha Games is an Arcade listing that zigya.com calls a skill-games hub. Its only candidate domain, mahagame.app, comes from a user profile and is unconfirmed."
 ---
 
 ## About Maha Games

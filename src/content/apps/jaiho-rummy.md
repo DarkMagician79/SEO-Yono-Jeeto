@@ -4,7 +4,7 @@ appName: "Jaiho Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "Jaiho Rummy is an Android rummy app listed in the YONO JEETO directory. Here's what this page covers: how 13-card Indian Rummy works, practical installation guidance, current download status, and answers to common questions. A short source-verification note appears in Safety & security near the end."
+leadAnswer: "Jaiho Rummy is a 13-card Indian Rummy app with no checkable developer. Research on 2026-11-13 found its search results dominated by near-identical spam pages on a Colombian university's subdomains, and a lead tying it to \"Jaiho91\" pointed to jaiho91-in.com, which did not resolve. The two names are treated as separate, unconfirmed apps."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
 safetyNotes: "No checkable developer was found for Jaiho Rummy — most results sat on a large cluster of near-identical pages across a Colombian university's subdomains, a pattern seen across several app names in this directory's research. A separate, low-authority lead named \"jaiho91-in.com\" as the website for a related-sounding brand, \"Jaiho91\"; that domain did not resolve when checked directly on 2026-11-13. Jaiho Rummy and Jaiho91 are not treated as the same product without evidence. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho Rummy's official website and download source. No checkable developer emerged; the only specific lead pointed to a non-resolving domain for a differently-named brand. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Jaiho Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Jaiho Rummy: common 13-card rummy table formats, Android installation guidance, and current download status. Related apps and FAQs are below."
+seoTitle: "Jaiho Rummy – Research Findings & Safety Notes | YONO JEETO"
+seoDescription: "Jaiho Rummy is a 13-card rummy listing with no verified developer. Its search results were university-subdomain spam, and a tie to Jaiho91 is unconfirmed."
 ---
 
 ## About Jaiho Rummy

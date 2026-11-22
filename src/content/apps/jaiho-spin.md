@@ -4,7 +4,7 @@ appName: "Jaiho Spin"
 aliases: []
 category: "Spin"
 status: published
-leadAnswer: "Jaiho Spin appears in the YONO JEETO directory under the Spin category. Rather than assume you already know the rules, this page starts with how spin-reel or wheel-based games work, then covers installation guidance, download status, and FAQs; see Safety & security for verification notes."
+leadAnswer: "Jaiho Spin is a spin-themed listing, usually slot reels or a prize wheel in this category, with no checkable developer or official source. One install guide found on 2026-11-13 sent Android users to the Apple App Store, an internal contradiction that marks it as unreliable. The Download button opens an unverified link supplied to the directory."
 features: []
 platformNotes: "No verified system requirements — Android version, storage, permissions — are on file for this specific listing. Review what's shown on your device's install screen or the store listing you're installing from first."
 safetyNotes: "No independently checkable developer or official source was found for Jaiho Spin. One page presenting itself as an install guide directed Android users to the Apple App Store, a basic internal contradiction that's a sign of low-quality, inaccurate content rather than a confirmed cross-platform release. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho Spin's official website and download source. No checkable developer emerged. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Jaiho Spin – Gameplay Guide & Download Info | YONO JEETO"
-seoDescription: "Explore Jaiho Spin: how spin-style games typically work, Android installation guidance, and current download status. Related apps and FAQs are below."
+seoTitle: "Jaiho Spin – Spin Game Facts & Safety Notes | YONO JEETO"
+seoDescription: "Jaiho Spin is a Spin-category listing with no verified developer. One install guide wrongly sent Android users to the Apple App Store. See what is unconfirmed."
 ---
 
 ## About Jaiho Spin

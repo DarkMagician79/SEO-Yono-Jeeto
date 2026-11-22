@@ -4,7 +4,7 @@ appName: "Spin Crush"
 aliases: []
 category: "Spin"
 status: published
-leadAnswer: "Spin Crush is an Android spin-style app listed in the YONO JEETO directory. Here's what this page covers: how spin-reel or wheel-based games work, practical installation guidance, current download status, and answers to common questions. A short source-verification note appears in Safety & security near the end."
+leadAnswer: "As of the 2026-11-13 check, Spin Crush has two conflicting, unconfirmed website claims: spincrush.cn.com, with a claimed Mumbai address, and spin-crushs.com, which calls itself a hub for \"safe Yono game downloads and APKs\", wording that describes a distribution hub, not a developer. Its Download button opens a link supplied to the directory, not independently verified."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
 safetyNotes: "Two different, non-matching domains were each claimed as Spin Crush's official website by different unverified sources: spincrush.cn.com (with a claimed Mumbai address) and spin-crushs.com, which describes itself as a hub for \"safe Yono game downloads and APKs\" — language describing a third-party distribution hub, not a developer, even by its own framing. Neither domain was independently confirmed. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. Two conflicting, unverified domain claims found. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Spin Crush – Gameplay Guide & Download Info | YONO JEETO"
-seoDescription: "Explore Spin Crush: how spin-style games typically work, Android installation guidance, and current download status. Related apps and FAQs are below."
+seoTitle: "Spin Crush – Two Conflicting Website Claims | YONO JEETO"
+seoDescription: "Spin Crush (Spin): two unverified, non-matching sites claim to be official, spincrush.cn.com and spin-crushs.com, an APK hub; no developer confirmed."
 ---
 
 ## About Spin Crush

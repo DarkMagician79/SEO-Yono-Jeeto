@@ -4,7 +4,7 @@ appName: "Spin Winner"
 aliases: []
 category: "Spin"
 status: published
-leadAnswer: "Spin Winner appears in the YONO JEETO directory under the Spin category. Rather than assume you already know the rules, this page starts with how spin-reel or wheel-based games work, then covers installation guidance, download status, and FAQs; see Safety & security for verification notes."
+leadAnswer: "Spin Winner is a spin-reel or wheel-style Android app whose developer is unconfirmed. As of the 2026-11-13 check, only a third-party aggregator names one, \"Krishna Aslam Prabhakar,\" with about 6.5 million installs claimed, and neither figure is independently verified. The Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "No verified system requirements — Android version, storage, permissions — are on file for this specific listing. Review what's shown on your device's install screen or the store listing you're installing from first."
 safetyNotes: "No developer site was found for Spin Winner. The most specific lead is a third-party aggregator crediting the app to a developer named \"Krishna Aslam Prabhakar\" with roughly 6.5 million installs claimed — a specific name and figure, but reported only by the aggregator, not independently confirmed. Several unrelated, similarly-named apps also exist (\"Spin Win,\" \"Spin 2 Win,\" \"Spin The Wheel\"), which are not treated as the same product. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. A named developer and install count surfaced via an aggregator; not independently confirmed. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Spin Winner – Gameplay Guide & Download Info | YONO JEETO"
-seoDescription: "Explore Spin Winner: how spin-style games typically work, Android installation guidance, and current download status. Related apps and FAQs are below."
+seoTitle: "Spin Winner – Claimed Developer & Install Count | YONO JEETO"
+seoDescription: "Spin Winner (Spin): an aggregator credits it to \"Krishna Aslam Prabhakar\" with about 6.5M installs, unconfirmed. It is not Spin Win or Spin 2 Win."
 ---
 
 ## About Spin Winner

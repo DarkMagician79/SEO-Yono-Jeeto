@@ -4,7 +4,7 @@ appName: "VIP Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "VIP Rummy appears in the YONO JEETO directory under the Rummy category. Rather than assume you already know the rules, this page starts with how 13-card Indian Rummy works, then covers installation guidance, download status, and FAQs; see Safety & security for verification notes."
+leadAnswer: "VIP Rummy is a 13-card Indian Rummy listing with no checkable developer under that exact name as of the 2026-11-13 check. The closest match found, \"VIP Games: Card & Board Online\" on the App Store, is a different product that includes Gin Rummy, and nothing links it to this app. The Download button link is supplied and unverified."
 features: []
 platformNotes: "No verified system requirements — Android version, storage, permissions — are on file for this specific listing. Review what's shown on your device's install screen or the store listing you're installing from first."
 safetyNotes: "No checkable developer was found specifically for an app named \"VIP Rummy.\" A legitimate App Store listing exists for a broader product called \"VIP Games: Card & Board Online,\" which includes Gin Rummy among several card and board games — but that's a different, differently-named product, and nothing confirms it's the app behind this listing. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for VIP Rummy's official website and download source. The app specifically named \"VIP Rummy\" has no checkable developer; a superficially similar App Store listing exists for a different, broader product. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "VIP Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore VIP Rummy: rummy gameplay basics, Android installation guidance, app information, and current download status. Related apps and FAQs are below."
+seoTitle: "VIP Rummy – Name Mix-Up With VIP Games | YONO JEETO"
+seoDescription: "VIP Rummy (Rummy): no developer found for this exact name. The similar \"VIP Games: Card & Board Online\" on the App Store is a different, unlinked product."
 ---
 
 ## About VIP Rummy

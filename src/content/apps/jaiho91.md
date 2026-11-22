@@ -4,7 +4,7 @@ appName: "Jaiho 91"
 aliases: []
 category: "Slots"
 status: published
-leadAnswer: "What is Jaiho 91? This directory entry covers slot-reel games, installation guidance, current download status, and common questions — plus a concise verification note under Safety & security."
+leadAnswer: "Jaiho 91's claimed official website, jaiho91-in.com, failed to load when checked directly on 2026-11-13. Two profile pages on Muck Rack and Hashnode describe a Kolkata address and a ₹500 first-deposit bonus for this slot-style app, but none of those details is verified. It is the third unreachable \"official\" domain in this directory's research."
 features: []
 platformNotes: "No verified system requirements — Android version, storage, permissions — are on file for this specific listing. Review what's shown on your device's install screen or the store listing you're installing from first."
 safetyNotes: "Two low-authority profile pages (Muck Rack, Hashnode) name jaiho91-in.com as this app's official website, describing it as a real-money app with a Kolkata address, a support email, and a ₹500 first-deposit bonus — but the domain failed to resolve when checked directly on 2026-11-13, so none of these specific details are verified. It's the third \"official\" domain found in this directory's research that failed to resolve on direct check. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -38,8 +38,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho91's official website, followed by a direct verification attempt on the one specific candidate domain found (jaiho91-in.com), which failed to resolve. No verifiable publisher or source was established. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Jaiho 91 – Overview, Features & Download Info | YONO JEETO"
-seoDescription: "Explore Jaiho 91: how slot-style apps work, Android installation guidance, app information, and current download status. See related Slots apps below."
+seoTitle: "Jaiho 91 – Unreachable Site & Bonus Claim | YONO JEETO"
+seoDescription: "Jaiho 91 is a slots listing whose claimed site, jaiho91-in.com, did not resolve on 2026-11-13. Its ₹500 bonus and Kolkata address are unverified. See details."
 ---
 
 ## About Jaiho 91

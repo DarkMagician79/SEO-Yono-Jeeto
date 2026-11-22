@@ -4,7 +4,7 @@ appName: "Share Slots"
 aliases: []
 category: "Slots"
 status: published
-leadAnswer: "What is Share Slots? This directory entry covers slot-reel games, installation guidance, current download status, and common questions — plus a concise verification note under Safety & security."
+leadAnswer: "Share Slots is a Slots listing that no search result actually named: as of the 2026-11-13 check, results were templated \"slots app\" pages on a Brazilian municipal government subdomain and redirects to differently named games. Its developer, rules and real-money status are unconfirmed, and its Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "No verified system requirements — Android version, storage, permissions — are on file for this specific listing. Review what's shown on your device's install screen or the store listing you're installing from first."
 safetyNotes: "No search result actually named \"Share Slots.\" Results were dominated by a template cluster on a Brazilian municipal government subdomain generating generic \"slots app\" pages, plus redirect pages pointing to differently named, unrelated commercial slot games. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No result specifically named this app. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Share Slots – Gameplay Guide & Download Info | YONO JEETO"
-seoDescription: "Explore Share Slots: how slot-reel games work, Android installation guidance, and current download status for this listing. See related Slots apps below."
+seoTitle: "Share Slots – No Search Result Names This App | YONO JEETO"
+seoDescription: "Share Slots (Slots): no search result named this app on 2026-11-13, only Brazilian government-subdomain spam pages and redirects to unrelated slot games."
 ---
 
 ## About Share Slots

@@ -4,7 +4,7 @@ appName: "Rumble Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "Rumble Rummy appears in the YONO JEETO directory under the Rummy category. Rather than assume you already know the rules, this page starts with how 13-card Indian Rummy works, then covers installation guidance, download status, and FAQs; see Safety & security for verification notes."
+leadAnswer: "Rumble Rummy is a 13-card Indian Rummy app whose only candidate website, rumblerummyx.com, was named by a promotional HackMD profile page listing a support email and hotline, so it stays unverified. A third-party aggregator also lists a Rumble Rummy APK without naming a publisher. The Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "No verified system requirements — Android version, storage, permissions — are on file for this specific listing. Review what's shown on your device's install screen or the store listing you're installing from first."
 safetyNotes: "A candidate website, rumblerummyx.com, was named by a HackMD page alongside a support email and hotline, but that page's backlink-stuffed, promotional style reads as SEO filler rather than genuine company material, so none of it is treated as verified. A separate third-party aggregator also lists a Rumble Rummy APK with no publisher named. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. One unverified domain lead found via a low-quality SEO profile page. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Rumble Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Rumble Rummy: how deadwood points are scored in 13-card Rummy, installation guidance, and current download status. See related Rummy apps below."
+seoTitle: "Rumble Rummy – Unverified Website Lead | YONO JEETO"
+seoDescription: "Rumble Rummy: the only candidate site, rumblerummyx.com, was named by an SEO-style HackMD page, so it stays unverified. 13-card Rummy, checked 2026-11-13."
 ---
 
 ## About Rumble Rummy

@@ -4,7 +4,7 @@ appName: "Rummy Ludo"
 aliases: []
 category: "Ludo"
 status: published
-leadAnswer: "What is Rummy Ludo? This directory entry covers Ludo, installation guidance, current download status, and common questions — plus a concise verification note under Safety & security."
+leadAnswer: "Rummy Ludo is described by one third-party aggregator as combining Rummy and Ludo in a single app, but that description is not independently confirmed. Its candidate website, rummyludo77.com, comes from an unrelated community-platform profile listing a Chennai address, so it is a lead only. The Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "No verified system requirements — Android version, storage, permissions — are on file for this specific listing. Review what's shown on your device's install screen or the store listing you're installing from first."
 safetyNotes: "A candidate website, rummyludo77.com, was named with a Chennai address and email — but the source is an unverified profile page on an IoT community platform unrelated to app publishing, not the app itself, so it's reported as a lead only. A third-party aggregator separately describes the app as combining classic Rummy and Ludo in one package, which is also not independently confirmed. Distinct, differently named rummy-and-Ludo apps exist on other platforms and are not assumed to be the same product. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -40,8 +40,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. A candidate domain surfaced via an unverified, unrelated-platform profile page. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Rummy Ludo – Rules, Features & Download | YONO JEETO"
-seoDescription: "Explore Rummy Ludo: how Rummy and Ludo are played, Android installation guidance, and current download status. Compare related Ludo apps and FAQs on YONO JEETO."
+seoTitle: "Rummy Ludo – Rummy-Plus-Ludo Claim, Unconfirmed | YONO JEETO"
+seoDescription: "Rummy Ludo is said to combine Rummy and Ludo, per one unverified aggregator; candidate site rummyludo77.com is a lead only. Ludo listing, checked 2026-11-13."
 ---
 
 ## About Rummy Ludo

@@ -4,7 +4,7 @@ appName: "Love Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "Looking for information on Love Rummy? This YONO JEETO directory page explains how 13-card Indian Rummy is typically played, walks through installation and current download status, and answers frequent questions — with source-verification specifics kept in the Safety & security section."
+leadAnswer: "Love Rummy is a 13-card Indian Rummy app whose only specific details, a website at loverummy.uk.com and a Nagpur address, come from an unverified third-party promotional profile page. Neither the app itself nor a trusted directory confirms them. As of the 2026-11-13 check, its developer remains unconfirmed."
 features: []
 platformNotes: "Android version, storage size, and permission requirements haven't been independently confirmed for this listing. Always check the specifics shown on your device's install screen or the store listing before installing."
 safetyNotes: "A third-party profile page names loverummy.uk.com as Love Rummy's website, along with a Nagpur, India address and a support email — specific-sounding details that still come only from an unverified promotional profile, not the app itself or a trusted directory. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified. Verify the developer name on the Play Store listing before trusting anything else about a Love Rummy app."
@@ -38,8 +38,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. A candidate domain and address surfaced via an unverified promotional profile. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Love Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Love Rummy: rummy table formats explained, Android installation guidance, app information, and current download status. Read the FAQs below."
+seoTitle: "Love Rummy – Claimed Website & Safety Notes | YONO JEETO"
+seoDescription: "Love Rummy is a rummy listing whose website loverummy.uk.com and Nagpur address come only from an unverified profile page. See what is and is not confirmed."
 ---
 
 ## About Love Rummy

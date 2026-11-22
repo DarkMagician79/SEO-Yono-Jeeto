@@ -4,7 +4,7 @@ appName: "Boss Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "Boss Rummy sits in YONO JEETO's Rummy category. The sections below explain 13-card Indian Rummy, how to approach installation safely, where the download stands today, and answers to recurring questions; Safety & security carries the verification specifics."
+leadAnswer: "Boss Rummy is a 13-card Indian Rummy app with no website found as of 2026-11-13. Its closest official-looking presence is a WhatsApp channel, describing itself as part of an \"All-in-One Gaming Arena\", that links to a Telegram channel. A zigya.com aggregator also lists an APK; neither confirms a publisher."
 features: []
 platformNotes: "System requirements for this exact listing aren't confirmed yet: minimum Android version, storage footprint, and requested permissions all vary by source. Check them on your device's install screen or the store listing you install from."
 safetyNotes: "No website was found for Boss Rummy — the closest thing to an official channel is a WhatsApp channel (describing itself as part of an \"All-in-One Gaming Arena\") linking to a Telegram channel. Messaging-app channels are far easier to create or impersonate than a verifiable company domain, so this isn't treated as confirmation of a publisher. A third-party aggregator also lists a Boss Rummy APK, which isn't an official source either. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No website found; only social-messaging channels and an aggregator listing. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Boss Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Boss Rummy: rummy gameplay basics, Android installation guidance, app information, and current download status. See related Rummy apps below."
+seoTitle: "Boss Rummy – WhatsApp Channel, No Website Found | YONO JEETO"
+seoDescription: "Boss Rummy: no website found on 2026-11-13, only a WhatsApp channel linking to Telegram and a zigya.com APK listing. Neither confirms a publisher."
 ---
 
 ## About Boss Rummy

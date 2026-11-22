@@ -4,7 +4,7 @@ appName: "Slot Spin"
 aliases: []
 category: "Slots"
 status: published
-leadAnswer: "In the YONO JEETO directory, Slot Spin is listed under Slots. This page explains slot-reel games, practical installation steps, the current download status, and frequently asked questions, with verification notes reserved for Safety & security."
+leadAnswer: "Slot Spin is a Slots app described only by a third-party directory, zigya.com, as an 18+ title with \"skill-based slot-spin mechanics\" and no SBI or YONO by SBI affiliation. As of the 2026-11-13 check no developer website was found, so that description is unconfirmed. Its Download button opens a link supplied to the directory, not independently verified."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
 safetyNotes: "No developer website was found for Slot Spin. A third-party directory (zigya.com) describes it as an 18+ app with \"skill-based slot-spin mechanics,\" explicitly stating no affiliation with SBI or YONO by SBI — a disclaimer repeated across many unrelated listings in this research. That description comes from the aggregator, not the developer, so it isn't independently confirmed. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -38,8 +38,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No developer site; only an aggregator description. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Slot Spin – Gameplay Guide & Download Info | YONO JEETO"
-seoDescription: "Explore Slot Spin: how slot-reel games work, Android installation guidance, and current download status for this listing. See related Slots apps below."
+seoTitle: "Slot Spin – Skill-Based Claim and Source Check | YONO JEETO"
+seoDescription: "Slot Spin (Slots): the only description found, on zigya.com, calls it an 18+ \"skill-based\" app and denies any SBI or YONO link; no developer site found."
 ---
 
 ## About Slot Spin

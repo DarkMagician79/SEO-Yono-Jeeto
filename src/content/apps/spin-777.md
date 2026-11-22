@@ -4,7 +4,7 @@ appName: "Spin 777"
 aliases: []
 category: "Spin"
 status: published
-leadAnswer: "Spin 777 appears in the YONO JEETO directory under the Spin category. Rather than assume you already know the rules, this page starts with how spin-reel or wheel-based games work, then covers installation guidance, download status, and FAQs; see Safety & security for verification notes."
+leadAnswer: "Spin 777 carries a specific red flag: as of the 2026-11-13 check, a third-party APK site hosting \"Spin 777_v9.3.apk\" told users to dismiss Google Play Protect's virus warning before installing. No verifiable developer was found. Never install from a source that asks you to override a security warning."
 features: []
 platformNotes: "No verified system requirements — Android version, storage, permissions — are on file for this specific listing. Review what's shown on your device's install screen or the store listing you're installing from first."
 safetyNotes: "No checkable developer or verified publisher was found for Spin 777. One prominent result is a third-party APK repackaging site hosting \"Spin 777_v9.3.apk\" that explicitly instructs users to dismiss Google Play Protect's virus warning before installing — a specific, serious red flag, since Play Protect only warns on files matching known-harmful patterns or risky behavior. Do not install from a source that tells you to override a security warning. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -37,8 +37,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Spin 777's official website and download source. The most concrete result was a third-party APK site explicitly instructing users to bypass a Play Protect security warning, treated as a specific safety finding. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Spin 777 – Overview, Features & Download Info | YONO JEETO"
-seoDescription: "Spin 777: how slot-style games typically work, plus an important safety note — one download source tells users to bypass a Play Protect warning."
+seoTitle: "Spin 777 – Play Protect Warning Bypass Red Flag | YONO JEETO"
+seoDescription: "Spin 777 (Spin): a third-party APK site hosting Spin 777_v9.3.apk told users to dismiss a Play Protect warning, a red flag; no developer verified."
 ---
 
 ## About Spin 777

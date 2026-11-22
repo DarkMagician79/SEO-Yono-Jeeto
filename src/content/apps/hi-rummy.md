@@ -4,7 +4,7 @@ appName: "Hi Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "Hi Rummy is an Android app in YONO JEETO's Rummy directory. Before anything else, this page covers how 13-card Indian Rummy works and what installing an app like it safely involves; download status, FAQs, and a source-verification note follow in Safety & security."
+leadAnswer: "Hi Rummy is a 13-card Indian Rummy app with no checkable developer as of 2026-11-13. Sources contradict each other: some say it is excluded from Google Play as a real-money game and must be sideloaded, others say to search Google Play. Neither is confirmed. Its Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "Android version, storage size, and permission requirements haven't been independently confirmed for this listing. Always check the specifics shown on your device's install screen or the store listing before installing."
 safetyNotes: "No checkable developer was found for Hi Rummy — every result sat on a templated spam cluster seen across dozens of other app names in this directory's research. Pages directly contradicted each other: some claimed the app is excluded from Google Play due to real-money gaming policy and must be sideloaded from an unnamed official site, others said to search Google Play directly. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; conflicting distribution claims across templated spam pages. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Hi Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Hi Rummy: what makes a valid rummy sequence, Android installation guidance, and current download status. Read FAQs and safety notes before you decide."
+seoTitle: "Hi Rummy – Conflicting Google Play Claims | YONO JEETO"
+seoDescription: "Hi Rummy (Rummy): sources disagree on Google Play versus sideload-only and no checkable developer was found. Sequence rules and safety notes inside."
 ---
 
 ## About Hi Rummy

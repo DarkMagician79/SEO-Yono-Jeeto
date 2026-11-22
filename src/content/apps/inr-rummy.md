@@ -4,7 +4,7 @@ appName: "INR Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "INR Rummy is an Android rummy app listed in the YONO JEETO directory. Here's what this page covers: how 13-card Indian Rummy works, practical installation guidance, current download status, and answers to common questions. A short source-verification note appears in Safety & security near the end."
+leadAnswer: "INR Rummy had no verified operator across 20 search results as of the 2026-11-13 check: every result was a near-identical templated page on unrelated or university-style subdomains, with inconsistent ratings and install counts. The 13-card Indian Rummy app's Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
 safetyNotes: "No verified operator was found across 20 search results for INR Rummy's official source — all were near-identical templated pages on unrelated or university-style subdomains, repeating the same copy with different app names swapped in. Listed ratings and install counts varied inconsistently between near-identical copies, a concrete sign the figures are filler rather than real data (the same pattern seen while researching Gogo Rummy). The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No verified operator across 20 results; inconsistent fabricated statistics observed. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "INR Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore INR Rummy: how jokers and scoring work in 13-card rummy, Android installation guidance, and current download status. See related Rummy apps below."
+seoTitle: "INR Rummy – 20 Results, No Verified Operator | YONO JEETO"
+seoDescription: "INR Rummy (Rummy): 20 search results, all templated pages with inconsistent installs and ratings, no verified operator. Joker and scoring rules inside."
 ---
 
 ## About INR Rummy

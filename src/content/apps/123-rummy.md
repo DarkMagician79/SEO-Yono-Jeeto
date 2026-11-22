@@ -4,7 +4,7 @@ appName: "123 Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "No independently verifiable official developer, publisher, or store listing could be confirmed for \"123 Rummy.\" Search results were dominated by templated rummy guide pages repeated nearly verbatim across unrelated university and corporate subdomains, rather than a single identifiable app source, so this page makes no feature claims, and the download link supplied to this directory is unverified."
+leadAnswer: "123 Rummy is a rummy app whose developer could not be identified in the 2026-11-17 check: no official site or verifiable store listing turned up. Results were near-identical templated rummy guides on unrelated university and corporate domains, several pushing direct APK files. No features are claimed for it."
 features: []
 safetyNotes: "A targeted search for 123 Rummy's official website or store listing surfaced no verifiable developer. Most results were near-identical \"rummy\" guide pages reusing the same article template across completely unrelated domains — including university administrative subdomains and unconnected corporate sites — with several pushing direct APK downloads rather than linking to Google Play or the App Store. That pattern, repeated across many differently-named rummy apps on the same template, is consistent with programmatic SEO content rather than genuine publisher material, and is not evidence either way about this specific app's safety. Treat any \"123 Rummy\" install file you find outside an official app store as unverified, and confirm the developer name shown on your own device's install screen before trusting it."
 faqs:
@@ -24,7 +24,7 @@ researchRefs:
 reviewerNote: "Live research performed 2026-11-17: a targeted search for 123 Rummy's official website, developer, and store listing. No verifiable publisher was found — results were dominated by near-identical templated \"rummy\" guide pages reused across unrelated university and corporate subdomains (the same programmatic-SEO pattern seen when researching other apps on this site), with several pushing direct APK downloads rather than an app-store link. Published on the strength of this unique, evidence-based research; cannot describe features without a specific verified source matching this logo, and the download link supplied to this directory has not been independently verified."
 verifiedAt: "2026-11-17"
 seoTitle: "123 Rummy — Identity Not Yet Verified | YONO JEETO"
-seoDescription: "No verifiable official source was found for 123 Rummy. Here's exactly what independent research turned up, and what to check before using the download link supplied to this directory."
+seoDescription: "123 Rummy: no verifiable developer found on 2026-11-17. Results were templated rummy guides on unrelated university and corporate domains pushing APKs."
 ---
 
 Searching for "123 Rummy" directly did not surface an identifiable developer or an official store listing. Instead, the results were dominated by near-identical "rummy" guide pages, each reusing the same article template under a repeated URL pattern, scattered across a string of otherwise unrelated domains — including university administrative subdomains and unconnected corporate sites. The same template turned up under several other rummy app names in the same search, which is a strong signal of programmatic SEO content rather than genuine, app-specific publisher material.

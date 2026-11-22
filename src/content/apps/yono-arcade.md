@@ -4,7 +4,7 @@ appName: "Yono Arcade"
 aliases: []
 category: "Arcade"
 status: published
-leadAnswer: "Yono Arcade is an Android app in YONO JEETO's Arcade directory. Before anything else, this page covers how a multi-game arcade hub works and what installing an app like it safely involves; download status, FAQs, and a source-verification note follow in Safety & security."
+leadAnswer: "Yono Arcade is listed as a multi-game arcade hub whose distribution is disputed: as of the 2026-11-13 check, some sources say it is on Google Play while others say it must be sideloaded, and none names a developer. A third-party listing site also disclaims any link to SBI's YONO. The Download button link is supplied and unverified."
 features: []
 platformNotes: "Android version, storage size, and permission requirements haven't been independently confirmed for this listing. Always check the specifics shown on your device's install screen or the store listing before installing."
 safetyNotes: "Sources found for Yono Arcade directly contradict each other on whether the app is distributed through Google Play — some say to always install from the official Play Store, others say it isn't on Google Play at all and must be sideloaded, without naming a developer either way. Separately, a third-party listing site explicitly disclaims any connection to SBI or YONO by SBI, which is a reminder that the \"Yono\" name here is unrelated to State Bank of India's banking app. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Yono Arcade's official website and download source. Sources directly contradicted each other on Google Play availability, and no checkable developer was named. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Yono Arcade – Game Hub Overview & Download Info | YONO JEETO"
-seoDescription: "Explore Yono Arcade: what a multi-game arcade hub typically offers, Android installation guidance, and current download status. Read the FAQs below."
+seoTitle: "Yono Arcade – Conflicting Play Store Claims | YONO JEETO"
+seoDescription: "Yono Arcade (Arcade): sources conflict on whether it is on Google Play or sideload-only, and none names a developer. It is unrelated to SBI's YONO app."
 ---
 
 ## About Yono Arcade

@@ -4,7 +4,7 @@ appName: "Spin Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "Looking for information on Spin Rummy? This YONO JEETO directory page explains how 13-card Indian Rummy is typically played, walks through installation and current download status, and answers frequent questions — with source-verification specifics kept in the Safety & security section."
+leadAnswer: "Spin Rummy is a 13-card Indian Rummy listing whose search results leaned on generic \"end-to-end encryption\" and \"official information partner\" claims, wording that also appears under unrelated app names and verifies nothing. As of the 2026-11-13 check no checkable developer was found. Its Download button opens a link supplied to the directory, not independently verified."
 features: []
 platformNotes: "Android version, storage size, and permission requirements haven't been independently confirmed for this listing. Always check the specifics shown on your device's install screen or the store listing before installing."
 safetyNotes: "No checkable developer was found for Spin Rummy. Results repeated generic boilerplate claims — \"end-to-end encryption,\" \"official information partner\" status — phrasing that sounds reassuring but carries no actual verification behind it, and is seen under other unrelated app names in this directory's research too. A few legitimate-looking listings also appeared, but for differently-named rummy games. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; generic security-sounding boilerplate observed. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Spin Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Spin Rummy: points rummy vs. pool rummy explained, Android installation guidance, and current download status. Related apps and FAQs are below."
+seoTitle: "Spin Rummy – Unverified Security Claims | YONO JEETO"
+seoDescription: "Spin Rummy (Rummy): 13-card rummy app whose results repeat unverified \"end-to-end encryption\" and \"official partner\" claims; no checkable developer found."
 ---
 
 ## About Spin Rummy

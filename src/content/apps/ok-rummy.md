@@ -4,7 +4,7 @@ appName: "OK Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "In the YONO JEETO directory, OK Rummy is listed under Rummy. This page explains 13-card Indian Rummy, practical installation steps, the current download status, and frequently asked questions, with verification notes reserved for Safety & security."
+leadAnswer: "OK Rummy is a 13-card Indian Rummy listing with no checkable developer as of the 2026-11-13 search. One same-named result, a SourceForge page titled \"What is OK Rummy?\", describes an unrelated Android app-discovery utility, so it is not used as information about this app. The Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
 safetyNotes: "No checkable developer was found for OK Rummy. One distinct search result, a SourceForge page titled \"What is OK Rummy?,\" actually describes a general-purpose Android app-discovery utility rather than a rummy card game — a specific, checkable mismatch, and a reason not to treat that page as information about this listing. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; one result was a name-collision with an unrelated utility app. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "OK Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore OK Rummy: pure vs. impure sequence rules in 13-card Rummy, installation guidance, and current download status. Related apps and FAQs are below."
+seoTitle: "OK Rummy – Name Mix-Up With an Android Utility | YONO JEETO"
+seoDescription: "OK Rummy has no checkable developer, and a same-named SourceForge page covers an unrelated Android utility, not a card game. Rummy, checked 2026-11-13."
 ---
 
 ## About OK Rummy

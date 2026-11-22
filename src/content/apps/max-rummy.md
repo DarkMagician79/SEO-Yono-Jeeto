@@ -4,7 +4,7 @@ appName: "Max Rummy"
 aliases: []
 category: "Rummy"
 status: published
-leadAnswer: "In the YONO JEETO directory, Max Rummy is listed under Rummy. This page explains 13-card Indian Rummy, practical installation steps, the current download status, and frequently asked questions, with verification notes reserved for Safety & security."
+leadAnswer: "Max Rummy is a 13-card Indian Rummy app with no confirmed developer as of the 2026-11-13 check. One third-party aggregator names an operator called \"Allyonoguru\" and says it ships as a direct APK, not through Google Play; that claim is unverified. The Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
 safetyNotes: "A third-party aggregator attributes Max Rummy to an operator called \"Allyonoguru,\" distributed via direct APK rather than Google Play, and explicitly disclaims any SBI/YONO banking-app affiliation. That name hasn't appeared elsewhere in this directory's research and comes from an aggregator rather than the app's own channels, so it's reported as a lead, not a confirmed developer identity. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -38,8 +38,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. A named operator surfaced via a third-party aggregator; not independently confirmed. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Max Rummy – Gameplay, Rules & Download Info | YONO JEETO"
-seoDescription: "Explore Max Rummy: how jokers and card combinations work in 13-card Rummy, installation guidance, and current download status. Read the FAQs below."
+seoTitle: "Max Rummy – Unconfirmed Operator & APK Notes | YONO JEETO"
+seoDescription: "Max Rummy is a 13-card Rummy app: one aggregator names operator \"Allyonoguru\" and a direct-APK release, but neither is confirmed. Checked 2026-11-13."
 ---
 
 ## About Max Rummy

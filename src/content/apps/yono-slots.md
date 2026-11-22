@@ -4,7 +4,7 @@ appName: "Yono Slots"
 aliases: []
 category: "Slots"
 status: published
-leadAnswer: "This page is YONO JEETO's guide to Yono Slots: the slot-reel games format it's associated with, what installing an app like this safely involves, where its download status currently stands, and answers to the questions readers most often ask. Verification specifics are in Safety & security."
+leadAnswer: "Yono Slots has a logo file that is byte-for-byte identical to those of the Yono Games and Yono Rummy listings, so artwork alone cannot tell the three apart. As of the 2026-11-13 check, no publisher was found, and yonoslots.com was named only by an unrelated social profile. The Download button link is supplied and unverified."
 features: []
 platformNotes: "System requirements for this exact listing aren't confirmed yet: minimum Android version, storage footprint, and requested permissions all vary by source. Check them on your device's install screen or the store listing you install from."
 safetyNotes: "Yono Slots' logo file is byte-for-byte identical to the logo files used for two other separate directory entries, Yono Games and Yono Rummy (see reports/source-inventory.md), so artwork alone can't distinguish them. The one candidate website, yonoslots.com, was named only by an unrelated social-platform profile page, not a developer channel. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -40,8 +40,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No confirmed publisher; a pre-existing logo-identity ambiguity with two other registry entries also applies here. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Yono Slots – Gameplay Guide & Download Info | YONO JEETO"
-seoDescription: "Explore Yono Slots: how slot-reel games work, Android installation guidance, and current download status for this listing. See related Slots apps below."
+seoTitle: "Yono Slots – Shared Logo, Unconfirmed Website | YONO JEETO"
+seoDescription: "Yono Slots (Slots): its logo is identical to Yono Games and Yono Rummy, and yonoslots.com was named only by an unrelated social profile. No publisher confirmed."
 ---
 
 ## About Yono Slots

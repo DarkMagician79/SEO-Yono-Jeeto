@@ -4,7 +4,7 @@ appName: "567 Slots"
 aliases: []
 category: "Slots"
 status: published
-leadAnswer: "567 Slots is an Android slot-style app listed in the YONO JEETO directory. Here's what this page covers: how slot-reel games work, practical installation guidance, current download status, and answers to common questions. A short source-verification note appears in Safety & security near the end."
+leadAnswer: "567 Slots is a slot-style Android app whose only traced distribution, as of 2026-11-13, was two third-party APK hosts: liteapks.com, offering a roughly 45.4MB file outside Google Play, and apkmody.com, listing no current version. No official developer channel was found, so its operator and real-money status are unconfirmed."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
 safetyNotes: "No official developer channel was found for 567 Slots. The only sources identified were two third-party APK file hosts — liteapks.com, listing a roughly 45.4MB APK described as a real-money gaming hub distributed outside Google Play with \"Install from Unknown Sources\" instructions, and apkmody.com, which stated no version was currently available. Neither site is the app's actual developer. Sideloading from a general-purpose APK host is a meaningfully higher-risk installation path than an official store or developer site, so treat the supplied download link with extra caution."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for 567 Slots' official website and download source. Only third-party APK file hosts were found, instructing a direct sideload with no developer identified. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "567 Slots – Gameplay Guide & Download Info | YONO JEETO"
-seoDescription: "Explore 567 Slots: how slot-style games work, Android installation guidance, and current download status from the sources we could find. See FAQs below."
+seoTitle: "567 Slots – APK Host Sources & Sideload Risks | YONO JEETO"
+seoDescription: "567 Slots: only third-party APK hosts found, liteapks.com (~45.4MB, outside Google Play) and apkmody.com (no version). No developer channel as of 2026-11-13."
 ---
 
 ## About 567 Slots

@@ -4,7 +4,7 @@ appName: "Jaiho 777"
 aliases: []
 category: "Slots"
 status: published
-leadAnswer: "In the YONO JEETO directory, Jaiho 777 is listed under Slots. This page explains slot-reel games, practical installation steps, the current download status, and frequently asked questions, with verification notes reserved for Safety & security."
+leadAnswer: "Jaiho 777 is a slot-style app with no verifiable publisher as of 2026-11-13; one result was a generic install guide on a repurposed university student-housing subdomain, a pattern consistent with a compromised site. Its Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
 safetyNotes: "No independently verifiable publisher was found for Jaiho 777. Most results were keyword-stuffed pages on one domain repeating near-identical text across many unrelated app names. One result was hosted on a university student-housing subdomain repurposed to host a generic app install guide with no actual connection to housing content — a pattern consistent with a compromised or repurposed institutional subdomain. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
@@ -36,8 +36,8 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho 777's official website and download source. No checkable developer emerged. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Jaiho 777 – Gameplay Guide & Download Info | YONO JEETO"
-seoDescription: "Explore Jaiho 777: how 777-style slot games work, Android installation guidance, and current download status. Compare related Slots apps and FAQs on YONO JEETO."
+seoTitle: "Jaiho 777 – Spam on a Repurposed Subdomain | YONO JEETO"
+seoDescription: "Jaiho 777 (Slots): a generic install guide sat on a repurposed university student-housing subdomain; no verifiable publisher. How 777 slots work."
 ---
 
 ## About Jaiho 777
