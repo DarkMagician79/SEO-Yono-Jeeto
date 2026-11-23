@@ -43,6 +43,7 @@ This file is optional discovery documentation for AI crawlers/assistants. It is 
 - [Rummy Ludo](https://yonojeetogame.com/rummy-ludo/): Rummy Ludo is said to combine Rummy and Ludo, per one unverified aggregator; candidate site rummyludo77.com is a lead only. Ludo listing, checked 2026-11-13.
 - [Rummy Zip](https://yonojeetogame.com/rummy-zip/): Rummy Zip: the 2026-11-13 search found no result naming this app, only Rummy 888, King, Gold and 365 lookalikes, several on spam domains. Rummy listing notes.
 - [Rummy 888](https://yonojeetogame.com/rummy888/): Rummy 888: sources conflict on Google Play versus sideload-only, and welcome-bonus and promo-code claims are unverified. Rummy notes, checked 2026-11-13.
+- [Rush Gala](https://yonojeetogame.com/rush-gala/): Rush Gala is listed in the YONO JEETO directory. Its developer is not yet verified; see what is known, how the download link works and what to check first.
 - [Saga Slots](https://yonojeetogame.com/saga-slots/): Saga Slots has no exact-name match: nearest are Slots Saga (Microsoft Store) and Jackpot Saga (App Store), neither confirmed. Slots, checked 2026-11-13.
 - [Share Slots](https://yonojeetogame.com/share-slots/): Share Slots (Slots): no search result named this app on 2026-11-13, only Brazilian government-subdomain spam pages and redirects to unrelated slot games.
 - [Slot Spin](https://yonojeetogame.com/slot-spin/): Slot Spin (Slots): the only description found, on zigya.com, calls it an 18+ "skill-based" app and denies any SBI or YONO link; no developer site found.

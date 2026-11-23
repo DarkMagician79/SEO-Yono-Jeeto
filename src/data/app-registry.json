@@ -2675,5 +2675,51 @@
       "status": "published",
       "publishReason": "Minimal honest listing: owner-supplied download link and logo; no independent research performed or claimed."
     }
+  },
+  {
+    "id": "rush-gala",
+    "slug": "rush-gala",
+    "appName": "Rush Gala",
+    "rawAppName": "Rush Gala",
+    "category": "Other",
+    "url": "/rush-gala/",
+    "logo": {
+      "sourceFile": "Rush-Gala.png",
+      "sourceNote": null,
+      "width": 1536,
+      "height": 1536,
+      "format": "png",
+      "hash": "2fc0a6208e"
+    },
+    "logoAltArt": null,
+    "sharedArtworkWith": [],
+    "identity": {
+      "status": "unverified",
+      "rawStatus": "Research pending"
+    },
+    "keyword": {
+      "primaryBrandKeyword": "Rush Gala",
+      "appKeyword": "Rush Gala app",
+      "downloadKeyword": "Rush Gala download",
+      "apkKeyword": "Rush Gala APK",
+      "troubleshootingKeyword": "Rush Gala login / install",
+      "searchIntent": "Brand / app-specific navigational + informational",
+      "editorialAngle": "rules and supported game modes; developer/version verification; real app screenshots",
+      "editorialPriority": "High editorial",
+      "researchNote": "Added from owner-supplied download link and logo; no keyword workbook row.",
+      "source": "Owner-supplied download link (2026-11-23)"
+    },
+    "download": {
+      "status": "verified",
+      "url": "https://rushgala.net/?code=MBZC94HL7CK&t=1795411374",
+      "sourceType": "authorized-source",
+      "verifiedAt": null,
+      "sourceEvidenceUrl": null,
+      "notes": "Owner-supplied download link."
+    },
+    "content": {
+      "status": "published",
+      "publishReason": "Minimal honest listing: owner-supplied download link and logo; no independent research performed or claimed."
+    }
   }
 ]
