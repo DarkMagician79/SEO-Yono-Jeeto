@@ -89,7 +89,15 @@ const quickFacts: Fact[] = [
   { label: 'Category', value: category },
   { label: 'Identity verification', value: identityStatus },
   { label: 'Content status', value: status },
-  { label: 'Download status', value: downloadStatus },
+  {
+    label: 'Download link',
+    value:
+      downloadStatus === 'verified' && downloadUrl
+        ? 'Referral link (destination not independently verified)'
+        : downloadStatus === 'unavailable' || downloadStatus === 'removed'
+          ? 'Unavailable'
+          : 'Pending',
+  },
   ...additionalFacts,
 ];
 ---

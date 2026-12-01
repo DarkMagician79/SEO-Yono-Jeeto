@@ -11,7 +11,7 @@ interface Props {
   variant?: 'card' | 'detail';
 }
 
-const { appName, status, url, sourceType = 'unknown', notes, variant = 'card' } = Astro.props;
+const { appName, status, url, notes, variant = 'card' } = Astro.props;
 
 const isLive = status === 'verified' && Boolean(url);
 const sizeClasses = variant === 'detail' ? 'px-6 py-3 text-base' : 'px-3 py-2 text-sm';
@@ -43,7 +43,7 @@ if (isLive && url) {
     <a
       href={url ?? undefined}
       target="_blank"
-      rel="noopener noreferrer"
+      rel="sponsored nofollow noopener noreferrer"
       class={`touch-target inline-flex items-center justify-center gap-2 rounded-control bg-green-900 font-semibold text-ivory transition hover:bg-green-700 ${sizeClasses}`}
       aria-label={`Download ${appName} (opens ${hostname || 'external site'} in a new tab)`}
     >
@@ -51,7 +51,8 @@ if (isLive && url) {
     </a>
     {variant === 'detail' && (
       <span class="text-xs text-muted">
-        Source: {hostname || 'unknown'} ({sourceType.replace('-', ' ')})
+        Referral link to {hostname || 'an external site'}, supplied to this directory and not independently verified.{' '}
+        <a href="/referral-disclosure/" class="underline hover:text-green-900">Disclosure</a>
       </span>
     )}
   </span>

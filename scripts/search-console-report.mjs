@@ -16,7 +16,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const SITE = process.env.GSC_SITE || 'https://yonojeetogame.com/';
-const SCOPE = 'https://www.googleapis.com/auth/webmasters.readonly';
+const SCOPE = 'https://www.googleapis.com/auth/webmasters.readonly https://www.googleapis.com/auth/analytics.readonly';
 const TOKEN_PATH = path.join(ROOT, 'google-token.json');
 const REPORT_PATH = path.join(ROOT, 'reports/search-console-report.md');
 const INSPECT = process.argv.includes('--inspect');
@@ -105,13 +105,17 @@ async function getAccessToken() {
   if (existsSync(TOKEN_PATH)) {
     const { refresh_token } = JSON.parse(readFileSync(TOKEN_PATH, 'utf-8'));
     if (refresh_token) {
-      const tok = await tokenRequest({
-        refresh_token,
-        client_id: client.id,
-        client_secret: client.secret,
-        grant_type: 'refresh_token',
-      });
-      return tok.access_token;
+      try {
+        const tok = await tokenRequest({
+          refresh_token,
+          client_id: client.id,
+          client_secret: client.secret,
+          grant_type: 'refresh_token',
+        });
+        return tok.access_token;
+      } catch {
+        console.log('Saved sign-in expired (Testing-mode tokens last 7 days). Signing in again.');
+      }
     }
   }
   return interactiveLogin(client);
@@ -135,8 +139,45 @@ const start = new Date(end.getTime() - 27 * 86400000);
 const siteEnc = encodeURIComponent(SITE);
 const pct = (n) => `${(n * 100).toFixed(1)}%`;
 
+const BASE_START = '2026-10-23'; // 28 days before the download-link and content rewrites went live
+const BASE_END = '2026-11-19';
+
+async function pageStats(token, startDate, endDate) {
+  const q = (body) =>
+    api(token, `https://www.googleapis.com/webmasters/v3/sites/${siteEnc}/searchAnalytics/query`, { startDate, endDate, ...body });
+  const [pages, total] = await Promise.all([q({ dimensions: ['page'], rowLimit: 500 }), q({})]);
+  return { pages: new Map((pages.rows ?? []).map((r) => [r.keys[0], r])), total: total.rows?.[0] ?? { clicks: 0, impressions: 0, ctr: 0, position: 0 } };
+}
+
+async function compare(token) {
+  const before = await pageStats(token, BASE_START, BASE_END);
+  const after = await pageStats(token, iso(start), iso(end));
+  const urls = [...new Set([...before.pages.keys(), ...after.pages.keys()])];
+  const val = (m, u, k) => m.pages.get(u)?.[k] ?? 0;
+  const rows = urls
+    .map((u) => ({
+      u,
+      ci: val(before, u, 'impressions'), ni: val(after, u, 'impressions'),
+      cc: val(before, u, 'clicks'), nc: val(after, u, 'clicks'),
+      cp: before.pages.get(u)?.position, np: after.pages.get(u)?.position,
+    }))
+    .sort((a, b) => b.nc - b.cc - (a.nc - a.cc) || b.ni - b.ci - (a.ni - a.ci));
+  const pos = (p) => (p == null ? '-' : p.toFixed(1));
+  const L = ['# Search Console comparison', '', `Before: ${BASE_START} to ${BASE_END}  `, `After: ${iso(start)} to ${iso(end)}  `, `Generated: ${new Date().toISOString()}`, ''];
+  L.push('## Totals', '', '| | Before | After |', '|---|---|---|');
+  L.push(`| Clicks | ${before.total.clicks} | ${after.total.clicks} |`, `| Impressions | ${before.total.impressions} | ${after.total.impressions} |`);
+  L.push(`| CTR | ${pct(before.total.ctr)} | ${pct(after.total.ctr)} |`, `| Avg position | ${pos(before.total.position)} | ${pos(after.total.position)} |`, '');
+  L.push('## Per page (sorted by click change)', '', '| Page | Clicks | Impressions | Position |', '|---|---|---|---|');
+  for (const r of rows) L.push(`| ${r.u} | ${r.cc} → ${r.nc} | ${r.ci} → ${r.ni} | ${pos(r.cp)} → ${pos(r.np)} |`);
+  const out = path.join(ROOT, 'reports/search-console-comparison.md');
+  writeFileSync(out, L.join('\n') + '\n');
+  console.log(`Comparison written: ${out}`);
+  console.log(`Clicks ${before.total.clicks} → ${after.total.clicks}, impressions ${before.total.impressions} → ${after.total.impressions}`);
+}
+
 async function main() {
   const token = await getAccessToken();
+  if (process.argv.includes('--compare')) return compare(token);
 
   const query = (dimension, rowLimit) =>
     api(token, `https://www.googleapis.com/webmasters/v3/sites/${siteEnc}/searchAnalytics/query`, {

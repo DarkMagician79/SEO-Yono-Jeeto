@@ -27,3 +27,7 @@ pnpm-debug.log*
 client_secret_*.json
 google-token*.json
 *.apps.googleusercontent.com.json
+
+# SEO recovery raw pulls (GSC/GA4 data, HTML snapshots) - regenerate with npm run seo:recovery:pull
+seo-recovery/data/
+.playwright-mcp/

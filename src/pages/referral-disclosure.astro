@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { breadcrumbSchema } from '../utils/schema';
+import { canonicalUrl } from '../utils/seo';
+
+const lastUpdated = '1 December 2026';
+const jsonLd = [
+  breadcrumbSchema([
+    { name: 'Home', url: canonicalUrl('/') },
+    { name: 'Referral disclosure', url: canonicalUrl('/referral-disclosure/') },
+  ]),
+];
+---
+
+<BaseLayout
+  title="Referral Link Disclosure – YONO JEETO"
+  description="How the Download buttons on YONO JEETO work: they are referral links supplied to this directory, and we have not verified who runs the destination sites."
+  path="/referral-disclosure/"
+  jsonLd={jsonLd}
+>
+  <section class="container-page max-w-3xl py-10 sm:py-14">
+    <h1 class="font-display text-3xl font-semibold text-green-900 sm:text-4xl">Referral link disclosure</h1>
+    <p class="mt-2 text-sm text-muted">Last updated: {lastUpdated}</p>
+
+    <div class="prose prose-headings:font-display prose-headings:text-green-900 prose-a:text-green-900 prose-a:underline mt-6 max-w-none">
+      <h2>What the Download buttons are</h2>
+      <p>
+        The Download buttons on app pages and in the directory open <strong>referral links</strong>. These links were
+        supplied to this directory and may include a referral code. If you sign up through one, the site owner may
+        receive a referral benefit from the destination site.
+      </p>
+
+      <h2>What we have and haven't checked</h2>
+      <p>
+        We have <strong>not</strong> independently verified who operates the destination sites, and we don't vouch
+        for their apps, payouts, bonuses or security. Each app page states what our research did and didn't find.
+        Being linked here is not an endorsement. Referral relationships don't change what we write about an app.
+      </p>
+
+      <h2>How the links are marked</h2>
+      <p>
+        Referral links are marked <code>rel="sponsored nofollow"</code> in the page code, as Google recommends for
+        links that carry a commercial benefit, and they open in a new tab.
+      </p>
+
+      <h2>Before you install anything</h2>
+      <p>
+        This site is for adults (18+). India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering
+        and promoting online money games, and other countries have their own rules. Check the law where you live. Read
+        our <a href="/blog/verify-apk-download-source/">APK source verification guide</a> and the
+        <a href="/disclaimer/">disclaimer</a> before installing an app from outside an official app store.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

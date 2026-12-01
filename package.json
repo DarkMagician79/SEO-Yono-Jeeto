@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/postbuild-fix-css-links.mjs",
+    "build": "astro build && node scripts/postbuild-fix-css-links.mjs && node scripts/check-referral-links.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "check": "astro check",
@@ -19,11 +19,13 @@
     "audit:routes": "node scripts/audit-routes.mjs",
     "seo:audit": "node scripts/audit-metadata.mjs",
     "seo:gsc": "node scripts/search-console-report.mjs",
+    "seo:gsc:compare": "node scripts/search-console-report.mjs --compare",
     "llms:generate": "node scripts/generate-llms-txt.mjs",
     "reports:generate": "node scripts/generate-reports.mjs",
     "downloads:template": "node scripts/generate-download-template.mjs",
     "downloads:import": "node scripts/import-download-urls.mjs",
-    "pipeline": "npm run downloads:import && npm run registry:build && npm run images:optimize && npm run content:generate && node scripts/generate-blog-drafts.mjs && npm run llms:generate && npm run reports:generate"
+    "pipeline": "npm run downloads:import && npm run registry:build && npm run images:optimize && npm run content:generate && node scripts/generate-blog-drafts.mjs && npm run llms:generate && npm run reports:generate",
+    "seo:recovery:pull": "node seo-recovery/scripts/gsc-forensics.mjs --inspect && node seo-recovery/scripts/build-affected-csvs.mjs && node seo-recovery/scripts/ga4-pull.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.6.0",

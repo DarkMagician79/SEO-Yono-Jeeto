@@ -1,0 +1,25 @@
+
+## 02 — Google algorithm research (accessed 2026-12-01)
+- https://status.search.google.com/summary
+- https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history
+- https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc (November 2026 core update)
+- https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X (December 2026 core update preannouncement)
+- https://developers.google.com/search/updates/ranking (301 -> dashboard ranking history)
+- https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops
+- https://developers.google.com/search/docs/essentials/spam-policies
+- https://support.google.com/webmasters/answer/6211453 (Search Console data anomalies)
+- https://seroundtable.com/google-november-2026-core-update-ranking-volatility-42543.html
+- https://www.seroundtable.com/google-november-2026-core-update-42504.html
+- https://seroundtable.com/google-search-ranking-volatility-november-9th-42486.html
+- https://www.seroundtable.com/google-search-ranking-volatility-chatter-october-20-21-42347.html
+- https://seroundtable.com/google-search-ranking-volatility-heated-42373.html
+- https://seroundtable.com/google-search-console-performance-report-delayed-42271.html
+- https://www.seroundtable.com/category/google-updates
+- https://www.indiacode.nic.in/bitstream/123456789/22148/1/a2025-32.pdf (Online Gaming Act 2025)
+- https://www.gambling.com/in/news/india-orders-app-stores-and-banks-to-cut-off-online-money-games-as-site-blocks-near-8-400
+- https://agbrief.com/news/india/15/01/2026/google-india-bans-rummy-fantasy-sports-advertising-from-january-21st/
+- https://www.goodreturns.in/news/online-gaming-gst-crackdown-google-to-block-6-gambling-sites-including-mgm91-247majestic-in-36-hou-1448753.html
+- https://www.businesstoday.in/technology/story/govt-blocks-300-betting-gambling-websites-and-apps-in-fresh-crackdown-521653-2026-03-20
+- https://www.yogonet.com/international/news/2026/01/20/117230-india-shuts-242-illegal-betting-and-gambling-websites-under-online-gaming-law
+- https://www.thestar.com.my/news/world/2026/11/11/exclusive-india-ordered-website-takedowns-on-fake-court-orders-reuters-finds-police-launch-probe
+- https://sigma.world/news/indian-authority-flags-6-gambling-sites-asks-google-to-act/ (FETCH FAILED: HTTP 403)

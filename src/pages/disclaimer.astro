@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { breadcrumbSchema } from '../utils/schema';
 import { canonicalUrl } from '../utils/seo';
 
-const lastUpdated = '14 November 2026';
+const lastUpdated = '1 December 2026';
 const jsonLd = [
   breadcrumbSchema([
     { name: 'Home', url: canonicalUrl('/') },
@@ -42,16 +42,17 @@ const jsonLd = [
       <h2>Not financial, legal, or gambling advice</h2>
       <p>
         Nothing on this site is financial, legal, or gambling advice. Several apps referenced here may involve
-        real-money gameplay; the legality of real-money gaming varies by country and, within India, by state and by
-        game type (for example, rules for skill-based games like rummy differ from chance-based games). Confirm the
-        legal status of any app in your own location before using it, and play responsibly.
+        real-money gameplay; India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money
+        games, whether based on skill or chance, and other countries have their own rules. Confirm the legal status of
+        any app in your own location before using it. This site is intended for adults (18+).
       </p>
 
       <h2>No download hosting</h2>
       <p>
-        We do not host or distribute APK files. Where a download is shown as "verified," it links to an external source
-        we checked on a specific date; where it is not, the button is intentionally non-functional rather than pointing
-        to a guess. Read our <a href="/blog/verify-apk-download-source/">APK source verification guide</a> before
+        We do not host or distribute APK files. Download buttons open referral links that were supplied to this
+        directory; we have not independently verified who operates the destination sites (see our
+        <a href="/referral-disclosure/">referral disclosure</a>). Where no link has been supplied, the button is
+        intentionally non-functional rather than pointing to a guess. Read our <a href="/blog/verify-apk-download-source/">APK source verification guide</a> before
         installing anything.
       </p>
 
