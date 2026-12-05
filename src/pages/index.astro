@@ -17,6 +17,7 @@ const directoryApps = mergedApps.map((app) => ({
   downloadUrl: app.downloadUrl,
   logoSrc: app.logoSrc,
   logoSrcset: app.logoSrcset,
+  pinned: app.pinned,
 }));
 
 const blogPosts = (await getCollection('blog', ({ data }) => data.status === 'published'))

@@ -14,6 +14,8 @@ export interface AppRegistryEntry {
   logoAltArt: { sourceFile: string } | null;
   sharedArtworkWith: string[];
   identity: { status: string; rawStatus: string };
+  /** Shown first in the homepage directory under the default A-Z sort. */
+  pinned?: boolean;
   keyword: Record<string, unknown>;
   download: {
     status: DownloadStatus;
@@ -58,6 +60,7 @@ export interface MergedApp {
   downloadSourceType: AppRegistryEntry['download']['sourceType'];
   downloadNotes: string;
   identityStatus: string;
+  pinned: boolean;
   content: CollectionEntry<'apps'>;
 }
 
@@ -82,6 +85,7 @@ export async function getMergedApps(): Promise<MergedApp[]> {
         downloadSourceType: regEntry.download.sourceType,
         downloadNotes: regEntry.download.notes,
         identityStatus: regEntry.identity.rawStatus,
+        pinned: regEntry.pinned === true,
         content,
       };
       return merged;

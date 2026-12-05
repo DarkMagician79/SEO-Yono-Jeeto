@@ -11,9 +11,10 @@ interface Props {
   downloadUrl: string | null;
   logoSrc: string | null;
   logoSrcset?: string | null;
+  pinned?: boolean;
 }
 
-const { slug, appName, category, status, downloadStatus, downloadUrl, logoSrc, logoSrcset } = Astro.props;
+const { slug, appName, category, status, downloadStatus, downloadUrl, logoSrc, logoSrcset, pinned = false } = Astro.props;
 ---
 
 <li
@@ -21,6 +22,7 @@ const { slug, appName, category, status, downloadStatus, downloadUrl, logoSrc, l
   data-name={appName.toLowerCase()}
   data-category={category.toLowerCase()}
   data-slug={slug}
+  data-pinned={pinned ? 'true' : undefined}
 >
   <a href={`/${slug}/`} class="app-card__media shrink-0" aria-hidden="true" tabindex="-1">
     {logoSrc ? (

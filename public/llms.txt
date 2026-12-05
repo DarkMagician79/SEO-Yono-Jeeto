@@ -55,6 +55,7 @@ This file is optional discovery documentation for AI crawlers/assistants. It is 
 - [Spin Lucky](https://yonojeetogame.com/spin-lucky/): Spin Lucky (Spin): the one listing found, on apkmody.com, says no version is available; Lucky Wheel Random Draw and Lucky Hero are different apps.
 - [Spin Rummy](https://yonojeetogame.com/spin-rummy/): Spin Rummy (Rummy): 13-card rummy app whose results repeat unverified "end-to-end encryption" and "official partner" claims; no checkable developer found.
 - [Spin Winner](https://yonojeetogame.com/spin-winner/): Spin Winner (Spin): an aggregator credits it to "Krishna Aslam Prabhakar" with about 6.5M installs, unconfirmed. It is not Spin Win or Spin 2 Win.
+- [Spindost](https://yonojeetogame.com/spindost/): Spindost is listed in the YONO JEETO directory. Its developer is not yet verified; see what is known, how the download link works and what to check first.
 - [Top Rummy](https://yonojeetogame.com/top-rummy/): Top Rummy (Rummy): the logo says "You only need one games app," yet no official site matched it and the listings found disagreed on ratings and installs.
 - [VIP Rummy](https://yonojeetogame.com/vip-rummy/): VIP Rummy (Rummy): no developer found for this exact name. The similar "VIP Games: Card & Board Online" on the App Store is a different, unlinked product.
 - [Winrummy](https://yonojeetogame.com/win-rummy/): Several apps share the name Win Rummy. See what Google Play listings and APK pages say, how 13-card rummy works, and what to check before you install.

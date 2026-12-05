@@ -13,6 +13,7 @@ export interface DirectoryApp {
   downloadUrl: string | null;
   logoSrc: string | null;
   logoSrcset?: string | null;
+  pinned?: boolean;
 }
 
 interface Props {
@@ -85,6 +86,7 @@ const categories = [...new Set(apps.map((a) => a.category))].sort();
         downloadUrl={app.downloadUrl}
         logoSrc={app.logoSrc}
         logoSrcset={app.logoSrcset}
+        pinned={app.pinned}
       />
     ))}
   </ul>
@@ -154,6 +156,11 @@ const categories = [...new Set(apps.map((a) => a.category))].sort();
           const c = (a.dataset.category ?? '').localeCompare(b.dataset.category ?? '');
           if (c !== 0) return c;
           return (a.dataset.name ?? '').localeCompare(b.dataset.name ?? '');
+        }
+        if (mode === 'name-asc') {
+          // Pinned listings lead the default view; explicit sorts stay purely alphabetical.
+          const p = Number(b.dataset.pinned === 'true') - Number(a.dataset.pinned === 'true');
+          if (p !== 0) return p;
         }
         const cmp = (a.dataset.name ?? '').localeCompare(b.dataset.name ?? '');
         return mode === 'name-desc' ? -cmp : cmp;
