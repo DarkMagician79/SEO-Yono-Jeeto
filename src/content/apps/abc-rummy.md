@@ -8,7 +8,7 @@ leadAnswer: "ABC Rummy is a 13-card rummy app whose search results contradict ea
 features: []
 platformNotes: "This listing's Android version, storage, and permission requirements haven't been independently verified. Treat the figures shown on whichever install screen or store listing you install from as the only reliable source."
 safetyNotes: "Independent research into ABC Rummy's official source found no single verifiable developer, and the results that did turn up gave contradictory distribution advice — some pointing to Google Play, others claiming it's sideload-only. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified. Before installing any app using this name, verify the developer name shown on its own Play Store listing rather than relying on a search result."
-installationNotes: "The Download button opens a link supplied to this directory that hasn't been independently verified, and no step-by-step install guide is published for this listing. If you find a specific ABC Rummy app you trust: verify its developer name against the Play Store, check what permissions it requests, and treat any sideloaded APK source with extra caution until you can confirm it's genuine."
+installationNotes: "If you find a specific ABC Rummy app you trust: verify its developer name against the Play Store, check what permissions it requests, and treat any sideloaded APK source with extra caution until you can confirm it's genuine."
 additionalFacts:
   - label: "Game type"
     value: "13-card Indian Rummy (name pattern, not a confirmed single app)"
@@ -21,14 +21,14 @@ additionalFacts:
 faqs:
   - question: "How is a 13-card Rummy hand declared?"
     answer: "A valid declaration needs at least two sequences, with at least one of them a \"pure\" sequence containing no joker. Any remaining cards must form additional sequences or sets (three or four same-rank cards, different suits). If you can't meet that before an opponent does, your unmatched cards count as penalty points — the exact scoring scale varies by app and table type."
-  - question: "Where does the Download button go?"
-    answer: "It opens an external link supplied to YONO JEETO for ABC Rummy, in a new tab. We haven't verified who runs that site; see Safety & security for what our research found. Check the developer name and permissions on your device's install screen before installing."
   - question: "Is ABC Rummy on Google Play or not?"
     answer: "We found conflicting claims. Some sources say it's excluded from Google Play as a real-money game and must be sideloaded; others say to install it from Google Play directly. Check the Play Store yourself and verify the developer name shown before trusting either claim."
   - question: "Are SourceForge or FileHippo official ABC Rummy sources?"
     answer: "No. Those two results turned up in search but are generic Android-app link aggregators, not pages specific to this app or its actual developer."
 relatedApps: ["vip-rummy","a-cash-rummy","boss-rummy","game-rummy"]
 relatedArticles:
+  - title: "13-Card Indian Rummy Rules: Sequences, Jokers and Scoring"
+    url: "/blog/indian-rummy-rules/"
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"
   - title: "9 Warning Signs on a Game-App Download Page"
@@ -36,7 +36,7 @@ relatedArticles:
 researchRefs:
   - label: "Search for ABC Rummy official website/download — conflicting distribution claims, no verifiable publisher found"
     checkedAt: "2026-11-13"
-reviewerNote: "Live research performed 2026-11-13: a targeted search for ABC Rummy's official website and download source. Results directly contradicted each other on basic distribution facts (Play Store vs. sideload-only) and named no checkable developer. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
+reviewerNote: "Live research performed 2026-11-13: a targeted search for ABC Rummy's official website and download source. Results directly contradicted each other on basic distribution facts (Play Store vs. sideload-only) and named no checkable developer."
 verifiedAt: "2026-11-13"
 seoTitle: "ABC Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "ABC Rummy: search results disagree on whether it is on Google Play or sideload-only, and no developer was verified as of 2026-11-13. Rummy rules included."

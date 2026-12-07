@@ -7,7 +7,7 @@ status: published
 leadAnswer: "Winrummy is a rummy app in the YONO JEETO directory, but the name matches several unrelated apps: on 23 November 2026, two Google Play listings titled \"Win Rummy\" differed in content, and third-party sites described more. Its Download button opens a supplied, unverified link."
 features: []
 platformNotes: "Android version, storage size and permission requirements haven't been confirmed for this listing. Third-party pages that discuss \"Win Rummy\" cite different version numbers (from 1.1.6 to 5.1.8) and file sizes of roughly 45 to 61 MB, so none of those figures can be relied on. Check the figures on your device's install screen or the store listing you install from."
-safetyNotes: "As of 2026-11-23, searches for \"Winrummy\" and \"Win Rummy\" did not identify one developer or one official source for this listing. Two different Google Play listings carry the title \"Win Rummy\", one describing virtual coins with no cash value and another rated adults-only 18+ under the Casino category, so the name alone does not identify an app. Third-party APK pages disagree on version, file size and developer, and several look like affiliate sites whose download buttons lead to different domains. The Download button here uses a link supplied to this directory, and its operator hasn't been independently verified."
+safetyNotes: "As of 2026-11-23, searches for \"Winrummy\" and \"Win Rummy\" did not identify one developer or one official source for this listing. Two different Google Play listings carry the title \"Win Rummy\", one describing virtual coins with no cash value and another rated adults-only 18+ under the Casino category, so the name alone does not identify an app. Third-party APK pages disagree on version, file size and developer, and several look like affiliate sites whose download buttons lead to different domains."
 installationNotes: "The Download button opens a link supplied to this directory in a new tab on an external site; no step-by-step install guide is published for this listing. If Android asks to allow installs from your browser, do that only after you have checked who the developer is. Compare the developer name on the install screen with the sources you trust, review the permissions requested, and don't enter payment details until any real-money terms have been confirmed independently."
 additionalFacts:
   - label: "Game type"
@@ -27,14 +27,14 @@ faqs:
     answer: "Not necessarily. Searches on 23 November 2026 found at least two separate Google Play listings titled \"Win Rummy\" (packages com.vtech.winrummy and com.game.winrummy) that describe different content. Nothing found links this directory's download link to either one."
   - question: "Does Winrummy use real money?"
     answer: "That isn't established for this listing. One similarly named Google Play listing says its coins have no real-world cash value, another is rated 18+ under Casino and mentions redeemable coins, and third-party pages advertise sign-up bonuses that vary from about ₹41 to ₹1000. Treat those bonus figures as unconfirmed marketing claims."
-  - question: "Where does the Download button go?"
-    answer: "It opens an external link supplied to YONO JEETO for Winrummy, in a new tab. We haven't verified who runs that site; see Safety & security for what our research found. Check the developer name and permissions on your device's install screen before installing."
   - question: "What is a pure sequence in 13-card rummy?"
     answer: "A pure sequence is three or more consecutive cards of the same suit with no joker. In the standard format a hand needs at least two sequences, at least one of them pure, before it can be declared."
   - question: "What should I check before installing a rummy app from an APK link?"
     answer: "Check the developer name on the install screen, the permissions requested and the content rating, and avoid entering payment details until real-money terms are confirmed independently. An APK installed outside an app store skips the checks that a store performs."
 relatedApps: ["abc-rummy","boss-rummy","vip-rummy","top-rummy"]
 relatedArticles:
+  - title: "13-Card Indian Rummy Rules: Sequences, Jokers and Scoring"
+    url: "/blog/indian-rummy-rules/"
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"
   - title: "9 Warning Signs on a Game-App Download Page"
@@ -53,7 +53,7 @@ researchRefs:
     checkedAt: "2026-11-23"
   - label: "Third-party \"Win Rummy\" APK page citing version 5.1.8 and a Yono association, which conflicts with other pages"
     checkedAt: "2026-11-23"
-reviewerNote: "Live research performed 2026-11-23: web searches for \"Winrummy\" and \"Win Rummy\" returned two differently described Google Play listings titled \"Win Rummy\", an AppBrain page for a separately named \"RummyWin\" app, and several third-party APK pages that disagree on version, size and developer. No single developer or official source for this listing could be identified. The Download button uses a link supplied to this directory and is not independently verified. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
+reviewerNote: "Live research performed 2026-11-23: web searches for \"Winrummy\" and \"Win Rummy\" returned two differently described Google Play listings titled \"Win Rummy\", an AppBrain page for a separately named \"RummyWin\" app, and several third-party APK pages that disagree on version, size and developer. No single developer or official source for this listing could be identified. The Download button uses a link supplied to this directory and is not independently verified."
 verifiedAt: "2026-11-23"
 seoTitle: "Winrummy: Which App Is It? Rules, Safety & Download"
 seoDescription: "Several apps share the name Win Rummy. See what Google Play listings and APK pages say, how 13-card rummy works, and what to check before you install."

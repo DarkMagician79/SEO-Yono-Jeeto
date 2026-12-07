@@ -7,8 +7,8 @@ status: published
 leadAnswer: "789 Jackpot is a jackpot-style slot app with no checkable developer as of the 2026-11-13 check. The only specific listing, on apkmody.com, offered an original and a modified \"MOD\" version, both unavailable. Other results were templated pages that renamed it \"789 bet\" and \"789p\"."
 features: []
 platformNotes: "Android version, storage size, and permission requirements haven't been independently confirmed for this listing. Always check the specifics shown on your device's install screen or the store listing before installing."
-safetyNotes: "No checkable developer was found for 789 Jackpot. One third-party site (apkmody.com) listed both an original and a \"MOD\" (modified) version of the app but stated neither was currently available to download — modified APKs carry meaningfully higher risk since they're altered by someone other than the original developer. The remaining results were templated spam pages spread across government and university subdomains in several countries, using inconsistent app names such as \"789 bet\" and \"789p.\" The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
-installationNotes: "The Download button opens a link supplied to this directory that hasn't been independently verified, and no step-by-step install guide is published for this listing. If you come across a \"MOD\" or modified version of this app anywhere, treat it as materially higher risk than an unmodified release — you have no way to know what was changed. Check the exact developer name and permissions on any listing you consider, and don't enter payment details until real-money claims are independently confirmed."
+safetyNotes: "No checkable developer was found for 789 Jackpot. One third-party site (apkmody.com) listed both an original and a \"MOD\" (modified) version of the app but stated neither was currently available to download — modified APKs carry meaningfully higher risk since they're altered by someone other than the original developer. The remaining results were templated spam pages spread across government and university subdomains in several countries, using inconsistent app names such as \"789 bet\" and \"789p.\""
+installationNotes: "If you come across a \"MOD\" or modified version of this app anywhere, treat it as materially higher risk than an unmodified release — you have no way to know what was changed. Check the exact developer name and permissions on any listing you consider, and don't enter payment details until real-money claims are independently confirmed."
 additionalFacts:
   - label: "Game type"
     value: "Slot-style app, jackpot framing (category listing; no confirmed single source)"
@@ -21,8 +21,6 @@ additionalFacts:
 faqs:
   - question: "How do jackpot-style slot apps usually work?"
     answer: "Most jackpot-themed slot apps work like standard slot machines — a fixed set of reels spins and stops on symbols, with matching combinations across paylines producing a win — but add a jackpot pool that grows or pays out under specific conditions. Whether that pool uses virtual coins or real money varies by app, so confirm it on the specific listing before installing."
-  - question: "Where does the Download button go?"
-    answer: "It opens an external link supplied to YONO JEETO for 789 Jackpot, in a new tab. We haven't verified who runs that site; see Safety & security for what our research found. Check the developer name and permissions on your device's install screen before installing."
   - question: "What's the risk with a \"MOD\" APK specifically?"
     answer: "A modified APK has been altered by someone other than the original developer — you have no way to know what was changed, and modifications can include hidden malicious behavior. Treat any \"MOD\" or \"modded\" APK as a materially higher risk than an unmodified release from a verified source."
   - question: "What do the inconsistent names like '789 bet' and '789p' suggest?"
@@ -36,7 +34,7 @@ relatedArticles:
 researchRefs:
   - label: "Search for 789 Jackpot official website/download — no checkable developer; third-party APK/MOD listing with no version currently available; spam spread across multi-country government/university subdomains"
     checkedAt: "2026-11-13"
-reviewerNote: "Live research performed 2026-11-13: a targeted search for 789 Jackpot's official website and download source. No checkable developer emerged. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
+reviewerNote: "Live research performed 2026-11-13: a targeted search for 789 Jackpot's official website and download source. No checkable developer emerged."
 verifiedAt: "2026-11-13"
 seoTitle: "789 Jackpot Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "789 Jackpot slots: apkmody.com listed an original and a \"MOD\" version, both unavailable on 2026-11-13, and spam pages renamed it \"789 bet\" and \"789p\"."

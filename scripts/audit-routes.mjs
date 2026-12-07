@@ -35,7 +35,7 @@ const posts = readAllFrontmatter(path.join(ROOT, 'src/content/blog'));
 
 const results = { missingHtml: [], wrongRobots: [], sitemapLeaks: [] };
 
-function checkPage(routePath, slug, status, label) {
+function checkPage(routePath, slug, status, label, hidden = false) {
   const htmlPath = path.join(DIST, routePath.replace(/^\//, ''), 'index.html');
   if (!existsSync(htmlPath)) {
     results.missingHtml.push(`${label} "${slug}" — expected ${htmlPath}`);
@@ -43,7 +43,7 @@ function checkPage(routePath, slug, status, label) {
   }
   const html = readFileSync(htmlPath, 'utf-8');
   const hasNoindex = /name="robots"\s+content="noindex/.test(html);
-  const shouldBeNoindex = status !== 'published';
+  const shouldBeNoindex = status !== 'published' || hidden;
   if (hasNoindex !== shouldBeNoindex) {
     results.wrongRobots.push(
       `${label} "${slug}" status=${status}: expected noindex=${shouldBeNoindex}, found noindex=${hasNoindex}`
@@ -52,7 +52,7 @@ function checkPage(routePath, slug, status, label) {
 }
 
 for (const app of apps) {
-  checkPage(`/${app.data.slug || app.slug}/`, app.data.slug || app.slug, app.data.status, 'App');
+  checkPage(`/${app.data.slug || app.slug}/`, app.data.slug || app.slug, app.data.status, 'App', String(app.data.noindex) === 'true');
 }
 for (const post of posts) {
   checkPage(`/blog/${post.slug}/`, post.slug, post.data.status, 'Blog post');
@@ -67,7 +67,7 @@ const sitemapPath = path.join(DIST, 'sitemap-0.xml');
 if (existsSync(sitemapPath)) {
   const sitemapXml = readFileSync(sitemapPath, 'utf-8');
   const draftRoutes = [
-    ...apps.filter((a) => a.data.status !== 'published').map((a) => `/${a.data.slug || a.slug}/`),
+    ...apps.filter((a) => a.data.status !== 'published' || String(a.data.noindex) === 'true').map((a) => `/${a.data.slug || a.slug}/`),
     ...posts.filter((p) => p.data.status !== 'published').map((p) => `/blog/${p.slug}/`),
   ];
   for (const route of draftRoutes) {

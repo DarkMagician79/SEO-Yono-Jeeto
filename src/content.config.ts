@@ -41,6 +41,12 @@ const apps = defineCollection({
      *    publishing an honest informational page.
      */
     status: z.enum(['draft', 'review', 'published']),
+    /**
+     * Hide a published page from search only: adds robots noindex and drops it
+     * from the sitemap and llms.txt, but the page and its directory card stay
+     * public with no "preview" banner. For listings with nothing verifiable.
+     */
+    noindex: z.boolean().default(false),
     leadAnswer: z.string(),
     features: z.array(z.string()).default([]),
     platformNotes: z.string().optional(),

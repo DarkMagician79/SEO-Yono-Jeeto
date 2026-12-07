@@ -8,7 +8,7 @@ leadAnswer: "Yono Games is one specific Android app name, separate from YONO JEE
 features: []
 platformNotes: "System requirements for this exact listing aren't confirmed yet: minimum Android version, storage footprint, and requested permissions all vary by source. Check them on your device's install screen or the store listing you install from."
 safetyNotes: "A direct fetch of yonogames.com (checked 2026-11-13) found content substantially copied from an unrelated product called \"Gamezy\" (including a file literally named gamezy-latest.apk), a fake \"Wait For Apk... 0% Downloaded\" progress animation, an unverified \"ISO Certified Company\" badge with no certificate shown, and large guaranteed-payout claims (\"Rs 100,000 Bonus,\" \"Win Upto ₹5 Crores Daily\"). These are recognized red flags for a low-quality or fraudulent lead-generation site, not confirmation of a legitimate publisher — do not enter payment or account details there. Separately, Google Play hosts a different, unrelated app also named \"Yono Games\" from another developer, describing a coin-and-rewards mini-game hub. Neither source is treated as verified, so treat the supplied download link with extra caution."
-installationNotes: "The Download button opens a link supplied to this directory that hasn't been independently verified, and no step-by-step install guide is published for this listing. Given the specific red flags found on the most prominent \"Yono Games\" website, be especially cautious: don't enter payment or account details on a site matching the pattern described in Safety & security, and verify any app's exact developer name on its own Play Store listing before installing."
+installationNotes: "Given the specific red flags found on the most prominent \"Yono Games\" website, be especially cautious: don't enter payment or account details on a site matching the pattern described in Safety & security, and verify any app's exact developer name on its own Play Store listing before installing."
 additionalFacts:
   - label: "Game type"
     value: "Multi-game arcade hub (name pattern, not a confirmed single app)"
@@ -21,8 +21,6 @@ faqs:
     answer: "No. This page is about one specific Android app that happens to use the name \"Yono Games.\" YONO JEETO is this directory site, which covers many different \"Yono\"-style apps as a category — they are not the same thing."
   - question: "Is yonogames.com the official site for the Yono Games app in this directory?"
     answer: "We can't confirm that, and the evidence we found argues against treating it as trustworthy: the site reuses marketing copy from an unrelated product (Gamezy), shows a fake download-progress animation, and makes large guaranteed-payout claims. We are not linking to it as a download source."
-  - question: "Where does the Download button go?"
-    answer: "It opens an external link supplied to YONO JEETO for Yono Games, in a new tab. We haven't verified who runs that site; see Safety & security for what our research found. Check the developer name and permissions on your device's install screen before installing."
   - question: "What should I do if I already installed an app from a Yono Games-branded site?"
     answer: "Review what permissions it requested, avoid entering further payment details until you've independently verified the publisher, and consider uninstalling it if you can't confirm who built it. If you shared payment information, monitor your account and consider contacting your bank."
 relatedApps: ["jaiho-arcade","maha-games","yono-arcade"]
@@ -39,7 +37,7 @@ researchRefs:
     checkedAt: "2026-11-13"
   - label: "Google Play search for \"Yono Games\" — separate, unrelated listing (com.pre.rewards.yono.games) from a different developer"
     checkedAt: "2026-11-13"
-reviewerNote: "Live research performed 2026-11-13: direct fetches of yonogames.com and www.yonogames.com, plus a Google Play search for \"Yono Games.\" This produced concrete evidence that the most prominent self-described \"official\" site for this name shows multiple hallmarks of a low-quality or fraudulent lead-generation page. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
+reviewerNote: "Live research performed 2026-11-13: direct fetches of yonogames.com and www.yonogames.com, plus a Google Play search for \"Yono Games.\" This produced concrete evidence that the most prominent self-described \"official\" site for this name shows multiple hallmarks of a low-quality or fraudulent lead-generation page."
 verifiedAt: "2026-11-13"
 seoTitle: "Yono Games Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Yono Games (Arcade): yonogames.com copied content from \"Gamezy,\" shows a fake download bar and big payout claims. A separate, unrelated Play app uses the name."

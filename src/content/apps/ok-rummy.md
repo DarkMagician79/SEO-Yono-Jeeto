@@ -7,8 +7,8 @@ status: published
 leadAnswer: "OK Rummy is a 13-card Indian Rummy listing with no checkable developer as of the 2026-11-13 search. One same-named result, a SourceForge page titled \"What is OK Rummy?\", describes an unrelated Android app-discovery utility, so it is not used as information about this app. The Download button opens a link supplied to the directory that has not been independently verified."
 features: []
 platformNotes: "Specific Android version, storage, and permission requirements for this listing aren't established yet. Check the requirements shown on the Play Store listing you install from before proceeding."
-safetyNotes: "No checkable developer was found for OK Rummy. One distinct search result, a SourceForge page titled \"What is OK Rummy?,\" actually describes a general-purpose Android app-discovery utility rather than a rummy card game — a specific, checkable mismatch, and a reason not to treat that page as information about this listing. The Download button uses a link supplied to this directory, and its operator hasn't been independently verified."
-installationNotes: "The Download button opens a link supplied to this directory that hasn't been independently verified, and no step-by-step install guide is published for this listing. If you already have an OK Rummy app you trust: check its exact developer name on the Play Store, review requested permissions before installing, avoid sideloaded APKs from unfamiliar mirror sites, and confirm any real-money claims independently before entering payment details."
+safetyNotes: "No checkable developer was found for OK Rummy. One distinct search result, a SourceForge page titled \"What is OK Rummy?,\" actually describes a general-purpose Android app-discovery utility rather than a rummy card game — a specific, checkable mismatch, and a reason not to treat that page as information about this listing."
+installationNotes: "If you already have an OK Rummy app you trust: check its exact developer name on the Play Store, review requested permissions before installing, avoid sideloaded APKs from unfamiliar mirror sites, and confirm any real-money claims independently before entering payment details."
 additionalFacts:
   - label: "Game type"
     value: "13-card Indian Rummy"
@@ -19,14 +19,14 @@ additionalFacts:
 faqs:
   - question: "What's the difference between a pure and impure sequence?"
     answer: "A pure sequence is three or more consecutive cards of the same suit with no joker used — for example 4-5-6 of hearts. An impure sequence is the same idea but with a joker standing in for one missing card. A valid declaration needs at least one pure sequence; relying only on impure ones won't count."
-  - question: "Where does the Download button go?"
-    answer: "It opens an external link supplied to YONO JEETO for OK Rummy, in a new tab. We haven't verified who runs that site; see Safety & security for what our research found. Check the developer name and permissions on your device's install screen before installing."
   - question: "Is the SourceForge 'OK Rummy' page about this app?"
     answer: "No — that page describes a general Android app-discovery utility, not a rummy card game. It appears to share the name by coincidence rather than being connected to the logo tracked here."
   - question: "What should I do if a search result doesn't match what I'm looking for?"
     answer: "Treat the mismatch as a sign to search again more specifically, ideally directly on the Play Store, rather than trusting a result that doesn't actually describe the product you're after."
 relatedApps: ["vip-rummy","a-cash-rummy","abc-rummy","boss-rummy"]
 relatedArticles:
+  - title: "13-Card Indian Rummy Rules: Sequences, Jokers and Scoring"
+    url: "/blog/indian-rummy-rules/"
   - title: "9 Warning Signs on a Game-App Download Page"
     url: "/blog/spot-a-fake-game-app-website/"
   - title: "How to tell if an APK download source is safe"
@@ -34,7 +34,7 @@ relatedArticles:
 researchRefs:
   - label: "Search for OK Rummy official website/download — no checkable developer; one distinct result describes an unrelated Android utility app, not a rummy game"
     checkedAt: "2026-11-13"
-reviewerNote: "Live research performed 2026-11-13. No checkable developer; one result was a name-collision with an unrelated utility app. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
+reviewerNote: "Live research performed 2026-11-13. No checkable developer; one result was a name-collision with an unrelated utility app."
 verifiedAt: "2026-11-13"
 seoTitle: "OK Rummy Rules, Download & Safety Check | YONO JEETO"
 seoDescription: "OK Rummy has no checkable developer, and a same-named SourceForge page covers an unrelated Android utility, not a card game. Rummy, checked 2026-11-13."

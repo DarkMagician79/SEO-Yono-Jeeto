@@ -38,7 +38,7 @@ function collectPublished(dir, urlPrefix, slugFromFilename) {
   for (const file of files) {
     const raw = readFileSync(path.join(dir, file), 'utf-8');
     const data = parseFrontmatter(raw);
-    if (data.status !== 'published') continue;
+    if (data.status !== 'published' || String(data.noindex) === 'true') continue;
     const slug = slugFromFilename ? file.replace(/\.md$/, '') : data.slug;
     out.push({
       title: data.title || data.appName || slug,

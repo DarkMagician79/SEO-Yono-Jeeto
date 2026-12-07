@@ -22,7 +22,7 @@ function nonPublishedRoutes() {
   const appsDir = path.join(ROOT, 'src/content/apps');
   for (const file of readdirSync(appsDir).filter((f) => f.endsWith('.md'))) {
     const { data } = readFrontmatter(path.join(appsDir, file));
-    if (data.status !== 'published') {
+    if (data.status !== 'published' || String(data.noindex) === 'true') {
       routes.add(`/${data.slug || file.replace(/\.md$/, '')}/`);
     }
   }

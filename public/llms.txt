@@ -7,7 +7,7 @@ This file is optional discovery documentation for AI crawlers/assistants. It is 
 ## App directory (verified)
 
 - [101Z](https://yonojeetogame.com/101z/): 101Z slots: no verifiable publisher found on 2026-11-13, and zigya.com files it under "All Yono Games" while denying any SBI or YONO by SBI link.
-- [123 Rummy](https://yonojeetogame.com/123-rummy/): 123 Rummy: no verifiable developer found on 2026-11-17. Results were templated rummy guides on unrelated university and corporate domains pushing APKs.
+- [123 Rummy](https://yonojeetogame.com/123-rummy/): 123 Rummy's website advertises real-money games, names no verifiable operator, and shares 94% of its text with Yono Arcade's site. Checked 2026-12-07.
 - [567 Slots](https://yonojeetogame.com/567-slots/): 567 Slots: only third-party APK hosts found, liteapks.com (~45.4MB, outside Google Play) and apkmody.com (no version). No developer channel as of 2026-11-13.
 - [789 Jackpot](https://yonojeetogame.com/789-jackpot/): 789 Jackpot slots: apkmody.com listed an original and a "MOD" version, both unavailable on 2026-11-13, and spam pages renamed it "789 bet" and "789p".
 - [Cash Rummy](https://yonojeetogame.com/a-cash-rummy/): Cash Rummy: no official site matches this exact name as of 2026-11-13. Rummyprime and RummyCulture have real sites but are different, unrelated rummy apps.
@@ -36,7 +36,6 @@ This file is optional discovery documentation for AI crawlers/assistants. It is 
 - [Maha Games](https://yonojeetogame.com/maha-games/): Maha Games is an Arcade listing that zigya.com calls a skill-games hub. Its only candidate domain, mahagame.app, comes from a user profile and is unconfirmed.
 - [Max Rummy](https://yonojeetogame.com/max-rummy/): Max Rummy is a 13-card Rummy app: one aggregator names operator "Allyonoguru" and a direct-APK release, but neither is confirmed. Checked 2026-11-13.
 - [MBM Bet](https://yonojeetogame.com/mbm-bet/): MBM Bet betting app: no licensed operator or confirmed website turned up in 2026-11-13 research. Why its download link is unverified and what to check first.
-- [Neta VIP](https://yonojeetogame.com/neta-vip/): Neta VIP is a Teen Patti listing with almost no verifiable footprint: the 2026-11-13 search found no developer, website or domain, only keyword-stuffed pages.
 - [OK Rummy](https://yonojeetogame.com/ok-rummy/): OK Rummy has no checkable developer, and a same-named SourceForge page covers an unrelated Android utility, not a card game. Rummy, checked 2026-11-13.
 - [Rumble Rummy](https://yonojeetogame.com/rumble-rummy/): Rumble Rummy: the only candidate site, rumblerummyx.com, was named by an SEO-style HackMD page, so it stays unverified. 13-card Rummy, checked 2026-11-13.
 - [Rummy 91](https://yonojeetogame.com/rummy-91/): Rummy 91 is shared by 4+ unrelated Google Play apps, and its claimed official site, rummy-91in.com, failed to resolve on 2026-11-13. Rummy name-collision notes.
@@ -45,7 +44,6 @@ This file is optional discovery documentation for AI crawlers/assistants. It is 
 - [Rummy 888](https://yonojeetogame.com/rummy888/): Rummy 888: sources conflict on Google Play versus sideload-only, and welcome-bonus and promo-code claims are unverified. Rummy notes, checked 2026-11-13.
 - [Rush Gala](https://yonojeetogame.com/rush-gala/): Rush Gala is listed in the YONO JEETO directory. Its developer is not yet verified; see what is known, how the download link works and what to check first.
 - [Saga Slots](https://yonojeetogame.com/saga-slots/): Saga Slots has no exact-name match: nearest are Slots Saga (Microsoft Store) and Jackpot Saga (App Store), neither confirmed. Slots, checked 2026-11-13.
-- [Share Slots](https://yonojeetogame.com/share-slots/): Share Slots (Slots): no search result named this app on 2026-11-13, only Brazilian government-subdomain spam pages and redirects to unrelated slot games.
 - [Slot Spin](https://yonojeetogame.com/slot-spin/): Slot Spin (Slots): the only description found, on zigya.com, calls it an 18+ "skill-based" app and denies any SBI or YONO link; no developer site found.
 - [Slots Winner](https://yonojeetogame.com/slots-winner/): Slots Winner (Slots): an App Store title, Slots Winner™ Jackpot Casino by Vegas Temptations Ltd, is a virtual-coin game but is not confirmed as this app.
 - [Spin 101](https://yonojeetogame.com/spin-101/): Spin 101 (Spin): no exact match found; the closest result, "Spin 101Z", credits developer Gameraftosa via an aggregator, unconfirmed for this app.
@@ -60,7 +58,7 @@ This file is optional discovery documentation for AI crawlers/assistants. It is 
 - [VIP Rummy](https://yonojeetogame.com/vip-rummy/): VIP Rummy (Rummy): no developer found for this exact name. The similar "VIP Games: Card & Board Online" on the App Store is a different, unlinked product.
 - [Winrummy](https://yonojeetogame.com/win-rummy/): Several apps share the name Win Rummy. See what Google Play listings and APK pages say, how 13-card rummy works, and what to check before you install.
 - [Yono 777](https://yonojeetogame.com/yono-777/): Yono 777 (Slots): five-plus unrelated Android apps share this name, and yono777.com redirects to an unverified domain. It is not the SBI YONO banking app.
-- [Yono Arcade](https://yonojeetogame.com/yono-arcade/): Yono Arcade (Arcade): sources conflict on whether it is on Google Play or sideload-only, and none names a developer. It is unrelated to SBI's YONO app.
+- [Yono Arcade](https://yonojeetogame.com/yono-arcade/): Yono Arcade's website advertises real-money games, names no verifiable operator, and shares 94% of its text with 123 Rummy's site. Checked 2026-12-07.
 - [Yono Games](https://yonojeetogame.com/yono-games/): Yono Games (Arcade): yonogames.com copied content from "Gamezy," shows a fake download bar and big payout claims. A separate, unrelated Play app uses the name.
 - [Yono Rummy](https://yonojeetogame.com/yono-rummy/): Yono Rummy (Rummy): eight-plus unrelated Android apps share this name, from virtual-coin games to a listing tied to "Real Money Win." Check the developer first.
 - [Yono Slots](https://yonojeetogame.com/yono-slots/): Yono Slots (Slots): its logo is identical to Yono Games and Yono Rummy, and yonoslots.com was named only by an unrelated social profile. No publisher confirmed.
@@ -69,6 +67,7 @@ This file is optional discovery documentation for AI crawlers/assistants. It is 
 ## Guides & blog
 
 - [Android Installation Blocked: Common Causes and Safe Fixes](https://yonojeetogame.com/blog/android-installation-blocked/): Understand the real reasons Android blocks an APK install (Play Protect, unknown sources, corrupted file, signature mismatch) and how to fix each one.
+- [13-Card Indian Rummy Rules: Sequences, Sets, Jokers and Scoring](https://yonojeetogame.com/blog/indian-rummy-rules/): Plain-language 13-card Indian Rummy rules: pure and impure sequences, sets, wild jokers, how to declare, and points scoring with first and middle drops.
 - [9 Warning Signs on a Game-App Download Page](https://yonojeetogame.com/blog/spot-a-fake-game-app-website/): Concrete, observable red flags for spotting a low-quality or fraudulent game-app download page, drawn from real research — not vague general advice.
 - [Teen Patti Rules for Beginners](https://yonojeetogame.com/blog/teen-patti-rules/): A plain-language explainer of Teen Patti rules, card rankings from Trail to High Card, and common betting terms, based on general published game rules.
 - [How to Tell If an APK Download Source Is Safe](https://yonojeetogame.com/blog/verify-apk-download-source/): Learn concrete, non-technical steps to check whether an Android APK download page is an authentic source before installing, plus red flags to avoid.
