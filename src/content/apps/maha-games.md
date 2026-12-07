@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. One weak, unverified domain lead found. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Maha Games – Game Hub Claims & Safety Notes | YONO JEETO"
+seoTitle: "Maha Games Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Maha Games is an Arcade listing that zigya.com calls a skill-games hub. Its only candidate domain, mahagame.app, comes from a user profile and is unconfirmed."
 ---
 

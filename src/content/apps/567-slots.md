@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for 567 Slots' official website and download source. Only third-party APK file hosts were found, instructing a direct sideload with no developer identified. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "567 Slots – APK Host Sources & Sideload Risks | YONO JEETO"
+seoTitle: "567 Slots Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "567 Slots: only third-party APK hosts found, liteapks.com (~45.4MB, outside Google Play) and apkmody.com (no version). No developer channel as of 2026-11-13."
 ---
 

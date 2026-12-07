@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. One unverified domain lead found via a low-quality SEO profile page. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Rumble Rummy – Unverified Website Lead | YONO JEETO"
+seoTitle: "Rumble Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Rumble Rummy: the only candidate site, rumblerummyx.com, was named by an SEO-style HackMD page, so it stays unverified. 13-card Rummy, checked 2026-11-13."
 ---
 

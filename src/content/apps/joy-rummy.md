@@ -37,7 +37,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. A specific developer name surfaced via a third-party listing but was not independently confirmed. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Joy Rummy – Developer Lead & Safety Notes | YONO JEETO"
+seoTitle: "Joy Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Joy Rummy is a 13-card rummy listing with one unconfirmed lead: a SourceForge page naming ELINKDING WEBIT PRIVATE LIMITED as developer. Read the caveats."
 ---
 

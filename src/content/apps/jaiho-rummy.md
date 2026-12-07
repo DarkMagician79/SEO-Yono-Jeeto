@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho Rummy's official website and download source. No checkable developer emerged; the only specific lead pointed to a non-resolving domain for a differently-named brand. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Jaiho Rummy – Research Findings & Safety Notes | YONO JEETO"
+seoTitle: "Jaiho Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Jaiho Rummy is a 13-card rummy listing with no verified developer. Its search results were university-subdomain spam, and a tie to Jaiho91 is unconfirmed."
 ---
 

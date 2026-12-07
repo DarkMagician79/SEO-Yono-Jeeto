@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; conflicting distribution claims and unverified bonus marketing. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Rummy 888 – Conflicting Distribution Claims | YONO JEETO"
+seoTitle: "Rummy 888: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Rummy 888: sources conflict on Google Play versus sideload-only, and welcome-bonus and promo-code claims are unverified. Rummy notes, checked 2026-11-13."
 ---
 

@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho Slot's official website and download source. No checkable developer emerged, and one result turned out to be for a differently-named, unrelated app. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Jaiho Slot – Wrong-App Risk & Safety Notes | YONO JEETO"
+seoTitle: "Jaiho Slot Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Jaiho Slot is a slots listing with no verified publisher. A search for it returned a download for a different app, JayaSlot. Check the title before installing."
 ---
 

@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for IND Rummy's official website and download source. No checkable developer emerged; sources repeated unverifiable fairness and bonus claims while disagreeing on distribution. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "IND Rummy – Unverified Certified-RNG Claims | YONO JEETO"
+seoTitle: "IND Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "IND Rummy (Rummy): mirror pages claim a certified RNG and fast UPI withdrawals with no auditor named. What is confirmed, plus how declaring works."
 ---
 

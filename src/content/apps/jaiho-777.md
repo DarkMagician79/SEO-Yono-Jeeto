@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho 777's official website and download source. No checkable developer emerged. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Jaiho 777 – Spam on a Repurposed Subdomain | YONO JEETO"
+seoTitle: "Jaiho 777 Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Jaiho 777 (Slots): a generic install guide sat on a repurposed university student-housing subdomain; no verifiable publisher. How 777 slots work."
 ---
 

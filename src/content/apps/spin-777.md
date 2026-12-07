@@ -37,7 +37,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Spin 777's official website and download source. The most concrete result was a third-party APK site explicitly instructing users to bypass a Play Protect security warning, treated as a specific safety finding. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Spin 777 – Play Protect Warning Bypass Red Flag | YONO JEETO"
+seoTitle: "Spin 777 Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Spin 777 (Spin): a third-party APK site hosting Spin 777_v9.3.apk told users to dismiss a Play Protect warning, a red flag; no developer verified."
 ---
 

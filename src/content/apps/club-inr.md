@@ -38,7 +38,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No developer site found; only an aggregator listing. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Club INR – Teen Patti Rules & Source Check | YONO JEETO"
+seoTitle: "Club INR: Download, Teen Patti Rules & Safety Check | YONO JEETO"
 seoDescription: "Club INR Teen Patti: no developer site found on 2026-11-13. A zigya.com listing cites v1.8.046 (46 MB), unconfirmed, and it is not Teen Patti Master."
 ---
 

@@ -38,7 +38,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for ABC Rummy's official website and download source. Results directly contradicted each other on basic distribution facts (Play Store vs. sideload-only) and named no checkable developer. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "ABC Rummy – Google Play or Sideload-Only? | YONO JEETO"
+seoTitle: "ABC Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "ABC Rummy: search results disagree on whether it is on Google Play or sideload-only, and no developer was verified as of 2026-11-13. Rummy rules included."
 ---
 

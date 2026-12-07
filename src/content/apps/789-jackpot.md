@@ -38,7 +38,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for 789 Jackpot's official website and download source. No checkable developer emerged. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "789 Jackpot – MOD APK Warning & Name Mix-ups | YONO JEETO"
+seoTitle: "789 Jackpot Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "789 Jackpot slots: apkmody.com listed an original and a \"MOD\" version, both unavailable on 2026-11-13, and spam pages renamed it \"789 bet\" and \"789p\"."
 ---
 

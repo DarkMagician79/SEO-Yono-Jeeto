@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; generic security-sounding boilerplate observed. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Spin Rummy – Unverified Security Claims | YONO JEETO"
+seoTitle: "Spin Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Spin Rummy (Rummy): 13-card rummy app whose results repeat unverified \"end-to-end encryption\" and \"official partner\" claims; no checkable developer found."
 ---
 

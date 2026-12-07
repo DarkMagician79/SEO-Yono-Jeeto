@@ -42,7 +42,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a Google Play search for \"Rummy 91\" and a direct verification attempt on the one candidate \"official\" domain found in search results (rummy-91in.com), which failed DNS resolution. No verifiable publisher or source was established. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Rummy 91 – Name Shared by 4+ Unrelated Apps | YONO JEETO"
+seoTitle: "Rummy 91: Which App Is It? Download & Safety Check | YONO JEETO"
 seoDescription: "Rummy 91 is shared by 4+ unrelated Google Play apps, and its claimed official site, rummy-91in.com, failed to resolve on 2026-11-13. Rummy name-collision notes."
 ---
 

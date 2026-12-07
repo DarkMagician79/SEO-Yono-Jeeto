@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. Two conflicting, unverified domain claims found. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Spin Crush – Two Conflicting Website Claims | YONO JEETO"
+seoTitle: "Spin Crush Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Spin Crush (Spin): two unverified, non-matching sites claim to be official, spincrush.cn.com and spin-crushs.com, an APK hub; no developer confirmed."
 ---
 

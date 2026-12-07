@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No verified operator across 20 results; inconsistent fabricated statistics observed. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "INR Rummy – 20 Results, No Verified Operator | YONO JEETO"
+seoTitle: "INR Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "INR Rummy (Rummy): 20 search results, all templated pages with inconsistent installs and ratings, no verified operator. Joker and scoring rules inside."
 ---
 

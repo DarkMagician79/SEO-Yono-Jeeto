@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No result specifically named this app. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Share Slots – No Search Result Names This App | YONO JEETO"
+seoTitle: "Share Slots Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Share Slots (Slots): no search result named this app on 2026-11-13, only Brazilian government-subdomain spam pages and redirects to unrelated slot games."
 ---
 

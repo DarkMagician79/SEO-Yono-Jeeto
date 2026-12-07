@@ -38,7 +38,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No developer site; only an aggregator description. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Slot Spin – Skill-Based Claim and Source Check | YONO JEETO"
+seoTitle: "Slot Spin Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Slot Spin (Slots): the only description found, on zigya.com, calls it an 18+ \"skill-based\" app and denies any SBI or YONO link; no developer site found."
 ---
 

@@ -40,7 +40,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. A candidate domain surfaced via an unverified, unrelated-platform profile page. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Rummy Ludo – Rummy-Plus-Ludo Claim, Unconfirmed | YONO JEETO"
+seoTitle: "Rummy Ludo Download, Rules & Safety Check | YONO JEETO"
 seoDescription: "Rummy Ludo is said to combine Rummy and Ludo, per one unverified aggregator; candidate site rummyludo77.com is a lead only. Ludo listing, checked 2026-11-13."
 ---
 

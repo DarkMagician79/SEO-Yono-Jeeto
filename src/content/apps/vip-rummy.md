@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for VIP Rummy's official website and download source. The app specifically named \"VIP Rummy\" has no checkable developer; a superficially similar App Store listing exists for a different, broader product. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "VIP Rummy – Name Mix-Up With VIP Games | YONO JEETO"
+seoTitle: "VIP Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "VIP Rummy (Rummy): no developer found for this exact name. The similar \"VIP Games: Card & Board Online\" on the App Store is a different, unlinked product."
 ---
 

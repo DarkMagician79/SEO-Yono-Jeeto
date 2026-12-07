@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No official source specifically matching this app name was found. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Cash Rummy – Not Rummyprime or RummyCulture | YONO JEETO"
+seoTitle: "Cash Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Cash Rummy: no official site matches this exact name as of 2026-11-13. Rummyprime and RummyCulture have real sites but are different, unrelated rummy apps."
 ---
 

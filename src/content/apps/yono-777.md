@@ -43,7 +43,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research was performed on 2026-11-13: a Google Play search for \"Yono 777\" and a direct fetch of yono777.com. Neither produced a single, independently verifiable official publisher or download source. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Yono 777 – Five-Plus Apps Share This Name | YONO JEETO"
+seoTitle: "Yono 777: Which App Is It? Download & Safety Check | YONO JEETO"
 seoDescription: "Yono 777 (Slots): five-plus unrelated Android apps share this name, and yono777.com redirects to an unverified domain. It is not the SBI YONO banking app."
 ---
 

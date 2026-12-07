@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. A named developer and install count surfaced via an aggregator; not independently confirmed. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Spin Winner – Claimed Developer & Install Count | YONO JEETO"
+seoTitle: "Spin Winner Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Spin Winner (Spin): an aggregator credits it to \"Krishna Aslam Prabhakar\" with about 6.5M installs, unconfirmed. It is not Spin Win or Spin 2 Win."
 ---
 

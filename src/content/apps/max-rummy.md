@@ -38,7 +38,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. A named operator surfaced via a third-party aggregator; not independently confirmed. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Max Rummy – Unconfirmed Operator & APK Notes | YONO JEETO"
+seoTitle: "Max Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Max Rummy is a 13-card Rummy app: one aggregator names operator \"Allyonoguru\" and a direct-APK release, but neither is confirmed. Checked 2026-11-13."
 ---
 

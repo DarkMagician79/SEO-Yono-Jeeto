@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; spam pages showed internally inconsistent fabricated statistics. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Gogo Rummy – Conflicting 5M vs 50M Claims | YONO JEETO"
+seoTitle: "Gogo Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Gogo Rummy (Rummy): templated pages on a Colombian university's subdomains claim 5M+ and 50M+ installs for one app. See how a 13-card round plays."
 ---
 

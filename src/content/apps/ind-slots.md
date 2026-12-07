@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No verified developer; a name-mismatched attribution and a recurring third-party APK site were the only concrete findings. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "IND Slots – Mismatched Developer Listing | YONO JEETO"
+seoTitle: "IND Slots Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "IND Slots (Slots): one listing named a mismatched developer, Yono777; the only download found was third-party apkmody.com. Details and slot basics."
 ---
 

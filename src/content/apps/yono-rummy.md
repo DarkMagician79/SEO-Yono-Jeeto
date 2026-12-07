@@ -41,7 +41,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a Google Play search for \"Yono Rummy\" and a direct fetch of yonorummy.com. Neither source let us confirm a single publisher or safely attribute the app behind this directory's logo. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Yono Rummy – Eight-Plus Apps Share This Name | YONO JEETO"
+seoTitle: "Yono Rummy: Which App Is It? Download & Safety Check | YONO JEETO"
 seoDescription: "Yono Rummy (Rummy): eight-plus unrelated Android apps share this name, from virtual-coin games to a listing tied to \"Real Money Win.\" Check the developer first."
 ---
 

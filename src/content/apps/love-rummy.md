@@ -38,7 +38,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. A candidate domain and address surfaced via an unverified promotional profile. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Love Rummy – Claimed Website & Safety Notes | YONO JEETO"
+seoTitle: "Love Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Love Rummy is a rummy listing whose website loverummy.uk.com and Nagpur address come only from an unverified profile page. See what is and is not confirmed."
 ---
 

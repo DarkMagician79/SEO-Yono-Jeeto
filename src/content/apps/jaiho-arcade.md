@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho Arcade's official website and download source. No checkable developer or specific store listing emerged, and a related \"Jaiho Arcade+\" name surfaced without clarification. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Jaiho Arcade vs Arcade+ – What Is Verified | YONO JEETO"
+seoTitle: "Jaiho Arcade Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Jaiho Arcade is an Arcade listing with no verified developer and an unclear link to \"Jaiho Arcade+\", an 18+ skill game. See what is and is not confirmed."
 ---
 

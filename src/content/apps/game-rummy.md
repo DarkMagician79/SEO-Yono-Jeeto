@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No developer site found; only an aggregator listing. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Game Rummy – Aggregator-Only Source Check | YONO JEETO"
+seoTitle: "Game Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Game Rummy (Rummy): the only source found was a zigya.com APK aggregator, not a developer site. Points, pool and deals formats explained before you install."
 ---
 

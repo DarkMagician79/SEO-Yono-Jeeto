@@ -38,7 +38,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Jaiho91's official website, followed by a direct verification attempt on the one specific candidate domain found (jaiho91-in.com), which failed to resolve. No verifiable publisher or source was established. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Jaiho 91 – Unreachable Site & Bonus Claim | YONO JEETO"
+seoTitle: "Jaiho 91 Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Jaiho 91 is a slots listing whose claimed site, jaiho91-in.com, did not resolve on 2026-11-13. Its ₹500 bonus and Kolkata address are unverified. See details."
 ---
 

@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No search result specifically named this app. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Rummy Zip – No Search Result Names This App | YONO JEETO"
+seoTitle: "Rummy Zip: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Rummy Zip: the 2026-11-13 search found no result naming this app, only Rummy 888, King, Gold and 365 lookalikes, several on spam domains. Rummy listing notes."
 ---
 

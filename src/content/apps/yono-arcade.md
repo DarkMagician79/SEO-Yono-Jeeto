@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Yono Arcade's official website and download source. Sources directly contradicted each other on Google Play availability, and no checkable developer was named. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Yono Arcade – Conflicting Play Store Claims | YONO JEETO"
+seoTitle: "Yono Arcade Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Yono Arcade (Arcade): sources conflict on whether it is on Google Play or sideload-only, and none names a developer. It is unrelated to SBI's YONO app."
 ---
 

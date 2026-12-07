@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; conflicting distribution claims across templated spam pages. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Hi Rummy – Conflicting Google Play Claims | YONO JEETO"
+seoTitle: "Hi Rummy Rules, Download & Safety Check | YONO JEETO"
 seoDescription: "Hi Rummy (Rummy): sources disagree on Google Play versus sideload-only and no checkable developer was found. Sequence rules and safety notes inside."
 ---
 

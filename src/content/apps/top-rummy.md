@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a targeted search for Top Rummy's official website, including the exact tagline shown on its own logo artwork. No matching official page was found; results were mutually inconsistent templated listings. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Top Rummy – Logo Tagline & Conflicting Listings | YONO JEETO"
+seoTitle: "Top Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Top Rummy (Rummy): the logo says \"You only need one games app,\" yet no official site matched it and the listings found disagreed on ratings and installs."
 ---
 

@@ -23,7 +23,7 @@ researchRefs:
     checkedAt: "2026-11-17"
 reviewerNote: "Live research performed 2026-11-17: a targeted search for 123 Rummy's official website, developer, and store listing. No verifiable publisher was found — results were dominated by near-identical templated \"rummy\" guide pages reused across unrelated university and corporate subdomains (the same programmatic-SEO pattern seen when researching other apps on this site), with several pushing direct APK downloads rather than an app-store link. Published on the strength of this unique, evidence-based research; cannot describe features without a specific verified source matching this logo, and the download link supplied to this directory has not been independently verified."
 verifiedAt: "2026-11-17"
-seoTitle: "123 Rummy — Identity Not Yet Verified | YONO JEETO"
+seoTitle: "123 Rummy Download & Safety Check | YONO JEETO"
 seoDescription: "123 Rummy: no verifiable developer found on 2026-11-17. Results were templated rummy guides on unrelated university and corporate domains pushing APKs."
 ---
 

@@ -38,7 +38,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No developer site found; only a third-party directory listing. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "IND Club – Teen Patti Rankings & SBI Note | YONO JEETO"
+seoTitle: "IND Club: Download, Teen Patti Rules & Safety Check | YONO JEETO"
 seoDescription: "IND Club (Teen Patti): a third-party listing disclaims any SBI or YONO by SBI link; no developer site found. Hand rankings and what to check first."
 ---
 

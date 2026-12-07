@@ -40,7 +40,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13: a Google Play search for \"Spin Gold\" and a search for an official website. No single verifiable publisher emerged. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Spin Gold – Four Apps Sharing One Name | YONO JEETO"
+seoTitle: "Spin Gold: Which App Is It? Download & Safety Check | YONO JEETO"
 seoDescription: "Spin Gold (Spin): at least four unrelated Android apps share this name, one denying real-money play and another advertising coin-to-cash payouts."
 ---
 

@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No website found; only social-messaging channels and an aggregator listing. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Boss Rummy – WhatsApp Channel, No Website Found | YONO JEETO"
+seoTitle: "Boss Rummy: Download, Rummy Rules & Safety Check | YONO JEETO"
 seoDescription: "Boss Rummy: no website found on 2026-11-13, only a WhatsApp channel linking to Telegram and a zigya.com APK listing. Neither confirms a publisher."
 ---
 

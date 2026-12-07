@@ -36,7 +36,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; one result was a name-collision with an unrelated utility app. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "OK Rummy – Name Mix-Up With an Android Utility | YONO JEETO"
+seoTitle: "OK Rummy Rules, Download & Safety Check | YONO JEETO"
 seoDescription: "OK Rummy has no checkable developer, and a same-named SourceForge page covers an unrelated Android utility, not a card game. Rummy, checked 2026-11-13."
 ---
 

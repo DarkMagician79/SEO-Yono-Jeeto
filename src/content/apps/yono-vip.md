@@ -38,7 +38,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; search results conflated multiple unrelated product names. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Yono VIP – Teen Patti Name Mix-Ups Explained | YONO JEETO"
+seoTitle: "Yono VIP: Download, Teen Patti Rules & Safety Check | YONO JEETO"
 seoDescription: "Yono VIP (Teen Patti): no developer found, and search pages mix it with Teen Patti Cash, Salaar and Real Teen Patti with no proven link between any of them."
 ---
 

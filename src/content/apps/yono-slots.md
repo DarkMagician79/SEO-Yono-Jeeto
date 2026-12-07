@@ -40,7 +40,7 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No confirmed publisher; a pre-existing logo-identity ambiguity with two other registry entries also applies here. Publishing this page does not mean the app's publisher or download source has been confirmed — see Safety & security above for exactly what was and wasn't established."
 verifiedAt: "2026-11-13"
-seoTitle: "Yono Slots – Shared Logo, Unconfirmed Website | YONO JEETO"
+seoTitle: "Yono Slots Download: How It Works & Safety Check | YONO JEETO"
 seoDescription: "Yono Slots (Slots): its logo is identical to Yono Games and Yono Rummy, and yonoslots.com was named only by an unrelated social profile. No publisher confirmed."
 ---
 
