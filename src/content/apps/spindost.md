@@ -74,4 +74,4 @@ The Download button on this page opens spindostbonus.click in a new tab. It's a 
 - The app name and developer shown on your device's install screen.
 - Keep Google Play Protect switched on, and don't tap past a "File might be harmful" warning.
 - Deny permissions a card game doesn't need, such as SMS, contacts or call logs.
-- India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games. Check the law where you live before depositing anything.
+- India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games. Check the law where you live; this page is not legal advice.

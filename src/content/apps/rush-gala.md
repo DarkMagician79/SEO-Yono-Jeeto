@@ -75,4 +75,4 @@ The Download button on this page opens rushgala.net in a new tab. It's a referra
 - The app name and developer shown on your device's install screen.
 - Keep Google Play Protect on. Don't tap past a "File might be harmful" warning, even if a download page tells you to.
 - Deny permissions a card game doesn't need, such as SMS, contacts or call logs.
-- India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games. Check the law where you live before depositing anything.
+- India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games. Check the law where you live; this page is not legal advice.

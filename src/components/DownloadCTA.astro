@@ -51,9 +51,14 @@ if (isLive && url) {
     </a>
     {variant === 'detail' && (
       <span class="text-xs text-muted">
-        Referral link to {hostname || 'an external site'}, supplied to this directory and not independently verified.{' '}
+        Referral link to {hostname || 'an external site'}, supplied to this directory and not independently verified.
+        We may receive a referral benefit if you sign up through it.{' '}
         <a href="/referral-disclosure/" class="underline hover:text-green-900">Disclosure</a>{' · '}
         <a href="/blog/verify-apk-download-source/" class="underline hover:text-green-900">Check before installing</a>
+        <span class="mt-1 block">
+          18+ only. India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online
+          money games. Check the law where you live; this page is not legal advice.
+        </span>
       </span>
     )}
   </span>
