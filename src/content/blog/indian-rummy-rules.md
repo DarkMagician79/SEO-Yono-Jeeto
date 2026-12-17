@@ -127,4 +127,4 @@ These are the rules most commonly published for 13-card Indian Rummy. Penalty va
 - [Rummy, Encyclopaedia Britannica](https://www.britannica.com/topic/rummy) (ace high or low, not both)
 - [Indian Rummy, pagat.com](https://pagat.com/rummy/indian.html)
 
-For Teen Patti, see [Teen Patti Rules for Beginners](/blog/teen-patti-rules/). For the other common rummy formats, see [Rummy game variants](/blog/rummy-game-variants/).
+For Teen Patti, see [Teen Patti Rules for Beginners](/blog/teen-patti-rules/). Before installing any rummy app, run the checks in our [APK safety guide](/blog/verify-apk-download-source/).

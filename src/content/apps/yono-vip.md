@@ -25,7 +25,7 @@ faqs:
     answer: "We found no evidence connecting them. Low-quality pages mention all these names together without clarifying any relationship, so we're treating them as separate, unconfirmed products."
   - question: "Is Yono VIP related to other \"Yono\" apps in this directory?"
     answer: "Not necessarily. \"Yono\" is used as a brand prefix across many unrelated apps in this space — see our general Yono games explainer for more on that pattern."
-relatedApps: ["club-inr","ind-club","neta-vip"]
+relatedApps: ["club-inr","ind-club"]
 relatedArticles:
   - title: "What are \"Yono games\"?"
     url: "/blog/what-are-yono-games/"

@@ -25,7 +25,7 @@ faqs:
     answer: "We found no evidence they're the same app. Some low-quality results conflate the names, but we're treating them as distinct products until shown otherwise."
   - question: "Is the version number (1.8.046) from the aggregator accurate?"
     answer: "We can't confirm it. It comes from a third-party aggregator's own catalog listing, not from the developer directly, so treat it as unverified."
-relatedApps: ["ind-club","neta-vip","yono-vip"]
+relatedApps: ["ind-club","yono-vip"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

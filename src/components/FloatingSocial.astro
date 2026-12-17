@@ -1,12 +1,13 @@
 ---
 /**
- * Floating social bar pinned to the right edge, vertically centred, on every page.
+ * Floating social bar on every page: bottom-right corner on phones (so it doesn't sit
+ * over the line being read), right edge vertically centred from the sm breakpoint up.
  * Add more channels to `links` to stack more icons in the same bar.
  */
 const links = [
   {
     href: 'https://t.me/YonoJeetogame',
-    label: 'Join the YONO JEETO Telegram channel (@YonoJeetogame) for promo codes',
+    label: 'Join the YONO JEETO Telegram channel (@YonoJeetogame) for new app listings and safety updates',
     icon: '/images/brand/telegram.webp',
   },
 ];
@@ -14,7 +15,7 @@ const links = [
 
 <nav
   aria-label="Social channels"
-  class="fixed top-1/2 right-0 z-40 -translate-y-1/2 rounded-l-xl bg-green-900 py-2 pr-1.5 pl-2 shadow-lg"
+  class="fixed right-0 bottom-4 z-40 rounded-l-xl sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2 bg-green-900 py-2 pr-1.5 pl-2 shadow-lg"
 >
   <ul class="flex flex-col gap-2">
     {links.map((l) => (

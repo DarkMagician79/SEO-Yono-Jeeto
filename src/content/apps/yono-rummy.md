@@ -20,7 +20,7 @@ additionalFacts:
     value: "Presents as a guide/download site, not a software publisher (claims unverified)"
 faqs:
   - question: "What's the difference between entertainment-only and real-money rummy apps?"
-    answer: "Entertainment-only apps use virtual coins that have no cash value and typically can't be withdrawn or cashed out. Real-money apps let players deposit and win actual cash, and are subject to different regulatory and age requirements by state. Always check which model a specific listing uses in its own Play Store description before installing."
+    answer: "Entertainment-only apps use virtual coins that have no cash value and typically can't be withdrawn or cashed out. Real-money apps let players deposit and win actual cash, and in India the Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games. Always check which model a specific listing uses in its own Play Store description before installing."
   - question: "Is the real-money version the same as the entertainment-only version?"
     answer: "We don't know, and we're not assuming so. Several \"Yono Rummy\" Play Store listings describe themselves as virtual-coin, entertainment-only games, while at least one related listing referenced a \"Real Money Win\" product from the same developer. Treat these as potentially different products and check each one's own description before installing."
   - question: "Are all apps called 'Yono Rummy' from the same company?"
@@ -51,6 +51,6 @@ Yono Rummy is an Android card-game app listed in the YONO JEETO directory under 
 
 ## Entertainment-only vs. real-money rummy apps
 
-Apps carrying names like "Yono Rummy" generally fall into one of two categories, and the distinction matters for what you should expect. **Entertainment-only** apps run entirely on virtual coins: you can earn, win, or sometimes purchase coins, but they have no cash value and can't be withdrawn as real money — these apps are typically rated for a general audience. **Real-money** apps let players deposit actual funds and withdraw winnings, which brings them under stricter age restrictions, stricter per-state regulatory rules in India, and typically a Mature content rating.
+Apps carrying names like "Yono Rummy" generally fall into one of two categories, and the distinction matters for what you should expect. **Entertainment-only** apps run entirely on virtual coins: you can earn, win, or sometimes purchase coins, but they have no cash value and can't be withdrawn as real money — these apps are typically rated for a general audience. **Real-money** apps let players deposit actual funds and withdraw winnings, which brings them under stricter age restrictions and typically a Mature content rating. In India, the Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games.
 
 The two models can look nearly identical in a screenshot, so the only reliable way to tell them apart is to read the specific app's own Play Store description and rating before installing — something that can't be confirmed for "Yono Rummy" generally, since the name spans listings from several unrelated developers.

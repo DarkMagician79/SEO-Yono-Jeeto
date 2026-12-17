@@ -25,7 +25,7 @@ faqs:
     answer: "No. A third-party listing for IND Club explicitly states it has no connection to SBI or YONO by SBI — a disclaimer that reflects how often apps in this category get mistaken for the unrelated State Bank of India app."
   - question: "Is IND Club available in every state?"
     answer: "An unverified listing notes that some states or regions may restrict access, but we haven't independently confirmed which ones or why. Check the app's own listing for current availability."
-relatedApps: ["club-inr","neta-vip","yono-vip"]
+relatedApps: ["club-inr","yono-vip"]
 relatedArticles:
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"

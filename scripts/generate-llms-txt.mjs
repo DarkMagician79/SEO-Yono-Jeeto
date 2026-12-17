@@ -57,18 +57,18 @@ lines.push('# YONO JEETO');
 lines.push('');
 lines.push('> Independent, informational directory of Yono-style rummy, slots, Teen Patti, bingo and arcade Android apps. Not affiliated with any app developer, publisher, or bank.');
 lines.push('');
-lines.push('This file is optional discovery documentation for AI crawlers/assistants. It is NOT a Google ranking factor and is not a substitute for robots.txt or sitemap.xml. It only lists pages that have passed this site\'s independent verification gate (status: published); draft and review pages are intentionally excluded because their facts are not yet confirmed.');
+lines.push('This file is optional discovery documentation for AI crawlers/assistants. It is NOT a Google ranking factor and is not a substitute for robots.txt or sitemap.xml. It lists published pages only. Being listed does not mean an app, its developer or its download site has been verified: each app page states what was and was not independently confirmed, and every Download link is an unverified referral link.');
 lines.push('');
 
 if (apps.length > 0) {
-  lines.push('## App directory (verified)');
+  lines.push('## App directory');
   lines.push('');
   for (const app of apps) {
     lines.push(`- [${app.title}](${app.url}): ${app.description}`);
   }
   lines.push('');
 } else {
-  lines.push('## App directory (verified)');
+  lines.push('## App directory');
   lines.push('');
   lines.push('No app listings have completed independent verification yet. See the homepage directory for current draft status.');
   lines.push('');

@@ -3,11 +3,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import AppDirectory from '../components/AppDirectory.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import { getCollection } from 'astro:content';
-import { getMergedApps } from '../utils/directory';
+import { getListedApps } from '../utils/directory';
 import { websiteSchema, organizationSchema, collectionPageSchema } from '../utils/schema';
 import { canonicalUrl } from '../utils/seo';
 
-const mergedApps = await getMergedApps();
+const mergedApps = await getListedApps();
 const directoryApps = mergedApps.map((app) => ({
   slug: app.slug,
   appName: app.appName,
@@ -39,7 +39,7 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title="Yono Games Directory – Rummy, Slots &amp; More | YONO JEETO"
+  title="Yono Games Directory – Rummy, Slots & More | YONO JEETO"
   description="An independent directory of Yono-style rummy, slots, Teen Patti, bingo and arcade Android apps, with transparent verification status for every listing."
   path="/"
   jsonLd={jsonLd}
@@ -165,8 +165,10 @@ const jsonLd = [
             Not necessarily. We publish a page once its content meets our editorial bar — original, accurate, and not
             misleading — which is a separate question from whether we've confirmed the app's exact developer or an
             official download source. Each page's Safety &amp; security section states plainly what has and hasn't
-            been confirmed, and every download currently shows "Download Link Pending" until we verify a real source
-            — see our <a href="/faq/" class="underline hover:text-green-900">full FAQ</a> for details.
+            been confirmed. Every listed app has a Download button: it is a referral link to the app's external site,
+            supplied to this directory, and the note beside it says we have not independently verified who operates
+            that site — see our <a href="/faq/" class="underline hover:text-green-900">full FAQ</a> and
+            <a href="/referral-disclosure/" class="underline hover:text-green-900">referral disclosure</a> for details.
           </p>
         </details>
         <details class="group p-4">
@@ -177,8 +179,9 @@ const jsonLd = [
             </span>
           </summary>
           <p class="mt-2 text-sm text-muted">
-            No. We never host APK binaries directly. Where a download link is shown as verified, it points to an external,
-            independently checked source — read our <a href="/blog/verify-apk-download-source/" class="underline hover:text-green-900">APK safety guide</a> for how we evaluate sources.
+            No. We never host APK binaries directly. Each Download button opens the app's external site in a new tab,
+            and the file comes from that site, not from us. Before installing anything, read our
+            <a href="/blog/verify-apk-download-source/" class="underline hover:text-green-900">APK safety guide</a> for the checks to run.
           </p>
         </details>
       </div>

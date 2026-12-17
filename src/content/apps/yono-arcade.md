@@ -74,4 +74,4 @@ Reviews that appear word for word under two different app names can't both be ge
 
 For how the rummy and Teen Patti tables work, see our [13-card Indian Rummy rules](/blog/indian-rummy-rules/) and [Teen Patti rules](/blog/teen-patti-rules/) guides.
 
-India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games. Nothing on this page is an invitation to deposit or play for money.
+India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games. This page is informational. The Download button is a referral link (see our [referral disclosure](/referral-disclosure/)), not a recommendation to deposit or play for money.

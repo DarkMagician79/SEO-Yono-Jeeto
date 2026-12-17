@@ -61,6 +61,8 @@ export interface MergedApp {
   downloadNotes: string;
   identityStatus: string;
   pinned: boolean;
+  /** True when the page carries `noindex: true`: it stays reachable by URL but is never linked. */
+  hidden: boolean;
   content: CollectionEntry<'apps'>;
 }
 
@@ -86,11 +88,18 @@ export async function getMergedApps(): Promise<MergedApp[]> {
         downloadNotes: regEntry.download.notes,
         identityStatus: regEntry.identity.rawStatus,
         pinned: regEntry.pinned === true,
+        hidden: content.data.noindex === true,
         content,
       };
       return merged;
     })
     .filter((app): app is MergedApp => app !== null);
+}
+
+/** Apps that may be linked from listings (homepage grid, related apps): hidden pages are left out. */
+export async function getListedApps(): Promise<MergedApp[]> {
+  const all = await getMergedApps();
+  return all.filter((app) => !app.hidden);
 }
 
 export async function getPublishedApps(): Promise<MergedApp[]> {

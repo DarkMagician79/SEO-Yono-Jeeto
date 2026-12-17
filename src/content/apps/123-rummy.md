@@ -47,7 +47,7 @@ seoTitle: "123 Rummy Download & Safety Check | YONO JEETO"
 seoDescription: "123 Rummy's website advertises real-money games, names no verifiable operator, and shares 94% of its text with Yono Arcade's site. Checked 2026-12-07."
 ---
 
-Searching for "123 Rummy" directly did not surface an identifiable developer or an official store listing. Instead, the results were dominated by near-identical "rummy" guide pages, each reusing the same article template under a repeated URL pattern, scattered across a string of otherwise unrelated domains — including university administrative subdomains and unconnected corporate sites. The same template turned up under several other rummy app names in the same search, which is a strong signal of programmatic SEO content rather than genuine, app-specific publisher material.
+Searching for "123 Rummy" directly did not surface an identifiable developer or an official store listing. Instead, the results were dominated by near-identical "rummy" guide pages, each reusing the same article template under a repeated URL pattern, scattered across a string of otherwise unrelated domains — including university administrative subdomains and unconnected corporate sites. The same template turned up under several other rummy app names in the same search, which points to mass-produced spam pages planted on other people's websites, not material from the app's own publisher. Don't treat those pages as a source for 123 Rummy.
 
 None of the results linked to a Google Play Store or Apple App Store listing we could verify as belonging to the exact app behind this directory's logo. Several pages instead pointed toward direct APK downloads — a distribution method that carries real risk for apps tied to real-money gameplay, since it bypasses the vetting either app store applies.
 
@@ -67,4 +67,4 @@ Reviews that appear word for word under two different app names can't both be ge
 
 The site describes its main table as Points Rummy, the 13-card format. See our [13-card Indian Rummy rules guide](/blog/indian-rummy-rules/) for sequences, jokers, declaring and scoring.
 
-India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games. Nothing on this page is an invitation to deposit or play for money.
+India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games. This page is informational. The Download button is a referral link (see our [referral disclosure](/referral-disclosure/)), not a recommendation to deposit or play for money.

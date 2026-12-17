@@ -27,17 +27,17 @@ Because the branding is so similar across apps, it's easy to install the wrong a
 - Confirm the **exact app name and publisher** shown on the install screen or store listing match what you intended.
 - Check whether the app is available through an official app store listing with a named, checkable developer — see our guide on [how to verify an APK download source](/blog/verify-apk-download-source/).
 - Be skeptical of any page promising guaranteed cash bonuses just for installing or signing up; that is a common pattern used by low-quality or scam distribution pages, not a standard feature of legitimate software distribution.
-- If the app involves real-money gameplay, understand that legality varies by Indian state and by game (skill-based games like rummy are regulated differently from chance-based games), and this directory does not make legal-eligibility claims on any app's behalf.
+- If the app involves real-money gameplay, know that India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games, whether based on skill or chance. Check the current law where you live; this directory does not make legal-eligibility claims on any app's behalf and is not legal advice.
 
 ## How this directory handles unverified apps
 
-Every app profile on this site carries an explicit status:
+Every app in the [directory](/) has its own page, and every page is published. Publishing means the page meets our editorial bar — original, accurate and not misleading. It does **not** mean we have confirmed who makes the app or who runs its download site. Those are separate questions, and each page answers them openly:
 
-- **Published** — independently verified, with unique, evidence-backed content and a reviewed download status.
-- **Review** — written but pending a final factual check; excluded from search indexing.
-- **Draft** — a placeholder route only; no independent research has been done yet, and the page is excluded from the sitemap entirely.
+- The **Safety & security** section says what we could and could not confirm about the developer and the download site, with the sources we checked and the date we checked them.
+- The **Download** button is a referral link to the app's external site, supplied to this directory. The note under it names the destination domain and says we have not independently verified who operates it. See our [referral disclosure](/referral-disclosure/).
+- Where research found specific warning signs, the page says so before you get to the button.
 
-At the time of writing, no individual app route in this directory has reached **published** status, because no app-specific identity or source has been independently verified yet. A subset of apps have been researched in depth and moved to **review** status — meaning there is real, cited investigation behind the page, but it still didn't turn up a trustworthy official source, so the page stays unindexed. See [9 warning signs on a game-app download page](/blog/spot-a-fake-game-app-website/) for what that research kept finding. We'd rather tell you that plainly than publish confident-sounding facts we can't back up. As research is completed app by app, pages are promoted and this notice will be updated.
+Treat every download as unverified until it passes the checks in our [APK safety guide](/blog/verify-apk-download-source/). See [9 warning signs on a game-app download page](/blog/spot-a-fake-game-app-website/) for what our research kept finding.
 
 ## Related reading
 

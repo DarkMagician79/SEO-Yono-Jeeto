@@ -16,7 +16,7 @@ const faqs = [
   {
     question: 'How do you verify a download link?',
     answer:
-      'Download links on app pages are referral links supplied to this directory. We have not independently verified who operates the destination sites, and each app page says so next to its Download button. If no link has been supplied, the button says "Download Link Pending"; if we found that no source exists, it says "Download unavailable". Neither one links anywhere. We never auto-download or host APK files ourselves. See our referral disclosure for how these links work.',
+      'Download links on app pages are referral links supplied to this directory. We have not independently verified who operates the destination sites, and each app page says so next to its Download button. Every app listed in the directory has a Download button. Before installing, run the checks in our APK safety guide. We never auto-download or host APK files ourselves. See our referral disclosure for how these links work.',
   },
   {
     question: 'Do you guarantee any app is safe, legal, or legitimate?',
@@ -44,7 +44,7 @@ const jsonLd = [faqPageSchema(faqs)].filter(Boolean);
 ---
 
 <BaseLayout
-  title="YONO JEETO FAQ – Verification, Downloads &amp; Safety Info"
+  title="YONO JEETO FAQ – Verification, Downloads & Safety Info"
   description="Answers about YONO JEETO independence, how we verify download links and app facts, our draft/review/published editorial gate, and how to report a listing."
   path="/faq/"
   jsonLd={jsonLd}

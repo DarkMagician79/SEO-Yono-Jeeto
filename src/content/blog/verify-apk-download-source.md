@@ -33,12 +33,12 @@ Before you even look at a download button, try to identify **who** is distributi
 ## Checks you can do on the file itself
 
 - **Match the package name.** On the Android install prompt, Android shows the app's name and icon — confirm they match what you expected, not a lookalike.
-- **Check permissions requested at install/first run.** A card or slots game asking for SMS access, call logs, or contact lists is a meaningful mismatch between stated purpose and requested access — see our [permissions guide](/blog/android-game-permissions/) for how to read these.
+- **Check permissions requested at install/first run.** A card or slots game asking for SMS access, call logs, or contact lists is a meaningful mismatch between stated purpose and requested access. If a permission has nothing to do with playing the game, deny it, or don't install.
 - **Use Google Play Protect.** On most Android devices, Play Protect can scan sideloaded APKs even if they weren't installed from the Play Store. Don't disable it just to get an install to proceed.
 
 ## What this directory does and doesn't verify
 
-Where we have independently confirmed a download source for an app in this directory, that app's page will say so explicitly, with a verification date and the source we checked. Where we have not — which, honestly, is the case for every individual app page at the time of writing — the download action is clearly labeled "Download Link Pending" instead of pointing anywhere. We would rather show you nothing than show you a guess.
+Every app page in this directory has a Download button. Each one is a referral link to the app's own external site, supplied to this directory, and the note under the button names the destination domain and says plainly that we have not independently verified who operates it. The APK itself comes from that site, never from us. That is exactly why the checks above matter: treat every download, from any source, as unverified until it passes them. Where our research turned up specific warning signs for an app, its Safety & security section says so — read it before you tap Download. Our [referral disclosure](/referral-disclosure/) explains how these links work.
 
 ## Related reading
 

@@ -42,7 +42,7 @@ Suit order generally doesn't break ties in Teen Patti the way it can in some oth
 
 ## A note on real-money play
 
-Teen Patti is frequently offered as a real-money game in apps. Whether real-money card games are legal to play varies by country and, within India, by state — this is a genuine legal question, not a technicality, and this article does not constitute legal advice. If an app offers real-money Teen Patti, independently confirm its legal standing in your location before depositing funds, and review our guide on [verifying an APK download source](/blog/verify-apk-download-source/) before installing any app to play it.
+Teen Patti is frequently offered as a real-money game in apps. In India, the Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games, whether based on skill or chance. Outside India the rules vary by country. This is a genuine legal question, not a technicality, and this article does not constitute legal advice. If an app offers real-money Teen Patti, check the current law where you live before depositing anything, and review our guide on [verifying an APK download source](/blog/verify-apk-download-source/) before installing any app to play it.
 
 ## Related reading
 
