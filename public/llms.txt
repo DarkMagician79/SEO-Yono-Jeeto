@@ -29,7 +29,7 @@ This file is optional discovery documentation for AI crawlers/assistants. It is 
 - [Jaiho Slot](https://yonojeetogame.com/jaiho-slot/): Jaiho Slot is a slots listing with no verified publisher. A search for it returned a download for a different app, JayaSlot. Check the title before installing.
 - [Jaiho Spin](https://yonojeetogame.com/jaiho-spin/): Jaiho Spin is a Spin-category listing with no verified developer. One install guide wrongly sent Android users to the Apple App Store. See what is unconfirmed.
 - [Jaiho Win](https://yonojeetogame.com/jaiho-win/): Jaiho Win is a slots listing found only on the APK aggregator zigya.com, tagged 18+ skill-based. No developer is verified. See what that does not prove.
-- [Jaiho 91](https://yonojeetogame.com/jaiho91/): Jaiho 91 is a slots listing whose claimed site, jaiho91-in.com, did not resolve on 2026-11-13. Its ₹500 bonus and Kolkata address are unverified. See details.
+- [Jaiho 91](https://yonojeetogame.com/jaiho91/): Jaiho 91 is a slots listing whose claimed site, jaiho91-in.com, did not resolve on 2026-11-13. Its bonus claims and Kolkata address are unverified. See details.
 - [Jeet Spin](https://yonojeetogame.com/jeet-spin/): Jeet Spin has no confirmed developer: third-party pages list conflicting publishers, versions and bonuses. See what we found on 2026-11-23 and what to check.
 - [Joy Rummy](https://yonojeetogame.com/joy-rummy/): Joy Rummy is a 13-card rummy listing with one unconfirmed lead: a SourceForge page naming ELINKDING WEBIT PRIVATE LIMITED as developer. Read the caveats.
 - [Love Rummy](https://yonojeetogame.com/love-rummy/): Love Rummy is a rummy listing whose website loverummy.uk.com and Nagpur address come only from an unverified profile page. See what is and is not confirmed.
@@ -52,7 +52,7 @@ This file is optional discovery documentation for AI crawlers/assistants. It is 
 - [Spin Gold](https://yonojeetogame.com/spin-gold/): Spin Gold (Spin): at least four unrelated Android apps share this name, one denying real-money play and another advertising coin-to-cash payouts.
 - [Spin Lucky](https://yonojeetogame.com/spin-lucky/): Spin Lucky (Spin): the one listing found, on apkmody.com, says no version is available; Lucky Wheel Random Draw and Lucky Hero are different apps.
 - [Spin Rummy](https://yonojeetogame.com/spin-rummy/): Spin Rummy (Rummy): 13-card rummy app whose results repeat unverified "end-to-end encryption" and "official partner" claims; no checkable developer found.
-- [Spin Winner](https://yonojeetogame.com/spin-winner/): Spin Winner (Spin): an aggregator credits it to "Krishna Aslam Prabhakar" with about 6.5M installs, unconfirmed. It is not Spin Win or Spin 2 Win.
+- [Spin Winner](https://yonojeetogame.com/spin-winner/): Spin Winner (Spin): an aggregator credits it to an individual developer with about 6.5M installs, unconfirmed. It is not Spin Win or Spin 2 Win.
 - [Spindost](https://yonojeetogame.com/spindost/): Spindost claims real-cash rummy and Teen Patti. Our 2026-12-17 check found no licence, no Play Store listing and copied Gamezy text on its site.
 - [Top Rummy](https://yonojeetogame.com/top-rummy/): Top Rummy (Rummy): the logo says "You only need one games app," yet no official site matched it and the listings found disagreed on ratings and installs.
 - [VIP Rummy](https://yonojeetogame.com/vip-rummy/): VIP Rummy (Rummy): no developer found for this exact name. The similar "VIP Games: Card & Board Online" on the App Store is a different, unlinked product.
