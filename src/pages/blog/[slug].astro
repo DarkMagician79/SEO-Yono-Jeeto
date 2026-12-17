@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { getListedApps } from '../../utils/directory';
 
 export async function getStaticPaths() {
   const entries = await getCollection('blog');
@@ -13,6 +14,12 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { data } = entry;
 const { Content } = await render(entry);
+
+const listedApps = await getListedApps();
+const relatedApps = data.relatedApps
+  .map((slug) => listedApps.find((app) => app.slug === slug))
+  .filter((app): app is NonNullable<typeof app> => Boolean(app))
+  .map((app) => ({ slug: app.slug, appName: app.appName, category: app.category, logoSrc: app.logoSrc }));
 ---
 
 <ArticleLayout
@@ -28,6 +35,7 @@ const { Content } = await render(entry);
   seoDescription={data.seoDescription}
   coverImage={data.coverImage}
   coverImageAlt={data.coverImageAlt}
+  relatedApps={relatedApps}
 >
   <Content />
 </ArticleLayout>

@@ -27,6 +27,8 @@ faqs:
     answer: "We can't confirm it. It comes from a third-party aggregator's own catalog listing, not from the developer directly, so treat it as unverified."
 relatedApps: ["ind-club","yono-vip"]
 relatedArticles:
+  - title: "Teen Patti Rules for Beginners"
+    url: "/blog/teen-patti-rules/"
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"
   - title: "9 Warning Signs on a Game-App Download Page"

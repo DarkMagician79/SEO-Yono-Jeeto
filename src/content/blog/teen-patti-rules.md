@@ -4,8 +4,9 @@ description: "The basic rules, hand rankings, and common betting terms of Teen P
 status: published
 category: "Guides"
 publishDate: 2026-11-13
+updatedDate: 2026-12-17
 author: "YONO JEETO editorial team"
-relatedApps: []
+relatedApps: ["club-inr", "ind-club", "yono-vip"]
 coverImage: "/images/blog/teen-patti-rules-1200x675.webp"
 coverImageAlt: "Illustration of three playing cards fanned out dynamically, representing Teen Patti card rankings."
 seoTitle: "Teen Patti Rules: Hand Rankings & Basics | YONO JEETO"
@@ -42,10 +43,11 @@ Suit order generally doesn't break ties in Teen Patti the way it can in some oth
 
 ## A note on real-money play
 
-Teen Patti is frequently offered as a real-money game in apps. In India, the Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games, whether based on skill or chance. Outside India the rules vary by country. This is a genuine legal question, not a technicality, and this article does not constitute legal advice. If an app offers real-money Teen Patti, check the current law where you live before depositing anything, and review our guide on [verifying an APK download source](/blog/verify-apk-download-source/) before installing any app to play it.
+Teen Patti is frequently offered as a real-money game in apps. In India, the Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games, whether based on skill or chance. Outside India the rules vary by country. This is a genuine legal question, not a technicality, and this article does not constitute legal advice. If an app offers real-money Teen Patti, check the current law where you live, and review our guide on [verifying an APK download source](/blog/verify-apk-download-source/) before installing any app to play it.
 
 ## Related reading
 
 - [What are "Yono games"?](/blog/what-are-yono-games/)
+- [13-card Indian Rummy rules](/blog/indian-rummy-rules/)
 - [How to tell if an APK download source is safe](/blog/verify-apk-download-source/)
 - [9 warning signs on a game-app download page](/blog/spot-a-fake-game-app-website/)

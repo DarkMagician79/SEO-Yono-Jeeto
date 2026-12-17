@@ -4,6 +4,7 @@ description: "\"Yono games\" is an informal umbrella term for a family of Androi
 status: published
 category: "Guides"
 publishDate: 2026-11-13
+updatedDate: 2026-12-17
 author: "YONO JEETO editorial team"
 relatedApps: []
 coverImage: "/images/blog/what-are-yono-games-1200x675.webp"

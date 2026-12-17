@@ -27,6 +27,8 @@ faqs:
     answer: "Not necessarily. \"Yono\" is used as a brand prefix across many unrelated apps in this space — see our general Yono games explainer for more on that pattern."
 relatedApps: ["club-inr","ind-club"]
 relatedArticles:
+  - title: "Teen Patti Rules for Beginners"
+    url: "/blog/teen-patti-rules/"
   - title: "What are \"Yono games\"?"
     url: "/blog/what-are-yono-games/"
   - title: "How to tell if an APK download source is safe"

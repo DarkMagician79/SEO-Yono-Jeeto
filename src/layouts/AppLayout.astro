@@ -68,7 +68,6 @@ const {
   downloadUrl,
   downloadSourceType,
   downloadNotes,
-  identityStatus,
   relatedApps,
   relatedArticles = [],
 } = Astro.props;
@@ -88,10 +87,21 @@ if (isPublished) {
   if (faqSchema) jsonLd.push(faqSchema);
 }
 
+// verifiedAt is the date of this page's most recent live research (YYYY-MM-DD).
+// Shown as "Last researched", not "verified": research rarely confirms an operator.
+const researchedLabel = verifiedAt
+  ? new Date(`${verifiedAt}T00:00:00Z`).toLocaleDateString('en-GB', {
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+      timeZone: 'UTC',
+    })
+  : null;
+
 const quickFacts: Fact[] = [
   { label: 'Category', value: category },
-  { label: 'Identity verification', value: identityStatus },
-  { label: 'Content status', value: status },
+  { label: 'Developer / operator', value: 'Not independently verified' },
+  ...(researchedLabel ? [{ label: 'Last researched', value: researchedLabel }] : []),
   {
     label: 'Download link',
     value:
@@ -203,6 +213,9 @@ const quickFacts: Fact[] = [
             variant="detail"
           />
         </div>
+        <p class="mt-3 text-xs text-muted">
+          Android blocking the install? See <a href="/blog/android-installation-blocked/" class="underline hover:text-green-900">common causes and safe fixes</a>.
+        </p>
         {installationNotes && <p class="mt-3 text-sm text-ink">{installationNotes}</p>}
       </div>
 
@@ -267,7 +280,11 @@ const quickFacts: Fact[] = [
 
       <div class="rounded-card border border-dashed border-border bg-ivory p-4 text-xs text-muted">
         <p><strong>Editorial status:</strong> {reviewerNote}</p>
-        {verifiedAt && <p class="mt-1"><strong>Last verified:</strong> {verifiedAt}</p>}
+        {verifiedAt && (
+          <p class="mt-1">
+            <strong>Last researched:</strong> <time datetime={verifiedAt}>{researchedLabel}</time>
+          </p>
+        )}
       </div>
     </aside>
   </section>

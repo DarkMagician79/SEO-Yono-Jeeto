@@ -27,6 +27,8 @@ faqs:
     answer: "An unverified listing notes that some states or regions may restrict access, but we haven't independently confirmed which ones or why. Check the app's own listing for current availability."
 relatedApps: ["club-inr","yono-vip"]
 relatedArticles:
+  - title: "Teen Patti Rules for Beginners"
+    url: "/blog/teen-patti-rules/"
   - title: "How to tell if an APK download source is safe"
     url: "/blog/verify-apk-download-source/"
   - title: "9 Warning Signs on a Game-App Download Page"
