@@ -13,14 +13,14 @@ interface Props {
 
 const { title, description, path, noindex = false, type = 'website', ogImage, jsonLd = [] } = Astro.props;
 const canonical = canonicalUrl(path);
-const resolvedOgImage = ogImage ? canonicalUrl(ogImage) : canonicalUrl('/images/brand/og-default-1200x675.webp');
+const resolvedOgImage = ogImage ? canonicalUrl(ogImage) : canonicalUrl('/images/brand/og-default-rules-1200x675.webp');
 ---
 
 <title>{pageTitle(title)}</title>
 <meta name="description" content={description} />
 <link rel="canonical" href={canonical} />
 {noindex ? (
-  <meta name="robots" content="noindex, nofollow" />
+  <meta name="robots" content="noindex, follow" />
 ) : (
   <meta name="robots" content="index, follow" />
 )}
@@ -31,6 +31,9 @@ const resolvedOgImage = ogImage ? canonicalUrl(ogImage) : canonicalUrl('/images/
 <meta property="og:url" content={canonical} />
 <meta property="og:type" content={type} />
 <meta property="og:image" content={resolvedOgImage} />
+{!ogImage && <meta property="og:image:width" content="1200" />}
+{!ogImage && <meta property="og:image:height" content="675" />}
+{!ogImage && <meta property="og:image:alt" content="YONO JEETO: Rummy and Teen Patti rules, plain-language card game guides and Android app-safety checks" />}
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />

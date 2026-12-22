@@ -14,7 +14,7 @@ export function websiteSchema() {
     name: SITE_NAME,
     url: SITE_URL,
     description:
-      'An independent, informational directory of Yono-style rummy, slots, Teen Patti, bingo and arcade Android apps.',
+      'Plain-language rules for 13-card Indian Rummy and Teen Patti, Android install help and app-safety checks, plus an independent reference list of Yono-style apps.',
   };
 }
 
@@ -24,7 +24,7 @@ export function organizationSchema() {
     '@type': 'Organization',
     name: SITE_NAME,
     url: SITE_URL,
-    description: 'Independent informational directory publisher. Not affiliated with, and not the developer of, the third-party apps it lists.',
+    description: 'Independent publisher of card game rules and Android app-safety guides. Not affiliated with, and not the developer of, the third-party apps it lists.',
   };
 }
 

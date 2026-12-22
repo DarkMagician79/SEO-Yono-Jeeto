@@ -18,7 +18,9 @@ export function readFrontmatter(filePath) {
   const [, fmBlock, body] = match;
   /** @type {Record<string, any>} */
   const data = {};
-  const lines = fmBlock.split('\n');
+  // Split on CRLF too: on Windows checkouts (core.autocrlf) a trailing \r
+  // otherwise breaks every `key: value` match and empties the sitemap.
+  const lines = fmBlock.split(/\r?\n/);
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     const scalarMatch = line.match(/^([A-Za-z0-9_]+):\s*(.*)$/);

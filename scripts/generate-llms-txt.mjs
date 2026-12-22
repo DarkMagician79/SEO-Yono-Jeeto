@@ -16,7 +16,7 @@ function parseFrontmatter(raw) {
   const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   if (!match) return {};
   const data = {};
-  for (const line of match[1].split('\n')) {
+  for (const line of match[1].split(/\r?\n/)) {
     const m = line.match(/^([A-Za-z0-9_]+):\s*(.*)$/);
     if (!m) continue;
     const [, key, rawValue] = m;
@@ -55,7 +55,7 @@ const posts = collectPublished(path.join(ROOT, 'src/content/blog'), '/blog/', tr
 const lines = [];
 lines.push('# YONO JEETO');
 lines.push('');
-lines.push('> Independent, informational directory of Yono-style rummy, slots, Teen Patti, bingo and arcade Android apps. Not affiliated with any app developer, publisher, or bank.');
+lines.push('> Plain-language rules for 13-card Indian Rummy and Teen Patti, Android install help and app-safety checks, plus a reference list of Yono-style apps. Not affiliated with any app developer, publisher, or bank.');
 lines.push('');
 lines.push('This file is optional discovery documentation for AI crawlers/assistants. It is NOT a Google ranking factor and is not a substitute for robots.txt or sitemap.xml. It lists published pages only. Being listed does not mean an app, its developer or its download site has been verified: each app page states what was and was not independently confirmed, and every Download link is an unverified referral link.');
 lines.push('');

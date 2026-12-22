@@ -1,7 +1,7 @@
 export const SITE_NAME = 'YONO JEETO';
 export const SITE_URL = 'https://yonojeetogame.com';
 export const SITE_DESCRIPTION =
-  'An independent, informational directory of Yono-style rummy, slots, Teen Patti, bingo and arcade Android apps — with verified facts only where research has been completed.';
+  'Plain-language Rummy and Teen Patti rules, Android install help and app-safety checks, plus an independent reference list of Yono-style apps with verified facts only where research has been completed.';
 
 export interface SeoProps {
   title: string;
