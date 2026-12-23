@@ -67,6 +67,7 @@ This file is optional discovery documentation for AI crawlers/assistants. It is 
 ## Guides & blog
 
 - [Android Installation Blocked: Common Causes and Safe Fixes](https://yonojeetogame.com/blog/android-installation-blocked/): Understand the real reasons Android blocks an APK install (Play Protect, unknown sources, corrupted file, signature mismatch) and how to fix each one.
+- ["App Not Installed" on Android: What Each Error Means and How to Fix It](https://yonojeetogame.com/blog/app-not-installed-error/): "App not installed as package appears to be invalid" or "isn't compatible with your phone"? What each Android install error means, safe fixes and Hindi meaning.
 - [13-Card Indian Rummy Rules: Sequences, Sets, Jokers, Drops and Scoring](https://yonojeetogame.com/blog/indian-rummy-rules/): How to play 13-card Indian Rummy: pure and impure sequences, sets, jokers, valid declarations, scoring, first and middle drops, and pool and deals rules.
 - [9 Warning Signs on a Game-App Download Page](https://yonojeetogame.com/blog/spot-a-fake-game-app-website/): Concrete, observable red flags for spotting a low-quality or fraudulent game-app download page, drawn from real research — not vague general advice.
 - [Teen Patti Rules: How to Play, Hand Rankings, Show and Side Show](https://yonojeetogame.com/blog/teen-patti-rules/): How to play Teen Patti step by step: boot, blind and seen (chaal) stakes, hand rankings with odds, show and side show rules, ties and table variations.

@@ -46,3 +46,4 @@ Every app page in this directory has a Download button. Each one is a referral l
 - [9 warning signs on a game-app download page](/blog/spot-a-fake-game-app-website/)
 - [What are "Yono games"?](/blog/what-are-yono-games/)
 - [Android installation blocked: common causes](/blog/android-installation-blocked/)
+- ["App not installed" errors: what each one means](/blog/app-not-installed-error/)
