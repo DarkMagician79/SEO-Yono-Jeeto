@@ -29,7 +29,7 @@ This is Google Play Protect actively flagging the file — either because it mat
 
 ## "App not installed" / parsing errors
 
-This usually isn't a security block at all — it's a technical failure, most often one of:
+This usually isn't a security block at all — it's a technical failure, most often one of the following (our ["App not installed" error guide](/blog/app-not-installed-error/) covers each message in detail):
 
 - **Corrupted or incomplete download.** Re-download the file and check that the file size matches what the source page states.
 - **Architecture mismatch.** Some APKs are built for a specific CPU architecture; an APK built for the wrong one won't install.
@@ -45,4 +45,5 @@ This isn't a hypothetical concern. While researching app listings for this direc
 ## Related reading
 
 - [How to tell if an APK download source is safe](/blog/verify-apk-download-source/)
+- ["App not installed" errors: what each one means](/blog/app-not-installed-error/)
 - [What are "Yono games"?](/blog/what-are-yono-games/)
