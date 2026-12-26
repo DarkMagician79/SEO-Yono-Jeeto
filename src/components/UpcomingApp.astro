@@ -1,0 +1,63 @@
+---
+/**
+ * Homepage countdown to the Glowrummy release. To move the date, change RELEASE_AT.
+ * The date comes from the site owner (2026-12-25), not from an independent source.
+ * At zero the clock goes away; the banner never claims the app is live and links to no download.
+ */
+const RELEASE_AT = '2027-01-04T08:00:00+05:30';
+const units = ['days', 'hrs', 'min', 'sec'];
+---
+
+<section id="upcoming-app" aria-labelledby="upcoming-heading" data-release={RELEASE_AT} class="border-b-4 border-gold bg-green-900 text-ivory">
+  <div class="container-page grid grid-cols-[auto_minmax(0,1fr)] items-center gap-x-4 gap-y-3 py-4 sm:grid-cols-[auto_minmax(0,1fr)_auto]">
+    <img
+      src="/images/brand/glow-rummy-360.webp"
+      alt="Glowrummy app logo"
+      width="80"
+      height="80"
+      loading="eager"
+      class="h-20 w-20 rounded-[22%] ring-2 ring-gold"
+    />
+    <div>
+      <h2 id="upcoming-heading" class="font-display text-2xl font-semibold text-ivory">Coming soon: Glowrummy</h2>
+      <p class="mt-1 text-sm">
+        <span data-release-label>A new rummy app, due on</span>{' '}
+        <time datetime={RELEASE_AT} class="font-semibold">4 January 2027 at 8:00 am IST</time>
+      </p>
+      <p class="mt-1 text-xs">
+        For adults (18+). We haven't checked this app yet.{' '}
+        <a href="/blog/verify-apk-download-source/" class="underline">How to check a download page</a>
+      </p>
+    </div>
+    <p role="timer" aria-label="Time left until the Glowrummy release" data-release-clock class="col-span-2 flex justify-between gap-4 tabular-nums sm:col-span-1">
+      {units.map((u) => (
+        <span class="min-w-11 text-center">
+          <span data-n class="block font-display text-3xl font-semibold leading-none text-gold">--</span>
+          <span class="mt-1 block text-xs">{u}</span>
+        </span>
+      ))}
+    </p>
+    <noscript><style is:inline>[data-release-clock] { display: none; }</style></noscript>
+  </div>
+</section>
+
+<script>
+  const box = document.querySelector<HTMLElement>('#upcoming-app')!;
+  const clock = box.querySelector<HTMLElement>('[data-release-clock]')!;
+  const cells = clock.querySelectorAll<HTMLElement>('[data-n]');
+  const end = Date.parse(box.dataset.release!);
+  function update() {
+    const s = Math.ceil((end - Date.now()) / 1000);
+    if (s <= 0) {
+      clock.remove();
+      box.querySelector('h2')!.textContent = 'Glowrummy';
+      box.querySelector('[data-release-label]')!.textContent = 'A rummy app that was due on';
+      return;
+    }
+    [s / 86400, (s / 3600) % 24, (s / 60) % 60, s % 60].forEach((v, i) => {
+      cells[i].textContent = String(Math.floor(v)).padStart(2, '0');
+    });
+    setTimeout(update, 1000 - (Date.now() % 1000));
+  }
+  update();
+</script>
