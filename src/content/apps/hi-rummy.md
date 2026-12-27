@@ -17,6 +17,10 @@ additionalFacts:
   - label: "Distribution claims found"
     value: "Conflicting — sideload-only vs. Google Play"
 faqs:
+  - question: "What are the Hi Rummy rules for 3 or 4 players?"
+    answer: "They're the same as for any 13-card Indian Rummy table. Everyone gets 13 cards, two decks are used, and each player draws one card and discards one per turn. You need at least two sequences, one of them pure, before you can declare."
+  - question: "Can 6 people play rummy?"
+    answer: "Yes. Two decks with their printed jokers are enough for up to 6 players at 13-card Indian Rummy. Larger home games usually add a third deck."
   - question: "What counts as a valid sequence in 13-card Rummy?"
     answer: "A sequence is three or more consecutive cards of the same suit. At least one sequence in your hand must be a \"pure\" sequence, meaning no joker is used to complete it. Any other sequences or sets can use printed or wild-card jokers to fill gaps."
   - question: "What does a \"templated spam cluster\" mean, and why does it matter?"
@@ -36,16 +40,31 @@ researchRefs:
     checkedAt: "2026-11-13"
 reviewerNote: "Live research performed 2026-11-13. No checkable developer; conflicting distribution claims across templated spam pages."
 verifiedAt: "2026-11-13"
-seoTitle: "Hi Rummy Rules, Download & Safety Check | YONO JEETO"
-seoDescription: "Hi Rummy (Rummy): sources disagree on Google Play versus sideload-only and no checkable developer was found. Sequence rules and safety notes inside."
+seoTitle: "Hi Rummy Rules for 2 to 6 Players & App Check | YONO JEETO"
+seoDescription: "Hi Rummy rules in short: 13 cards, two sequences and at least one pure. How it works with 3, 4 or 6 players, plus what we could not confirm about the app."
 ---
 
 ## About Hi Rummy
 
 Hi Rummy is an Android card-game app listed in the YONO JEETO directory, built around the 13-card Indian Rummy format shared by many similarly positioned apps.
 
-## How 13-card Indian Rummy works
+## Hi Rummy rules in short
 
-Every player is dealt 13 cards and works toward the same goal: arrange them into valid sequences and sets before anyone else does. A sequence is three or more consecutive same-suit cards; a set is three or four same-rank cards from different suits. At least one sequence must be "pure" — formed without a joker. Printed jokers and a randomly drawn wild-card joker can complete any other sequence or set. Cards left over when a hand is declared count against the player as deadwood points.
+We couldn't find a published rule sheet for the Hi Rummy app, so these are the standard 13-card Indian Rummy rules. Check the app's own rules screen for any differences.
+
+1. **Deal:** each player gets 13 cards. Two decks cover 2 to 6 players.
+2. **Joker:** one card is turned up, and every card of that rank becomes a wild joker.
+3. **Your turn:** draw one card, then discard one.
+4. **Your goal:** group all 13 cards into sequences and sets. You need at least two sequences, and at least one must be pure, meaning no joker is used.
+5. **Finish:** discard your last card and declare. Other players score points for cards they haven't grouped.
+
+| Players | Decks | Cards each |
+|---|---|---|
+| 2 to 6 | 2 | 13 |
+| 7 or more (home games) | 3 | 13 |
+
+A sequence is three or more cards in a row from the same suit, such as 5♥ 6♥ 7♥. A set is three or four cards of the same rank in different suits, such as 8♣ 8♦ 8♥.
+
+For scoring, drops and worked examples, see the full [13-card Indian Rummy rules](/blog/indian-rummy-rules/).
 
 Table format, entry structure, and whether real money is involved vary by app — specifics that can't be confirmed for "Hi Rummy" without a verified listing.
