@@ -146,6 +146,7 @@ If you want a one-glance version to keep by the table, this is everything on one
 
 ## Related reading
 
+- [Pure and impure sequence in rummy](/blog/pure-and-impure-sequence-in-rummy/)
 - [Teen Patti rules: how to play, show and side show](/blog/teen-patti-rules/)
 - [13-card Indian Rummy rules](/blog/indian-rummy-rules/)
 - [How to tell if an APK download source is safe](/blog/verify-apk-download-source/)

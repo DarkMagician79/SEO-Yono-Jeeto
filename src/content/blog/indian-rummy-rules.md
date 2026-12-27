@@ -69,6 +69,8 @@ An **impure sequence** uses one or more jokers to fill a gap.
 - 10♣ J♣ **Joker** (the joker stands in for Q♣ or 9♣)
 - 3♠ **Joker** **Joker** 6♠ (two jokers stand in for 4♠ and 5♠)
 
+For more examples, including when a wild card counts as pure, see [pure and impure sequences in rummy](/blog/pure-and-impure-sequence-in-rummy/).
+
 The first sequence you build is sometimes called your **first life** and the second your **second life**. Pagat.com records the term "original life" for the first pure run.
 
 ### The ace rule
@@ -301,6 +303,7 @@ Indian Rummy is often offered as a real-money game in apps. In India, the Promot
 
 ## Related reading
 
+- [Pure and impure sequence in rummy](/blog/pure-and-impure-sequence-in-rummy/)
 - [Teen Patti rules: how to play, show and side show](/blog/teen-patti-rules/)
 - [Teen Patti sequence chart](/blog/teen-patti-sequence-chart/)
 - [How to tell if an APK download source is safe](/blog/verify-apk-download-source/)

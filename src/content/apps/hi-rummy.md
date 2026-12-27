@@ -65,6 +65,6 @@ We couldn't find a published rule sheet for the Hi Rummy app, so these are the s
 
 A sequence is three or more cards in a row from the same suit, such as 5♥ 6♥ 7♥. A set is three or four cards of the same rank in different suits, such as 8♣ 8♦ 8♥.
 
-For scoring, drops and worked examples, see the full [13-card Indian Rummy rules](/blog/indian-rummy-rules/).
+If jokers confuse you, start with [pure and impure sequences](/blog/pure-and-impure-sequence-in-rummy/). For scoring, drops and worked examples, see the full [13-card Indian Rummy rules](/blog/indian-rummy-rules/).
 
 Table format, entry structure, and whether real money is involved vary by app — specifics that can't be confirmed for "Hi Rummy" without a verified listing.
