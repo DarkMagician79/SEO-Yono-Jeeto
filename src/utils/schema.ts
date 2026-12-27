@@ -1,4 +1,4 @@
-import { SITE_NAME, SITE_URL } from './seo';
+import { canonicalUrl, SITE_NAME, SITE_URL } from './seo';
 
 /**
  * JSON-LD builders. Every function here only emits properties that are
@@ -67,10 +67,17 @@ export function blogPostingSchema(options: {
   datePublished?: string;
   dateModified?: string;
   authorName: string;
+  image?: string;
+  section?: string;
 }) {
   return {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
+    '@id': `${options.url}#article`,
+    mainEntityOfPage: options.url,
+    inLanguage: 'en-IN',
+    ...(options.image ? { image: options.image } : {}),
+    ...(options.section ? { articleSection: options.section } : {}),
     headline: options.headline,
     description: options.description,
     url: options.url,
@@ -79,10 +86,12 @@ export function blogPostingSchema(options: {
     author: {
       '@type': 'Organization',
       name: options.authorName,
+      url: canonicalUrl('/'),
     },
     publisher: {
       '@type': 'Organization',
       name: SITE_NAME,
+      url: canonicalUrl('/'),
     },
   };
 }

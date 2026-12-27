@@ -74,7 +74,7 @@ The developer documentation lists storage as its own failure reason: "the device
 
 ## When the install is blocked, not failed
 
-If the message mentions **Play Protect**, "harmful app", "blocked by your admin" or "for your security, your phone is not allowed to install unknown apps", the file was stopped by a security check, not by a technical fault. Android's documentation describes this as a case where "a package verifier may have blocked the operation". That is a different problem with a different answer, covered in our [installation blocked guide](/blog/android-installation-blocked/). We don't give steps to switch off Play Protect.
+If the message mentions **Play Protect**, "harmful app", "blocked by your admin" or "for your security, your phone is not allowed to install unknown apps", the file was stopped by a security check, not by a technical fault. Android's documentation describes this as a case where "a package verifier may have blocked the operation". That is a different problem with a different answer, covered in our guides to ["Unsafe app blocked" messages](/blog/unsafe-app-blocked-play-protect/) and [blocked installs in general](/blog/android-installation-blocked/). We don't give steps to switch off Play Protect.
 
 ## A safe order to try things
 

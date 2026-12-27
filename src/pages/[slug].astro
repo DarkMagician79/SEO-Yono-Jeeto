@@ -18,9 +18,16 @@ const registryEntry = getRegistryEntry(data.slug);
 const logo = logoSrcFor(data.slug);
 
 const allMerged = await getListedApps();
-const relatedApps = data.relatedApps
+// Two hand-picked apps plus the next four in a ring ordered by category. The ring guarantees that every
+// listed app is linked from at least four other profiles; fixed lists alone left most with none.
+const ring = [...allMerged].sort((a, b) => a.category.localeCompare(b.category) || a.slug.localeCompare(b.slug));
+const at = ring.findIndex((app) => app.slug === data.slug);
+const nextInRing = at < 0 ? [] : [1, 2, 3, 4].map((step) => ring[(at + step) % ring.length]!);
+const picked = data.relatedApps
   .map((slug) => allMerged.find((app) => app.slug === slug))
   .filter((app): app is NonNullable<typeof app> => Boolean(app))
+  .filter((app) => !nextInRing.includes(app));
+const relatedApps = [...picked.slice(0, at < 0 ? 4 : 2), ...nextInRing]
   .map((app) => ({ slug: app.slug, appName: app.appName, category: app.category, logoSrc: app.logoSrc }));
 ---
 

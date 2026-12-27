@@ -63,6 +63,8 @@ if (isPublished) {
       datePublished: publishDate?.toISOString(),
       dateModified: (updatedDate ?? publishDate)?.toISOString(),
       authorName: author,
+      image: canonicalUrl(coverImage ?? '/images/brand/og-default-rules-1200x675.webp'),
+      section: category,
     })
   );
 }
