@@ -48,7 +48,7 @@ researchRefs:
     checkedAt: "2026-12-17"
 reviewerNote: "Listing added 2026-11-23 from an owner-supplied download link and logo. Live research on 2026-12-17: checked the Download button's destination rushgala.net, rushgalaapp.com, rushgalaa.com and web search results. No operator address, licence or store listing was found."
 verifiedAt: "2026-12-17"
-seoTitle: "Rush Gala APK Download: Official Site & Safety Check | YONO JEETO"
+seoTitle: "Rush Gala APK Download: Site Claims & Safety Check | YONO JEETO"
 seoDescription: "Several sites claim to be Rush Gala's official source, with conflicting owners and bonuses. What our 2026-12-17 check found, and what to check first."
 ---
 
