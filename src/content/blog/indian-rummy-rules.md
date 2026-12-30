@@ -304,6 +304,7 @@ Indian Rummy is often offered as a real-money game in apps. In India, the Promot
 ## Related reading
 
 - [Pure and impure sequence in rummy](/blog/pure-and-impure-sequence-in-rummy/)
+- [Rummy 51 rules: the 51-point opening](/blog/rummy-51-rules/)
 - [Teen Patti rules: how to play, show and side show](/blog/teen-patti-rules/)
 - [Teen Patti sequence chart](/blog/teen-patti-sequence-chart/)
 - [How to tell if an APK download source is safe](/blog/verify-apk-download-source/)

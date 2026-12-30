@@ -60,6 +60,21 @@ export function collectionPageSchema(options: { name: string; description: strin
   };
 }
 
+export function itemListSchema(options: { name: string; items: Array<{ name: string; url: string }> }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: options.name,
+    numberOfItems: options.items.length,
+    itemListElement: options.items.map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: item.name,
+      url: item.url,
+    })),
+  };
+}
+
 export function blogPostingSchema(options: {
   headline: string;
   description: string;

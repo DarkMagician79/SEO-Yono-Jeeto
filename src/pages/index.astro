@@ -23,7 +23,7 @@ const directoryApps = mergedApps.map((app) => ({
 
 const blogPosts = (await getCollection('blog', ({ data }) => data.status === 'published'))
   .sort((a, b) => (b.data.publishDate?.getTime() ?? 0) - (a.data.publishDate?.getTime() ?? 0))
-  .slice(0, 6);
+  .slice(0, 15);
 
 const categories = [...new Set(mergedApps.map((a) => a.category))].sort();
 

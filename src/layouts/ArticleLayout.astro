@@ -1,7 +1,7 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import RelatedApps from '../components/RelatedApps.astro';
-import { breadcrumbSchema, blogPostingSchema } from '../utils/schema';
+import { breadcrumbSchema, blogPostingSchema, itemListSchema } from '../utils/schema';
 import { canonicalUrl } from '../utils/seo';
 
 interface Props {
@@ -17,6 +17,8 @@ interface Props {
   seoDescription: string;
   coverImage?: string;
   coverImageAlt?: string;
+  itemListName?: string;
+  itemList?: Array<{ name: string; anchor: string }>;
   relatedApps?: Array<{ slug: string; appName: string; category: string; logoSrc: string | null }>;
 }
 
@@ -34,6 +36,8 @@ const {
   coverImage,
   coverImageAlt,
   relatedApps = [],
+  itemListName,
+  itemList = [],
 } = Astro.props;
 
 const path = `/blog/${slug}/`;
@@ -67,6 +71,14 @@ if (isPublished) {
       section: category,
     })
   );
+  if (itemList.length > 0) {
+    jsonLd.push(
+      itemListSchema({
+        name: itemListName ?? title,
+        items: itemList.map((item) => ({ name: item.name, url: `${canonicalUrl(path)}#${item.anchor}` })),
+      })
+    );
+  }
 }
 ---
 

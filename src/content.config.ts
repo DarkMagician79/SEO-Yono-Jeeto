@@ -87,6 +87,9 @@ const blog = defineCollection({
     coverImageAlt: z.string().optional(),
     seoTitle: z.string(),
     seoDescription: z.string(),
+    /** Guides that list several games: emits ItemList schema pointing at on-page headings. */
+    itemListName: z.string().optional(),
+    itemList: z.array(z.object({ name: z.string(), anchor: z.string() })).default([]),
   }),
 });
 
