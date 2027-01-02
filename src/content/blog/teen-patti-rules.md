@@ -4,13 +4,13 @@ description: "A complete plain-language guide to Teen Patti: the deal, the boot,
 status: published
 category: "Guides"
 publishDate: 2026-11-13
-updatedDate: 2026-12-23
+updatedDate: 2027-01-02
 author: "YONO JEETO editorial team"
 relatedApps: ["club-inr", "ind-club", "yono-vip"]
 coverImage: "/images/blog/teen-patti-rules-1200x675.webp"
 coverImageAlt: "Illustration of three playing cards fanned out dynamically, representing Teen Patti card rankings."
-seoTitle: "Teen Patti Rules: How to Play & Hand Rankings"
-seoDescription: "How to play Teen Patti step by step: boot, blind and seen (chaal) stakes, hand rankings with odds, show and side show rules, ties and table variations."
+seoTitle: "Teen Patti (3 Patti) Rules: How to Play & Hand Rankings"
+seoDescription: "How to play 3 Patti (Teen Patti) step by step: boot, blind and seen, one sample round, hand rankings with odds, show, side show and ties."
 ---
 
 Teen Patti means "three cards" in Hindi. It is one of the most widely played card games in India, especially around Diwali, and it is almost identical to the British game Three Card Brag. Each player gets three cards, players bet in turn on whose hand is best, and the round ends when only one player is left or two players compare cards in a **show**.
@@ -18,6 +18,10 @@ Teen Patti means "three cards" in Hindi. It is one of the most widely played car
 This guide explains the traditional rules as they are generally published, mainly following the rules page maintained by John McLeod at [pagat.com](https://www.pagat.com/vying/teen_patti.html), a long-running reference for card game rules. Apps and home tables often change details, so where a rule is commonly varied we say so.
 
 > This guide explains a card game. India's Promotion and Regulation of Online Gaming Act, 2025 prohibits offering and promoting online money games, whether based on skill or chance. Every stake on this page is described in chips, points or "units". Nothing here is an invitation to play for money.
+
+## How do you play 3 Patti?
+
+Everyone puts one boot in the pot and gets three cards face down. Starting from the dealer's left, each player either packs or bets, with cards unseen (blind) or seen. If everyone else packs, you win the pot. If two players are left, one can pay for a show, and the higher hand wins.
 
 ## Teen Patti rules at a glance
 
@@ -128,6 +132,21 @@ When only two players remain, the rules depend on who is blind:
 - **Both of you are seen:** either player, on their turn, may pay **twice the current stake** for a show.
 
 Both hands are then turned face up. The higher hand wins the pot. **If the hands are exactly equal, the player who did not pay for the show wins.** That rule makes asking for a show slightly risky, which is deliberate.
+
+## One sample round, start to finish
+
+Three players each put in a boot of 1 unit, so the pot starts at 3. Player 3 is the dealer, so Player 1 goes first.
+
+| Turn | Player | What happens | Pot |
+|---|---|---|---|
+| 1 | Player 1 | Plays blind and bets 1 | 4 |
+| 2 | Player 2 | Looks, finds a pair of queens, and bets 2 as a seen player | 6 |
+| 3 | Player 3 | Plays blind and bets 1 | 7 |
+| 4 | Player 1 | Looks, finds K-9-4, and packs | 7 |
+| 5 | Player 2 | Bets 2. A show is not allowed, because Player 3 is still blind | 9 |
+| 6 | Player 3 | Looks, finds 5-6-7 in mixed suits, and pays 2 for a show | 11 |
+
+A sequence beats a pair, so Player 3 wins the pot of 11 units.
 
 ## The side show
 
